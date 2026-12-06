@@ -1,7 +1,8 @@
 """
 Erfasst Käufe und Verkäufe in data/positionen.csv.
 Wird über GitHub Actions («Position erfassen») mit Formular-Eingaben gestartet.
-Stop = Kaufkurs − 2 × ATR14 (aus data/kennzahlen.csv, letzter Abruf).
+Stop = Eingabe «stop» (aus der Ordervorlage); fehlt sie: Kaufkurs − 2 × ATR14 (aus data/kennzahlen.csv, letzter Abruf).
+Verkäufe werden zusätzlich mit Kurs in data/verkaeufe.csv protokolliert.
 """
 import csv, os, sys, datetime as dt
 
@@ -9,6 +10,17 @@ BASIS = os.path.dirname(os.path.abspath(__file__))
 POS = os.path.join(BASIS, "data", "positionen.csv")
 KZ = os.path.join(BASIS, "data", "kennzahlen.csv")
 SPALTEN = ["titel", "kaufdatum", "kaufkurs", "stueck", "stop", "ziel"]
+VK = os.path.join(BASIS, "data", "verkaeufe.csv")
+VK_SPALTEN = ["titel", "verkaufsdatum", "verkaufskurs", "stueck", "kaufdatum", "kaufkurs"]
+MAX_POSITIONEN = 14
+
+def verkauf_protokollieren(zeile):
+    neu = not os.path.exists(VK)
+    with open(VK, "a", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=VK_SPALTEN, lineterminator="\n")
+        if neu:
+            w.writeheader()
+        w.writerow(zeile)
 
 def zahl(s, name, ganz=False):
     s = (s or "").strip().replace("'", "").replace(",", ".")
@@ -67,6 +79,7 @@ def main():
     stueck = zahl(os.environ.get("STUECK"), "Anzahl", ganz=True)
     kurs = zahl(os.environ.get("KURS"), "Kurs")
     ziel = zahl(os.environ.get("ZIEL"), "Ziel")
+    stop = zahl(os.environ.get("STOP"), "Stop")
     datum = (os.environ.get("DATUM") or "").strip() or dt.date.today().isoformat()
     try:
         dt.date.fromisoformat(datum)
@@ -90,12 +103,16 @@ def main():
             n = n_alt + stueck
             kurs_neu = (n_alt * k_alt + stueck * kurs) / n if n_alt and k_alt else kurs
             alt.update(kaufkurs=f"{kurs_neu:.2f}", stueck=str(n))
-            if a: alt["stop"] = f"{kurs_neu - 2 * a:.2f}"
+            if stop: alt["stop"] = f"{stop:.2f}"
+            elif a: alt["stop"] = f"{kurs_neu - 2 * a:.2f}"
             if ziel: alt["ziel"] = f"{ziel:.2f}"
             print(f"Nachkauf {titel}: jetzt {n} Stück, Ø-Kurs {kurs_neu:.2f}, Stop {alt['stop'] or 'fehlt'}")
         else:
+            if stop and stop >= kurs:
+                sys.exit(f"Stop {stop:.2f} muss unter dem Kaufkurs {kurs:.2f} liegen. Nichts geändert.")
+            stop_txt = f"{stop:.2f}" if stop else (f"{kurs - 2 * a:.2f}" if a else "")
             p = {"titel": titel, "kaufdatum": datum, "kaufkurs": f"{kurs:.2f}", "stueck": str(stueck),
-                 "stop": f"{kurs - 2 * a:.2f}" if a else "", "ziel": f"{ziel:.2f}" if ziel else ""}
+                 "stop": stop_txt, "ziel": f"{ziel:.2f}" if ziel else ""}
             pos.append(p)
             print(f"Kauf {titel}: {stueck} Stück zu {kurs:.2f}, Stop {p['stop'] or 'fehlt'}, "
                   f"Notausgang {kurs * 0.8:.2f}, Ziel {p['ziel'] or 'fehlt'}")
@@ -103,6 +120,11 @@ def main():
         if not alt:
             sys.exit(f"{titel} ist nicht in positionen.csv")
         gehalten = int(alt["stueck"] or 0)
+        verkauft = stueck if stueck and gehalten and stueck < gehalten else gehalten
+        verkauf_protokollieren({"titel": titel, "verkaufsdatum": datum, "verkaufskurs": f"{kurs:.2f}" if kurs else "",
+                                "stueck": str(verkauft), "kaufdatum": alt["kaufdatum"], "kaufkurs": alt["kaufkurs"]})
+        if not kurs:
+            print("Hinweis: kein Verkaufskurs angegeben – im Depotverlauf gilt dann der Schlusskurs des Verkaufstags")
         if stueck and gehalten and stueck < gehalten:
             alt["stueck"] = str(gehalten - stueck)
             print(f"Teilverkauf {titel}: {stueck} verkauft, {alt['stueck']} verbleiben")
@@ -116,7 +138,7 @@ def main():
         sys.exit("Aktion muss «Kauf» oder «Verkauf» sein")
 
     schreiben(pos)
-    print(f"Positionen: {len(pos)} von 8 belegt")
+    print(f"Positionen: {len(pos)} von {MAX_POSITIONEN} belegt")
     with open(POS, encoding="utf-8") as fh:
         print(fh.read())
 
