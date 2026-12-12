@@ -1,6 +1,6 @@
 {
-  "lauf_utc": "2026-12-11T09:31:31",
-  "handelstag": "2026-12-10",
+  "lauf_utc": "2026-12-12T09:56:56",
+  "handelstag": "2026-12-11",
   "universum": "SXXP.INDX ohne IL, LSE, MI, SW (index)",
   "titel_total": 371,
   "titel_geladen": 371,
@@ -14,11 +14,11 @@
     "ATS.VI"
   ],
   "waehrungen": {
-    "DKK": 0.1245,
+    "DKK": 0.12447,
     "EUR": 0.9304,
-    "NOK": 0.0865,
-    "PLN": 0.20795285701752,
-    "SEK": 0.0824
+    "NOK": 0.0867,
+    "PLN": 0.20829999446869,
+    "SEK": 0.0826
   },
   "fehler": [],
   "fundamentaldaten": true
