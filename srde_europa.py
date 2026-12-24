@@ -1,6 +1,6 @@
 """
 SRDE-Europa: Tageskurse, Kennzahlen und Fundamentaldaten (EODHD) für den STOXX Europe 600
-ohne Schweiz (eigener Teil) und Israel. Schreibt in eigene Dateien, damit der Schweizer Teil
+ohne Schweiz (eigener Teil), Italien und Israel. Schreibt in eigene Dateien, damit der Schweizer Teil
 unberührt bleibt:
     data/kennzahlen_europa.csv    eine Zeile je Titel (Kurse in Handelswährung, Liquidität in CHF)
     data/status_europa.json       Handelstag, Anzahl Titel, Fehler
@@ -14,7 +14,7 @@ import pandas as pd
 import srde_abruf as s
 
 INDEX = "SXXP.INDX"
-AUSGESCHLOSSEN = {"SW", "IL"}      # Schweiz (eigener Teil), Israel. UK (LSE) und Italien (MI) seit 24.12.2026 enthalten
+AUSGESCHLOSSEN = {"SW", "MI", "IL"}   # Schweiz (eigener Teil), Italien (EODHD liefert für .MI keine Kurse; Test 24.12.2026), Israel. UK (LSE) seit 24.12.2026 enthalten
 OUT = s.OUT
 UNI = os.path.join(OUT, "universum_europa.csv")
 HIST = os.path.join(OUT, "historie_europa")

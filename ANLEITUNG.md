@@ -47,7 +47,8 @@ Schicken Sie im Chat Ihren GitHub-Benutzernamen und den Repository-Namen (z. B. 
 Die wöchentliche Rangliste liest dann die Kursdaten aus `data/kennzahlen.csv` statt aus Webquellen.
 
 ## 9. Grossbritannien, Italien und USA (seit Dezember 2026)
-- Europa (`srde_europa.py`) umfasst neu auch London (.LSE) und Mailand (.MI). Londoner Kurse sind in Pence
+- Europa (`srde_europa.py`) umfasst neu auch London (.LSE). Mailand (.MI) bleibt ausgeschlossen: EODHD lieferte im Test
+  vom 24.12.2026 für keinen italienischen Titel Kurse. Londoner Kurse sind in Pence
   (Währung «GBX», fx_chf = GBP/CHF ÷ 100); ein Kursziel in Pfund wird in Pence umgerechnet und in
   `status_europa.json` unter «hinweise» vermerkt.
 - USA (`srde_usa.py`, Workflow «SRDE Datenabruf USA», werktags 22:15 UTC nach US-Börsenschluss):
