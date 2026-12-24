@@ -55,3 +55,12 @@ Die wöchentliche Rangliste liest dann die Kursdaten aus `data/kennzahlen.csv` s
   S&P 500, Titel als KÜRZEL.US, Kurse in USD. Dateien `data/kennzahlen_usa.csv`, `data/status_usa.json`,
   `data/historie_usa/`. Probelauf mit wenigen Titeln: Umgebungsvariable `MAX_TITEL`.
 - Der Workflow «EODHD Test» prüft zusätzlich London, Mailand, USA und die Indizes S&P 500 und FTSE MIB.
+
+## 10. Punkte aus EODHD-Daten (Parallelbetrieb ab Dezember 2026)
+- `srde_punkte.py` berechnet für alle Titel (Schweiz, Europa inkl. London, USA) die Punktzahl 0–100 nur aus den
+  Kennzahldateien: Qualität 30 % (Eigenkapitalrendite, Marge, Verschuldung, Free Cashflow), Bewertung 25 %
+  (erwartetes KGV, EV/EBITDA, Dividendenrendite, je Branche), Gewinndynamik 25 % (Schätzungsänderung 90 Tage,
+  erwartetes Gewinnwachstum), Kurstrend 20 % (wie Sonntags-Rangliste). Perzentilränge je Markt.
+- Ergebnis: `data/punkte.csv` (Teilpunkte, Punkte, Rang, `fundamental_ok` mit Grund) und `data/status_punkte.json`.
+- Workflow «SRDE Punkte» läuft automatisch nach jedem Datenabruf; zusätzlich um 03:30 UTC als Rückfall.
+- Im Parallelbetrieb ist die Punktzahl der Sonntags-Rangliste weiter massgebend; die Rangliste zeigt die Abweichungen.
