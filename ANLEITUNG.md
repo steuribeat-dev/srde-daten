@@ -64,3 +64,10 @@ Die wöchentliche Rangliste liest dann die Kursdaten aus `data/kennzahlen.csv` s
 - Ergebnis: `data/punkte.csv` (Teilpunkte, Punkte, Rang, `fundamental_ok` mit Grund) und `data/status_punkte.json`.
 - Workflow «SRDE Punkte» läuft automatisch nach jedem Datenabruf; zusätzlich um 03:30 UTC als Rückfall.
 - Im Parallelbetrieb ist die Punktzahl der Sonntags-Rangliste weiter massgebend; die Rangliste zeigt die Abweichungen.
+
+## 11. Marktlage und relative Stärke (ab Dezember 2026)
+- `srde_marktlage.py` lädt STOXX Europe 600 (SXXP.INDX) und S&P 500 (GSPC.INDX) nach `data/indizes/` (Schweiz: CHSPI)
+  und schreibt `data/marktlage.json`: je Markt Abstand zum 50-Tage-Schnitt, Rendite 5/10 Tage und «korrektur»;
+  je Position relative Stärke über 10 und 20 Tage gegenüber dem Index und die Einstufung
+  «marktbedingt» (besser als −3 Prozentpunkte), «titelspezifisch» (bis −5) oder «stark titelspezifisch» (unter −5).
+- Läuft im Workflow «SRDE Punkte» nach jedem Datenabruf.
