@@ -1,15 +1,20 @@
 {
-  "lauf_utc": "2026-12-24T01:32:03",
+  "lauf_utc": "2026-12-24T08:24:55",
   "handelstag": "2026-12-23",
-  "universum": "GSPC.INDX (index), Probelauf mit 30 Titeln",
-  "titel_total": 30,
-  "titel_geladen": 30,
-  "titel_ok": 30,
+  "universum": "GSPC.INDX (index)",
+  "titel_total": 503,
+  "titel_geladen": 502,
+  "titel_ok": 502,
   "veraltet": [],
-  "warnung_split_unbereinigt": [],
+  "warnung_split_unbereinigt": [
+    "FLEX.US",
+    "MRNA.US"
+  ],
   "waehrungen": {
-    "USD": 0.8651
+    "USD": 0.8644
   },
-  "fehler": [],
+  "fehler": [
+    "VYLR.US: keine oder zu wenig Kursdaten"
+  ],
   "fundamentaldaten": true
 }
