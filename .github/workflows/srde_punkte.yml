@@ -1,0 +1,42 @@
+name: SRDE Punkte
+
+on:
+  workflow_run:
+    workflows: ["SRDE Datenabruf", "SRDE Datenabruf Europa", "SRDE Datenabruf USA"]
+    types: [completed]
+  schedule:
+    - cron: "30 3 * * 2-6"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-schreiben
+  cancel-in-progress: false
+
+jobs:
+  punkte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy
+      - name: Punkte berechnen
+        run: |
+          git pull --rebase || true
+          python srde_punkte.py
+      - name: Punkte speichern
+        run: |
+          git config user.name "srde-bot"
+          git config user.email "srde-bot@users.noreply.github.com"
+          git add data/punkte.csv data/status_punkte.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Punkte $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
