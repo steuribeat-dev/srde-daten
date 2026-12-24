@@ -45,3 +45,12 @@ eine E-Mail an Ihre GitHub-Adresse (Einstellung unter «Settings» → «Notific
 ## 8. Verbindung zur Montags-Rangliste
 Schicken Sie im Chat Ihren GitHub-Benutzernamen und den Repository-Namen (z. B. `ihrname/srde-daten`).
 Die wöchentliche Rangliste liest dann die Kursdaten aus `data/kennzahlen.csv` statt aus Webquellen.
+
+## 9. Grossbritannien, Italien und USA (seit Dezember 2026)
+- Europa (`srde_europa.py`) umfasst neu auch London (.LSE) und Mailand (.MI). Londoner Kurse sind in Pence
+  (Währung «GBX», fx_chf = GBP/CHF ÷ 100); ein Kursziel in Pfund wird in Pence umgerechnet und in
+  `status_europa.json` unter «hinweise» vermerkt.
+- USA (`srde_usa.py`, Workflow «SRDE Datenabruf USA», werktags 22:15 UTC nach US-Börsenschluss):
+  S&P 500, Titel als KÜRZEL.US, Kurse in USD. Dateien `data/kennzahlen_usa.csv`, `data/status_usa.json`,
+  `data/historie_usa/`. Probelauf mit wenigen Titeln: Umgebungsvariable `MAX_TITEL`.
+- Der Workflow «EODHD Test» prüft zusätzlich London, Mailand, USA und die Indizes S&P 500 und FTSE MIB.

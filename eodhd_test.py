@@ -6,8 +6,9 @@ import os, json, datetime as dt
 import srde_abruf as s
 
 TITEL = [("NESN", "SW"), ("ZURN", "SW"), ("SRAIL", "SW"), ("BSLN", "SW"), ("BCVN", "SW"),
-         ("UMI", "BR"), ("SIE", "XETRA"), ("AI", "PA"), ("ASML", "AS"), ("ENEL", "MI"), ("ISP", "MI")]
-INDIZES = ["SX5E.INDX", "STOXX50E.INDX", "SXXP.INDX"]
+         ("UMI", "BR"), ("SIE", "XETRA"), ("AI", "PA"), ("ASML", "AS"), ("ENEL", "MI"), ("ISP", "MI"),
+         ("SHEL", "LSE"), ("AZN", "LSE"), ("AAPL", "US"), ("MSFT", "US"), ("JPM", "US"), ("BRK-B", "US")]
+INDIZES = ["SX5E.INDX", "STOXX50E.INDX", "SXXP.INDX", "GSPC.INDX", "FTSEMIB.INDX"]
 
 def main():
     erg = {"lauf_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"), "titel": {}, "indizes": {}}
@@ -28,7 +29,7 @@ def main():
                 r["abschnitte"] = sorted(j.keys())
                 hist = ((j.get("Earnings", {}) or {}).get("History", {}) or {})
                 r["earnings_history_neueste"] = [hist[k] for k in sorted(hist)[-3:]]
-                r["highlights_auszug"] = {k: (j.get("Highlights", {}) or {}).get(k) for k in ("WallStreetTargetPrice", "MostRecentQuarter")}
+                r["highlights_auszug"] = {k: (j.get("Highlights", {}) or {}).get(k) for k in ("WallStreetTargetPrice", "MostRecentQuarter", "MarketCapitalization")}
             else:
                 r["fundamental"] = "keine Daten"
         except Exception as e:
@@ -48,7 +49,11 @@ def main():
         try:
             j = s.hole(f"https://eodhd.com/api/fundamentals/{ix}?api_token={s.KEY}&fmt=json")
             comp = (j or {}).get("Components") or {}
-            erg["indizes"][ix] = {"anzahl": len(comp), "beispiele": [v.get("Code") + "." + str(v.get("Exchange")) for v in list(comp.values())[:5]]}
+            boersen = {}
+            for v in comp.values():
+                boersen[str(v.get("Exchange"))] = boersen.get(str(v.get("Exchange")), 0) + 1
+            erg["indizes"][ix] = {"anzahl": len(comp), "boersen": boersen,
+                                  "beispiele": [v.get("Code") + "." + str(v.get("Exchange")) for v in list(comp.values())[:5]]}
         except Exception as e:
             erg["indizes"][ix] = f"Fehler: {e}"
     try:
