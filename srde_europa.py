@@ -1,6 +1,6 @@
 """
 SRDE-Europa: Tageskurse, Kennzahlen und Fundamentaldaten (EODHD) für den STOXX Europe 600
-ohne Schweiz, Grossbritannien und Italien. Schreibt in eigene Dateien, damit der Schweizer Teil
+ohne Schweiz (eigener Teil), Italien und Israel. Schreibt in eigene Dateien, damit der Schweizer Teil
 unberührt bleibt:
     data/kennzahlen_europa.csv    eine Zeile je Titel (Kurse in Handelswährung, Liquidität in CHF)
     data/status_europa.json       Handelstag, Anzahl Titel, Fehler
@@ -14,12 +14,13 @@ import pandas as pd
 import srde_abruf as s
 
 INDEX = "SXXP.INDX"
-AUSGESCHLOSSEN = {"SW", "LSE", "MI", "IL"}      # Schweiz (eigener Teil), UK, Italien (keine Daten im Abo)
+AUSGESCHLOSSEN = {"SW", "MI", "IL"}   # Schweiz (eigener Teil), Italien (EODHD liefert für .MI keine Kurse; Test 24.12.2026), Israel. UK (LSE) seit 24.12.2026 enthalten
 OUT = s.OUT
 UNI = os.path.join(OUT, "universum_europa.csv")
 HIST = os.path.join(OUT, "historie_europa")
 HIST_ZEILEN = 30
-WAEHRUNG_BOERSE = {"ST": "SEK", "CO": "DKK", "OL": "NOK", "WAR": "PLN"}   # Rückfall ohne Fundamentaldaten
+WAEHRUNG_BOERSE = {"ST": "SEK", "CO": "DKK", "OL": "NOK", "WAR": "PLN", "LSE": "GBX"}   # Rückfall ohne Fundamentaldaten
+PENCE = {"GBX", "GBP0.01", "GBp"}   # Londoner Kurse in Pence
 
 def universum():
     """Indexzusammensetzung von EODHD; bei Ausfall die zuletzt gespeicherte Liste."""
@@ -47,6 +48,10 @@ def fx_chf(waehrung):
     w = (waehrung or "").upper()
     if w in _fx:
         return _fx[w]
+    if waehrung in PENCE or w == "GBX":
+        g = fx_chf("GBP")
+        _fx[w] = g / 100 if g else None
+        return _fx[w]
     von = (dt.date.today() - dt.timedelta(days=10)).isoformat()
     j = s.hole(f"https://eodhd.com/api/eod/{w}CHF.FOREX?api_token={s.KEY}&fmt=json&from={von}")
     _fx[w] = float(j[-1]["close"]) if j else None
@@ -57,7 +62,7 @@ def main():
         sys.exit("EODHD_API_KEY fehlt (als GitHub-Secret oder Umgebungsvariable setzen).")
     os.makedirs(HIST, exist_ok=True)
     u, quelle = universum()
-    zeilen, fehler = [], []
+    zeilen, fehler, hinweise = [], [], []
     for _, r in u.iterrows():
         titel = f"{r['code']}.{r['boerse']}"
         try:
@@ -72,7 +77,12 @@ def main():
                 except RuntimeError as e:
                     fehler.append(f"{titel}: Fundamentaldaten – {e}")
             w = (f.get("waehrung") if f else None) or WAEHRUNG_BOERSE.get(r["boerse"], "EUR")
+            if r["boerse"] == "LSE" and w in ("GBP", "GBp", "GBP0.01"):
+                w = "GBX"            # EODHD liefert Londoner Tageskurse in Pence
             f["waehrung"] = w
+            if r["boerse"] == "LSE" and f.get("kursziel") and k.get("kurs") and f["kursziel"] < k["kurs"] / 20:
+                f["kursziel"] = round(f["kursziel"] * 100, 4)   # Kursziel in Pfund, Kurs in Pence
+                hinweise.append(f"{titel}: Kursziel von GBP in Pence umgerechnet")
             fx = fx_chf(w)
             umsatz_lokal = k.pop("umsatz_median_chf")
             umsatz_chf = round(umsatz_lokal * fx) if fx else None
@@ -115,7 +125,7 @@ def main():
               "veraltet": t.loc[t["veraltet"], "titel"].tolist(),
               "warnung_split_unbereinigt": t.loc[t["warn_split_unbereinigt"], "titel"].tolist(),
               "waehrungen": {w: _fx.get(w) for w in sorted(t["waehrung"].dropna().unique())},
-              "fehler": fehler, "fundamentaldaten": s.FUND}
+              "hinweise": hinweise, "fehler": fehler, "fundamentaldaten": s.FUND}
     with open(os.path.join(OUT, "status_europa.json"), "w") as fh:
         json.dump(status, fh, ensure_ascii=False, indent=2)
     print(json.dumps({k: v for k, v in status.items() if k != "fehler"}, ensure_ascii=False, indent=2))

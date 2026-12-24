@@ -1,25 +1,61 @@
 {
-  "lauf_utc": "2026-12-23T23:29:27",
+  "lauf_utc": "2026-12-24T01:42:40",
   "handelstag": "2026-12-23",
-  "universum": "SXXP.INDX ohne IL, LSE, MI, SW (index)",
-  "titel_total": 371,
-  "titel_geladen": 371,
-  "titel_ok": 370,
+  "universum": "SXXP.INDX ohne IL, SW (index)",
+  "titel_total": 521,
+  "titel_geladen": 494,
+  "titel_ok": 491,
   "veraltet": [
-    "INPST.AS"
+    "INPST.AS",
+    "BEZ.LSE",
+    "SDR.LSE"
   ],
   "warnung_split_unbereinigt": [
     "ZEAL.CO",
+    "BEZ.LSE",
+    "ROR.LSE",
+    "VTY.LSE",
     "ABVX.PA",
     "ATS.VI"
   ],
   "waehrungen": {
     "DKK": 0.12359,
-    "EUR": 0.9238,
-    "NOK": 0.0869,
-    "PLN": 0.20854720473289,
-    "SEK": 0.0823
+    "EUR": 0.9234,
+    "GBX": 0.011029,
+    "NOK": 0.08705,
+    "PLN": 0.20844076573849,
+    "SEK": 0.08235,
+    "USD": 0.8651
   },
-  "fehler": [],
+  "hinweise": [],
+  "fehler": [
+    "A2A.MI: keine oder zu wenig Kursdaten",
+    "BAMI.MI: keine oder zu wenig Kursdaten",
+    "CPR.MI: keine oder zu wenig Kursdaten",
+    "ENEL.MI: keine oder zu wenig Kursdaten",
+    "ENI.MI: keine oder zu wenig Kursdaten",
+    "FBK.MI: keine oder zu wenig Kursdaten",
+    "G.MI: keine oder zu wenig Kursdaten",
+    "HER.MI: keine oder zu wenig Kursdaten",
+    "IG.MI: keine oder zu wenig Kursdaten",
+    "IP.MI: keine oder zu wenig Kursdaten",
+    "ISP.MI: keine oder zu wenig Kursdaten",
+    "LDO.MI: keine oder zu wenig Kursdaten",
+    "MB.MI: keine oder zu wenig Kursdaten",
+    "MONC.MI: keine oder zu wenig Kursdaten",
+    "NEXI.MI: keine oder zu wenig Kursdaten",
+    "PIRC.MI: keine oder zu wenig Kursdaten",
+    "PRY.MI: keine oder zu wenig Kursdaten",
+    "PST.MI: keine oder zu wenig Kursdaten",
+    "RACE.MI: keine oder zu wenig Kursdaten",
+    "REC_old.MI: keine oder zu wenig Kursdaten",
+    "SPM.MI: keine oder zu wenig Kursdaten",
+    "SRG.MI: keine oder zu wenig Kursdaten",
+    "STLAM.MI: keine oder zu wenig Kursdaten",
+    "TEN.MI: keine oder zu wenig Kursdaten",
+    "TIT.MI: keine oder zu wenig Kursdaten",
+    "TRN.MI: keine oder zu wenig Kursdaten",
+    "UCG.MI: keine oder zu wenig Kursdaten"
+  ],
   "fundamentaldaten": true
 }
