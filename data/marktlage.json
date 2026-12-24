@@ -1,0 +1,162 @@
+{
+  "lauf_utc": "2026-12-24T10:55:39",
+  "regeln": {
+    "korrektur": "Index unter 50-Tage-Schnitt oder Rendite 10 Tage < -3 %",
+    "titelspezifisch": "relative Stärke 10 Tage < -3 Prozentpunkte",
+    "stark titelspezifisch": "relative Stärke 10 Tage < -5 Prozentpunkte"
+  },
+  "maerkte": {
+    "CH": {
+      "index": "CHSPI (SPI-ETF)",
+      "datum": "2026-12-23",
+      "schluss": 180.08,
+      "ma50": 176.99,
+      "abstand_ma50_pct": 1.74,
+      "rendite_5t_pct": 2.63,
+      "rendite_10t_pct": 0.01,
+      "korrektur": false
+    },
+    "EU": {
+      "index": "SXXP.INDX",
+      "datum": "2026-12-24",
+      "schluss": 658.8,
+      "ma50": 646.84,
+      "abstand_ma50_pct": 1.85,
+      "rendite_5t_pct": 3.5,
+      "rendite_10t_pct": 1.7,
+      "korrektur": false
+    },
+    "US": {
+      "index": "GSPC.INDX",
+      "datum": "2026-12-23",
+      "schluss": 7378.44,
+      "ma50": 7411.45,
+      "abstand_ma50_pct": -0.45,
+      "rendite_5t_pct": 5.8,
+      "rendite_10t_pct": 1.66,
+      "korrektur": true
+    }
+  },
+  "positionen": [
+    {
+      "titel": "ABBN",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": 0.72,
+      "rendite_20t_pct": 10.64,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": 0.71,
+      "rel_20t_pct": 7.46,
+      "einstufung": "marktbedingt",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "BSLN",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": -4.56,
+      "rendite_20t_pct": 0.27,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": -4.57,
+      "rel_20t_pct": -2.9,
+      "einstufung": "titelspezifisch",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "CFR",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": -3.05,
+      "rendite_20t_pct": -0.83,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": -3.06,
+      "rel_20t_pct": -4.01,
+      "einstufung": "titelspezifisch",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "GALD",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": -3.58,
+      "rendite_20t_pct": 0.35,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": -3.59,
+      "rel_20t_pct": -2.82,
+      "einstufung": "titelspezifisch",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "HEIO.AS",
+      "markt": "EU",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": -3.77,
+      "rendite_20t_pct": -2.28,
+      "index_10t_pct": 0.16,
+      "rel_10t_pct": -3.93,
+      "rel_20t_pct": -7.24,
+      "einstufung": "titelspezifisch",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "PUB.PA",
+      "markt": "EU",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": -3.72,
+      "rendite_20t_pct": 3.25,
+      "index_10t_pct": 0.16,
+      "rel_10t_pct": -3.88,
+      "rel_20t_pct": -1.71,
+      "einstufung": "titelspezifisch",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "SOP.PA",
+      "markt": "EU",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": 4.21,
+      "rendite_20t_pct": 5.45,
+      "index_10t_pct": 0.16,
+      "rel_10t_pct": 4.05,
+      "rel_20t_pct": 0.5,
+      "einstufung": "marktbedingt",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "SRAIL",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": 1.54,
+      "rendite_20t_pct": 13.6,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": 1.52,
+      "rel_20t_pct": 10.43,
+      "einstufung": "marktbedingt",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "VZN",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": 2.43,
+      "rendite_20t_pct": 7.79,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": 2.42,
+      "rel_20t_pct": 4.62,
+      "einstufung": "marktbedingt",
+      "markt_korrektur": false
+    },
+    {
+      "titel": "NOVN",
+      "markt": "CH",
+      "datum": "2026-12-23",
+      "rendite_10t_pct": -2.16,
+      "rendite_20t_pct": 2.08,
+      "index_10t_pct": 0.01,
+      "rel_10t_pct": -2.17,
+      "rel_20t_pct": -1.1,
+      "einstufung": "marktbedingt",
+      "markt_korrektur": false
+    }
+  ]
+}
