@@ -109,500 +109,500 @@ BKW,,CH,Utilities,2026-12-23,115.3,CHF,31.97,107,59.53,44.44,10.34,2.05,gesenkt,
 DOCM,,CH,Healthcare,2026-12-23,15.55,CHF,30.21,108,27.07,5.56,2.8,100.0,gesenkt,,False,Punkte < 65; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
 ARBN,,CH,Industrials,2026-12-23,3.775,CHF,21.35,109,26.5,51.56,1.87,0.23,gesenkt,,False,Punkte < 65; Qualität < 50; Schätzungen gesenkt; Liquidität B
 RIEN,,CH,Industrials,2026-12-23,2.28,CHF,13.74,110,2.76,50.0,0.93,0.91,gesenkt,,False,Punkte < 65; Qualität < 50; Schätzungen gesenkt; Liquidität B
-PKO.WAR,Powszechna Kasa Oszczednosci Bank Polski SA,EU,Financial Services,2026-12-23,104.7,PLN,88.33,1,87.31,88.46,81.98,97.65,gestiegen,25.71,True,
-ING.WAR,ING Bank Śląski SA,EU,Financial Services,2026-12-23,456.2,PLN,81.75,2,86.16,84.87,60.78,97.45,gestiegen,10.22,True,
-EBP.WAR,Erste Bank Polska S.A.,EU,Financial Services,2026-12-23,736.8,PLN,81.69,3,80.82,68.47,81.98,99.18,gestiegen,27.35,True,
-PEO.WAR,Bank Polska Kasa Opieki SA,EU,Financial Services,2026-12-23,232.4,PLN,80.87,4,82.26,89.66,78.7,70.51,gestiegen,16.79,True,
-LOOMIS.ST,Loomis AB ser. B,EU,Industrials,2026-12-23,593.5,SEK,80.27,5,71.71,82.62,73.63,98.47,gestiegen,14.98,True,
-MBK.WAR,mBank SA,EU,Financial Services,2026-12-23,1465.5,PLN,80.08,6,83.02,69.07,72.55,98.83,gestiegen,12.86,True,
+PKO.WAR,Powszechna Kasa Oszczednosci Bank Polski SA,EU,Financial Services,2026-12-23,104.7,PLN,88.37,1,87.31,88.46,82.08,97.73,gestiegen,25.71,True,
+ING.WAR,ING Bank Śląski SA,EU,Financial Services,2026-12-23,456.2,PLN,81.91,2,86.16,85.39,60.78,97.6,gestiegen,10.22,True,
+EBP.WAR,Erste Bank Polska S.A.,EU,Financial Services,2026-12-23,736.8,PLN,81.74,3,80.82,68.47,82.09,99.29,gestiegen,27.35,True,
+PEO.WAR,Bank Polska Kasa Opieki SA,EU,Financial Services,2026-12-23,232.4,PLN,80.88,4,82.26,89.66,78.6,70.71,gestiegen,16.79,True,
+LOOMIS.ST,Loomis AB ser. B,EU,Industrials,2026-12-23,593.5,SEK,80.45,5,71.93,82.92,73.73,98.57,gestiegen,14.98,True,
+MBK.WAR,mBank SA,EU,Financial Services,2026-12-23,1465.5,PLN,80.11,6,83.02,69.07,72.65,98.88,gestiegen,12.86,True,
 ORNBV.HE,Orion Oyj B,EU,Healthcare,2026-12-23,105.9,EUR,77.87,7,94.01,36.68,82.4,99.49,gestiegen,17.63,False,Bewertung < 50
-BCP.LS,Banco Comercial Portugues,EU,Financial Services,2026-12-23,1.0735,EUR,77.74,8,78.04,62.25,81.02,92.58,gestiegen,21.56,True,
-UNI.MC,Unicaja Banco SA,EU,Financial Services,2026-12-23,3.102,EUR,76.59,9,67.09,97.4,54.47,92.5,gestiegen,6.65,True,
-A5G.IR,AIB Group PLC,EU,Financial Services,2026-12-23,10.63,EUR,76.38,10,78.42,68.93,67.1,94.23,gestiegen,12.2,True,
-REP.MC,Repsol S.A.,EU,Energy,2026-12-23,28.08,EUR,75.12,11,70.64,85.0,50.94,99.69,gestiegen,-26.02,True,
-BBVA.MC,Banco Bilbao Vizcaya Argentaria SA,EU,Financial Services,2026-12-23,21.68,EUR,74.98,12,83.01,64.53,64.03,89.69,gestiegen,12.51,True,
-SOBI.ST,Swedish Orphan Biovitrum AB (publ),EU,Healthcare,2026-12-23,518.5,SEK,74.92,13,78.33,45.71,81.06,98.62,gestiegen,17.32,False,Bewertung < 50
-BAMNB.AS,Koninklijke BAM Groep NV,EU,Industrials,2026-12-23,14.4,EUR,74.9,14,71.64,70.11,65.64,97.35,gestiegen,8.29,True,
-EMG.LSE,Man Group PLC,EU,Financial Services,2026-12-23,294.0,GBX,74.61,15,69.55,77.89,59.85,96.53,gestiegen,6.44,True,
-RBI.VI,Raiffeisen Bank International AG,EU,Financial Services,2026-12-23,61.75,EUR,74.56,16,64.06,62.71,79.23,99.29,gestiegen,17.82,True,
-EVO.ST,Evolution AB (publ),EU,Consumer Cyclical,2026-12-23,909.6,SEK,73.98,17,94.81,54.63,49.61,97.4,unverändert,13.2,True,
-CCC.LSE,Computacenter PLC,EU,Technology,2026-12-23,5110.0,GBX,73.89,18,69.22,65.71,67.4,99.23,gestiegen,8.86,True,
-TTE.PA,TotalEnergies SE,EU,Energy,2026-12-23,79.03,EUR,73.73,19,73.97,75.0,52.52,98.32,gestiegen,-9.88,True,
-OMV.VI,OMV Aktiengesellschaft,EU,Energy,2026-12-23,69.5,EUR,73.66,20,68.67,81.67,51.48,98.88,gestiegen,-12.41,True,
-MIL.WAR,Bank Millennium S.A.,EU,Financial Services,2026-12-23,20.81,PLN,73.51,21,73.36,40.21,89.07,95.92,gestiegen,30.09,False,Bewertung < 50
-EQNR.OL,Equinor ASA,EU,Energy,2026-12-23,384.1,NOK,73.47,22,85.8,60.0,51.26,99.59,gestiegen,-15.46,True,
-IPN.PA,Ipsen SA,EU,Healthcare,2026-12-23,177.7,EUR,73.45,23,77.2,74.19,48.73,97.81,gestiegen,-8.07,True,
-ASML.AS,ASML Holding N.V.,EU,Technology,2026-12-23,1262.2,EUR,73.24,24,93.94,30.86,93.19,70.26,gestiegen,37.55,False,Bewertung < 50
-KESKOB.HE,Kesko Oyj,EU,Consumer Defensive,2026-12-23,26.28,EUR,73.18,25,48.47,69.99,86.13,98.06,gestiegen,20.83,False,Qualität < 50
-ML.PA,Compagnie Generale des Etablissements Michelin SCA,EU,Consumer Cyclical,2026-12-23,32.94,EUR,73.12,26,68.97,85.19,52.65,89.85,unverändert,15.82,True,
-ALE.WAR,Allegro.eu S.A.,EU,Consumer Cyclical,2026-12-23,75.5,PLN,73.09,27,81.16,22.22,92.86,99.85,gestiegen,31.07,False,Bewertung < 50
-LPP.WAR,LPP S.A.,EU,Consumer Cyclical,2026-12-23,32420.0,PLN,72.61,28,84.28,30.94,81.44,96.17,gestiegen,15.97,False,Bewertung < 50
-FRO.OL,Frontline Ltd,EU,Energy,2026-12-23,496.1,NOK,72.57,29,87.28,55.0,50.62,99.9,gestiegen,-39.37,True,
-INVE-B.ST,Investor AB ser. B,EU,Financial Services,2026-12-23,426.15,SEK,72.46,30,90.99,58.95,45.81,94.85,gestiegen,-55.33,True,
-NTGY.MC,Naturgy Energy Group SA,EU,Utilities,2026-12-23,31.74,EUR,72.35,31,65.89,87.81,48.08,93.06,gestiegen,-3.32,True,
-ERIC-B.ST,Telefonaktiebolaget LM Ericsson (publ),EU,Technology,2026-12-23,112.75,SEK,72.26,32,76.87,74.16,49.82,91.02,gestiegen,1.98,True,
-DNB.OL,DnB ASA,EU,Financial Services,2026-12-23,319.4,NOK,72.19,33,79.47,62.67,56.66,92.58,gestiegen,7.89,True,
-ARGX.BR,Argen-X,EU,Healthcare,2026-12-23,1081.0,EUR,71.79,34,88.83,15.71,90.01,93.57,gestiegen,35.41,False,Bewertung < 50
-ASM.AS,ASM International NV,EU,Technology,2026-12-23,617.2,EUR,71.78,35,89.69,29.27,95.98,67.81,gestiegen,43.67,False,Bewertung < 50
-UCB.BR,UCB SA,EU,Healthcare,2026-12-23,298.9,EUR,71.56,36,81.52,34.35,80.27,92.24,gestiegen,14.44,False,Bewertung < 50
-AALB.AS,Aalberts Industries NV,EU,Industrials,2026-12-23,41.22,EUR,71.46,37,51.54,71.83,73.82,97.91,gestiegen,14.55,True,
-BP.LSE,BP PLC,EU,Energy,2026-12-23,564.1,GBX,71.18,38,60.63,85.0,50.11,96.07,gestiegen,-32.91,True,
-BFT.WAR,Benefit Systems SA,EU,Consumer Cyclical,2026-12-23,7000.0,PLN,70.84,39,78.77,25.95,83.05,99.8,gestiegen,20.01,False,Bewertung < 50
-VER.VI,VERBUND AG,EU,Utilities,2026-12-23,67.3,EUR,70.83,40,67.06,33.84,95.88,91.43,gestiegen,53.16,False,Bewertung < 50
-AENA.MC,Aena SA,EU,Industrials,2026-12-23,28.34,EUR,70.74,41,84.61,63.91,43.31,92.76,unverändert,4.92,True,
-NDX1.XETRA,Nordex SE,EU,Industrials,2026-12-23,40.86,EUR,70.68,42,82.17,44.35,85.18,68.27,gestiegen,17.83,False,Bewertung < 50
-HEXA-B.ST,Hexagon AB (publ),EU,Technology,2026-12-23,108.5,SEK,70.57,43,84.19,40.76,69.31,88.98,gestiegen,10.99,False,Bewertung < 50
-ANDR.VI,Andritz AG,EU,Industrials,2026-12-23,85.9,EUR,70.56,44,70.0,76.74,47.66,92.3,unverändert,13.03,True,
-BGEO.LSE,Lion Finance Group PLC,EU,Financial Services,2026-12-23,13670.0,GBX,70.55,45,63.07,50.05,79.38,96.33,gestiegen,15.65,True,
-DHL.XETRA,Deutsche Post AG,EU,Industrials,2026-12-23,58.56,EUR,70.48,46,54.89,75.16,65.86,93.78,gestiegen,10.27,True,
-ATCO-A.ST,Atlas Copco AB Series A,EU,Industrials,2026-12-23,195.65,SEK,70.13,47,87.3,20.78,83.5,89.34,gestiegen,23.77,False,Bewertung < 50
-ENG.MC,Enagás S.A.,EU,Utilities,2026-12-23,17.94,EUR,69.93,48,53.75,55.34,82.12,97.19,gestiegen,24.49,False,Punkte < 70
-ACP.WAR,Asseco Poland S.A.,EU,Technology,2026-12-23,260.8,PLN,69.8,49,71.12,96.0,49.73,60.15,gestiegen,2.22,False,Punkte < 70
-SOP.PA,Sopra Steria Group SA,EU,Technology,2026-12-23,203.0,EUR,69.76,50,55.42,88.32,48.76,94.34,unverändert,10.61,False,Punkte < 70
-G1A.XETRA,GEA GROUP,EU,Industrials,2026-12-23,72.25,EUR,69.69,51,74.96,50.74,63.75,92.91,unverändert,13.31,False,Punkte < 70
-VAR.OL,Var Energi ASA,EU,Energy,2026-12-23,44.07,NOK,69.51,52,91.64,56.67,52.08,74.13,gestiegen,-15.11,False,Punkte < 70
-TGS.OL,TGS NOPEC Geophysical Company ASA,EU,Energy,2026-12-23,149.7,NOK,69.32,53,62.11,38.33,85.41,98.72,gestiegen,40.8,False,Punkte < 70; Bewertung < 50
-DANSKE.CO,Danske Bank A/S,EU,Financial Services,2026-12-23,365.6,DKK,69.26,54,76.73,49.6,59.69,94.59,gestiegen,11.17,False,Punkte < 70; Bewertung < 50
-ALSYDB.CO,AL Sydbank A/S,EU,Financial Services,2026-12-23,729.0,DKK,69.21,55,66.8,30.4,88.65,97.04,gestiegen,29.3,False,Punkte < 70; Bewertung < 50
-BIRG.IR,Bank of Ireland Group PLC,EU,Financial Services,2026-12-23,18.125,EUR,69.18,56,64.32,62.47,64.07,91.22,unverändert,13.54,False,Punkte < 70
-SHELL.AS,Shell PLC,EU,Energy,2026-12-23,45.725,EUR,69.1,57,70.94,61.67,51.57,97.55,gestiegen,-14.7,False,Punkte < 70
-SB1NO.OL,SpareBank 1 Sør-Norge ASA,EU,Financial Services,2026-12-23,225.0,NOK,69.0,58,77.33,56.46,51.84,93.62,unverändert,9.14,False,Punkte < 70
-ABN.AS,ABN Amro Group NV,EU,Financial Services,2026-12-23,38.1,EUR,68.93,59,60.21,51.54,74.35,96.99,gestiegen,15.05,False,Punkte < 70
-CON.XETRA,Continental Aktiengesellschaft,EU,Consumer Cyclical,2026-12-23,78.72,EUR,68.77,60,72.19,65.68,73.91,61.07,gestiegen,13.64,False,Punkte < 70
-WKL.AS,Wolters Kluwer N.V.,EU,Industrials,2026-12-23,97.62,EUR,68.75,61,84.57,70.36,56.09,58.83,unverändert,10.83,False,Punkte < 70
-KOG.OL,Kongsberg Gruppen ASA,EU,Industrials,2026-12-23,405.0,NOK,68.65,62,86.88,8.51,82.56,99.08,unverändert,58.57,False,Punkte < 70; Bewertung < 50
-SECT-B.ST,Sectra AB (publ),EU,Healthcare,2026-12-23,420.6,SEK,68.62,63,86.37,13.0,81.65,95.2,gestiegen,16.22,False,Punkte < 70; Bewertung < 50
-BNP.PA,BNP Paribas SA,EU,Financial Services,2026-12-23,95.3,EUR,68.61,64,58.34,86.95,44.6,91.12,gesenkt,13.81,False,Punkte < 70; Schätzungen gesenkt
-IAG.LSE,International Consolidated Airlines Group S.A,EU,Industrials,2026-12-23,463.3,GBX,68.54,65,85.83,82.36,39.34,61.84,gesenkt,16.18,False,Punkte < 70; Schätzungen gesenkt
-VOLV-B.ST,AB Volvo (publ),EU,Industrials,2026-12-23,353.2,SEK,68.44,66,59.84,66.47,65.2,87.86,unverändert,18.52,False,Punkte < 70
-KTY.WAR,Grupa KĘTY SA,EU,Basic Materials,2026-12-23,1160.0,PLN,68.22,67,82.38,44.44,71.79,72.24,gestiegen,11.6,False,Punkte < 70; Bewertung < 50
-PKN.WAR,Polski Koncern Naftowy ORLEN SA,EU,Energy,2026-12-23,124.62,PLN,68.14,68,61.34,88.33,53.13,71.84,gestiegen,-7.87,False,Punkte < 70
-RR.LSE,Rolls-Royce Holdings PLC,EU,Industrials,2026-12-23,1494.4,GBX,68.02,69,94.24,12.35,75.08,89.46,gestiegen,15.61,False,Punkte < 70; Bewertung < 50
-SEB-A.ST,Skandinaviska Enskilda Banken AB (publ),EU,Financial Services,2026-12-23,206.4,SEK,68.02,70,74.13,44.37,65.88,91.07,unverändert,16.48,False,Punkte < 70; Bewertung < 50
-SAVE.ST,Nordnet AB,EU,Financial Services,2026-12-23,359.4,SEK,67.95,71,94.88,17.02,63.58,96.68,unverändert,14.91,False,Punkte < 70; Bewertung < 50
-MYCR.ST,Mycronic publ AB,EU,Industrials,2026-12-23,307.8,SEK,67.94,72,93.36,24.99,58.09,95.82,gestiegen,5.5,False,Punkte < 70; Bewertung < 50
-SSAB-B.ST,SSAB AB (publ),EU,Basic Materials,2026-12-23,97.66,SEK,67.77,73,39.49,52.99,95.56,93.93,gestiegen,41.43,False,Punkte < 70; Qualität < 50
-PUIG.MC,Puig Brands SA,EU,Consumer Defensive,2026-12-23,21.66,EUR,67.66,74,69.85,52.87,56.25,97.14,gestiegen,9.18,False,Punkte < 70
-RILBA.CO,Ringkjoebing Landbobank A/S,EU,Financial Services,2026-12-23,1691.0,DKK,67.66,75,84.96,19.46,75.51,92.14,gestiegen,16.28,False,Punkte < 70; Bewertung < 50
-HIK.LSE,Hikma Pharmaceuticals PLC,EU,Healthcare,2026-12-23,1733.0,GBX,67.6,76,64.38,97.14,24.58,89.29,gesenkt,5.38,False,Punkte < 70; Schätzungen gesenkt
-PUB.PA,Publicis Groupe SA,EU,Communication Services,2026-12-23,104.85,EUR,67.52,77,68.89,54.46,59.99,91.17,gestiegen,11.07,False,Punkte < 70
-KRX.IR,Kingspan Group plc,EU,Industrials,2026-12-23,91.95,EUR,67.46,78,60.76,32.17,90.4,92.96,gestiegen,29.48,False,Punkte < 70; Bewertung < 50
-NXT.LSE,Next PLC,EU,Consumer Cyclical,2026-12-23,14995.0,GBX,67.4,79,85.5,30.13,63.32,91.94,unverändert,16.62,False,Punkte < 70; Bewertung < 50
-GTT.PA,Gaztransport & Technigaz SAS,EU,Energy,2026-12-23,204.6,EUR,67.34,80,97.62,28.33,50.6,91.63,unverändert,8.91,False,Punkte < 70; Bewertung < 50
-STB.OL,Storebrand ASA,EU,Financial Services,2026-12-23,207.8,NOK,67.34,81,81.59,28.93,69.06,91.84,unverändert,19.31,False,Punkte < 70; Bewertung < 50
-BATS.LSE,British American Tobacco PLC,EU,Consumer Defensive,2026-12-23,4565.0,GBX,67.31,82,68.92,76.27,39.41,88.57,unverändert,6.59,False,Punkte < 70
-IDR.MC,Indra A,EU,Technology,2026-12-23,70.84,EUR,67.27,83,78.27,57.05,68.92,61.48,gestiegen,15.03,False,Punkte < 70
-SHB-A.ST,Svenska Handelsbanken AB (publ),EU,Financial Services,2026-12-23,158.05,SEK,66.63,84,71.7,50.73,52.25,96.89,gestiegen,7.59,False,Punkte < 70
-TREL-B.ST,Trelleborg AB (publ),EU,Industrials,2026-12-23,490.0,SEK,66.63,85,69.44,33.16,76.44,91.99,gestiegen,19.87,False,Punkte < 70; Bewertung < 50
-AZA.ST,Avanza Bank Holding AB (publ),EU,Financial Services,2026-12-23,386.8,SEK,66.57,86,94.89,28.0,53.74,88.32,unverändert,9.52,False,Punkte < 70; Bewertung < 50
-DEMANT.CO,Demant A/S,EU,Healthcare,2026-12-23,413.0,DKK,66.3,87,60.3,27.14,86.52,98.98,gestiegen,18.86,False,Punkte < 70; Bewertung < 50
+BCP.LS,Banco Comercial Portugues,EU,Financial Services,2026-12-24,1.0815,EUR,77.48,8,78.04,62.25,81.02,91.28,gestiegen,21.56,True,
+UNI.MC,Unicaja Banco SA,EU,Financial Services,2026-12-24,3.118,EUR,76.45,9,67.09,97.4,54.63,91.58,gestiegen,6.65,True,
+A5G.IR,AIB Group PLC,EU,Financial Services,2026-12-24,10.66,EUR,76.04,10,78.42,68.93,67.1,92.55,gestiegen,12.2,True,
+REP.MC,Repsol S.A.,EU,Energy,2026-12-24,27.95,EUR,75.12,11,70.64,85.0,50.94,99.69,gestiegen,-26.02,True,
+SOBI.ST,Swedish Orphan Biovitrum AB (publ),EU,Healthcare,2026-12-23,518.5,SEK,74.93,12,78.33,45.71,81.06,98.67,gestiegen,17.32,False,Bewertung < 50
+BAMNB.AS,Koninklijke BAM Groep NV,EU,Industrials,2026-12-24,14.44,EUR,74.81,13,71.58,70.11,65.64,96.99,gestiegen,8.29,True,
+BBVA.MC,Banco Bilbao Vizcaya Argentaria SA,EU,Financial Services,2026-12-24,21.81,EUR,74.79,14,83.01,64.53,64.03,88.75,gestiegen,12.51,True,
+RBI.VI,Raiffeisen Bank International AG,EU,Financial Services,2026-12-23,61.75,EUR,74.54,15,64.06,62.71,79.13,99.34,gestiegen,17.82,True,
+EMG.LSE,Man Group PLC,EU,Financial Services,2026-12-24,294.4,GBX,74.45,16,69.55,77.89,59.95,95.61,gestiegen,6.44,True,
+EVO.ST,Evolution AB (publ),EU,Consumer Cyclical,2026-12-23,909.6,SEK,73.99,17,94.81,54.63,49.61,97.45,unverändert,13.2,True,
+TTE.PA,TotalEnergies SE,EU,Energy,2026-12-24,78.89,EUR,73.73,18,73.97,75.0,52.52,98.32,gestiegen,-9.88,True,
+CCC.LSE,Computacenter PLC,EU,Technology,2026-12-24,5125.0,GBX,73.7,19,69.22,65.71,67.3,98.42,gestiegen,8.86,True,
+OMV.VI,OMV Aktiengesellschaft,EU,Energy,2026-12-23,69.5,EUR,73.69,20,68.67,81.67,51.48,99.03,gestiegen,-12.41,True,
+MIL.WAR,Bank Millennium S.A.,EU,Financial Services,2026-12-23,20.81,PLN,73.6,21,73.36,40.21,89.17,96.22,gestiegen,30.09,False,Bewertung < 50
+IPN.PA,Ipsen SA,EU,Healthcare,2026-12-24,178.4,EUR,73.48,22,77.2,74.19,48.83,97.81,gestiegen,-8.07,True,
+EQNR.OL,Equinor ASA,EU,Energy,2026-12-23,384.1,NOK,73.47,23,85.8,60.0,51.26,99.59,gestiegen,-15.46,True,
+ML.PA,Compagnie Generale des Etablissements Michelin SCA,EU,Consumer Cyclical,2026-12-24,33.14,EUR,73.14,24,68.97,85.19,52.6,90.0,unverändert,15.82,True,
+ALE.WAR,Allegro.eu S.A.,EU,Consumer Cyclical,2026-12-23,75.5,PLN,73.09,25,81.16,22.22,92.86,99.85,gestiegen,31.07,False,Bewertung < 50
+KESKOB.HE,Kesko Oyj,EU,Consumer Defensive,2026-12-23,26.28,EUR,72.99,26,48.47,69.08,86.23,98.11,gestiegen,20.83,False,Qualität < 50
+ASML.AS,ASML Holding N.V.,EU,Technology,2026-12-24,1271.8,EUR,72.85,27,93.94,30.86,93.19,68.29,gestiegen,37.55,False,Bewertung < 50
+IDR.MC,Indra A,EU,Technology,2026-12-24,71.28,EUR,72.75,28,78.27,57.05,68.92,88.88,gestiegen,15.03,True,
+LPP.WAR,LPP S.A.,EU,Consumer Cyclical,2026-12-23,32420.0,PLN,72.68,29,84.28,30.94,81.44,96.53,gestiegen,15.97,False,Bewertung < 50
+FRO.OL,Frontline Ltd,EU,Energy,2026-12-23,496.1,NOK,72.57,30,87.28,55.0,50.62,99.9,gestiegen,-39.37,True,
+INVE-B.ST,Investor AB ser. B,EU,Financial Services,2026-12-23,426.15,SEK,72.55,31,90.99,58.95,45.91,95.2,gestiegen,-55.33,True,
+NTGY.MC,Naturgy Energy Group SA,EU,Utilities,2026-12-24,31.8,EUR,72.38,32,65.89,87.81,48.19,93.06,gestiegen,-3.32,True,
+ERIC-B.ST,Telefonaktiebolaget LM Ericsson (publ),EU,Technology,2026-12-23,112.75,SEK,72.35,33,76.87,74.16,49.93,91.33,gestiegen,1.98,True,
+DNB.OL,DnB ASA,EU,Financial Services,2026-12-23,319.4,NOK,72.28,34,79.47,62.67,56.77,92.91,gestiegen,7.89,True,
+ARGX.BR,Argen-X,EU,Healthcare,2026-12-24,1088.5,EUR,71.52,35,88.83,15.71,90.11,92.09,gestiegen,35.41,False,Bewertung < 50
+UCB.BR,UCB SA,EU,Healthcare,2026-12-24,299.0,EUR,71.52,36,81.52,34.35,80.27,92.04,gestiegen,14.44,False,Bewertung < 50
+AALB.AS,Aalberts Industries NV,EU,Industrials,2026-12-24,41.64,EUR,71.45,37,51.76,71.83,73.82,97.55,gestiegen,14.55,True,
+VER.VI,VERBUND AG,EU,Utilities,2026-12-23,67.3,EUR,71.24,38,67.06,35.43,95.88,91.48,gestiegen,53.16,False,Bewertung < 50
+BP.LSE,BP PLC,EU,Energy,2026-12-24,561.7,GBX,71.2,39,60.63,85.0,50.11,96.17,gestiegen,-32.91,True,
+ASM.AS,ASM International NV,EU,Technology,2026-12-24,623.2,EUR,71.09,40,89.62,29.27,95.87,64.59,gestiegen,43.67,False,Bewertung < 50
+BFT.WAR,Benefit Systems SA,EU,Consumer Cyclical,2026-12-23,7000.0,PLN,70.87,41,78.77,25.95,83.15,99.8,gestiegen,20.01,False,Bewertung < 50
+NDX1.XETRA,Nordex SE,EU,Industrials,2026-12-23,40.86,EUR,70.73,42,82.39,44.35,84.97,68.42,gestiegen,17.83,False,Bewertung < 50
+AENA.MC,Aena SA,EU,Industrials,2026-12-24,28.5,EUR,70.72,43,84.61,63.91,43.31,92.65,unverändert,4.92,True,
+HEXA-B.ST,Hexagon AB (publ),EU,Technology,2026-12-23,108.5,SEK,70.67,44,84.19,40.76,69.42,89.34,gestiegen,10.99,False,Bewertung < 50
+DHL.XETRA,Deutsche Post AG,EU,Industrials,2026-12-23,58.56,EUR,70.62,45,55.11,75.16,65.96,94.03,gestiegen,10.27,True,
+ANDR.VI,Andritz AG,EU,Industrials,2026-12-23,85.9,EUR,70.59,46,70.21,76.28,47.66,92.7,unverändert,13.03,True,
+BGEO.LSE,Lion Finance Group PLC,EU,Financial Services,2026-12-24,13820.0,GBX,70.2,47,63.07,50.05,79.48,94.49,gestiegen,15.65,True,
+ATCO-A.ST,Atlas Copco AB Series A,EU,Industrials,2026-12-23,195.65,SEK,70.19,48,87.3,20.78,83.6,89.54,gestiegen,23.77,False,Bewertung < 50
+ACP.WAR,Asseco Poland S.A.,EU,Technology,2026-12-23,260.8,PLN,69.83,49,71.12,96.0,49.83,60.2,gestiegen,2.22,False,Punkte < 70
+SOP.PA,Sopra Steria Group SA,EU,Technology,2026-12-24,202.6,EUR,69.82,50,55.42,88.32,48.66,94.74,unverändert,10.61,False,Punkte < 70
+ENG.MC,Enagás S.A.,EU,Utilities,2026-12-24,17.81,EUR,69.81,51,53.75,55.34,81.2,97.73,gestiegen,24.57,False,Punkte < 70
+G1A.XETRA,GEA GROUP,EU,Industrials,2026-12-23,72.25,EUR,69.7,52,75.18,50.29,63.75,93.16,unverändert,13.31,False,Punkte < 70
+VAR.OL,Var Energi ASA,EU,Energy,2026-12-23,44.07,NOK,69.53,53,91.64,56.67,52.08,74.23,gestiegen,-15.11,False,Punkte < 70
+TGS.OL,TGS NOPEC Geophysical Company ASA,EU,Energy,2026-12-23,149.7,NOK,69.35,54,62.11,38.33,85.51,98.78,gestiegen,40.8,False,Punkte < 70; Bewertung < 50
+ALSYDB.CO,AL Sydbank A/S,EU,Financial Services,2026-12-23,729.0,DKK,69.23,55,66.8,30.4,88.65,97.14,gestiegen,29.3,False,Punkte < 70; Bewertung < 50
+DANSKE.CO,Danske Bank A/S,EU,Financial Services,2026-12-23,365.6,DKK,69.2,56,76.73,49.07,59.69,94.95,gestiegen,11.17,False,Punkte < 70; Bewertung < 50
+SHELL.AS,Shell PLC,EU,Energy,2026-12-24,45.805,EUR,69.09,57,70.94,61.67,51.57,97.5,gestiegen,-14.7,False,Punkte < 70
+SB1NO.OL,SpareBank 1 Sør-Norge ASA,EU,Financial Services,2026-12-23,225.0,NOK,69.03,58,77.33,56.46,51.84,93.78,unverändert,9.14,False,Punkte < 70
+BIRG.IR,Bank of Ireland Group PLC,EU,Financial Services,2026-12-24,18.22,EUR,68.89,59,64.32,63.0,64.07,89.13,unverändert,13.54,False,Punkte < 70
+WKL.AS,Wolters Kluwer N.V.,EU,Industrials,2026-12-24,97.88,EUR,68.88,60,84.57,70.36,56.09,59.49,unverändert,10.83,False,Punkte < 70
+KOG.OL,Kongsberg Gruppen ASA,EU,Industrials,2026-12-23,405.0,NOK,68.67,61,86.88,8.51,82.56,99.18,unverändert,58.57,False,Punkte < 70; Bewertung < 50
+ABN.AS,ABN Amro Group NV,EU,Financial Services,2026-12-24,38.42,EUR,68.67,62,60.21,51.54,74.35,95.66,gestiegen,15.05,False,Punkte < 70
+BNP.PA,BNP Paribas SA,EU,Financial Services,2026-12-24,95.51,EUR,68.66,63,58.34,87.48,44.71,90.56,gesenkt,13.81,False,Punkte < 70; Schätzungen gesenkt
+SECT-B.ST,Sectra AB (publ),EU,Healthcare,2026-12-23,420.6,SEK,68.65,64,86.37,13.0,81.65,95.36,gestiegen,16.22,False,Punkte < 70; Bewertung < 50
+IAG.LSE,International Consolidated Airlines Group S.A,EU,Industrials,2026-12-24,464.7,GBX,68.57,65,86.05,82.66,39.34,61.28,gesenkt,16.18,False,Punkte < 70; Schätzungen gesenkt
+VOLV-B.ST,AB Volvo (publ),EU,Industrials,2026-12-23,353.2,SEK,68.55,66,60.06,66.62,65.1,88.01,unverändert,18.52,False,Punkte < 70
+CON.XETRA,Continental Aktiengesellschaft,EU,Consumer Cyclical,2026-12-23,78.72,EUR,68.46,67,72.19,64.13,74.01,61.35,gestiegen,13.64,False,Punkte < 70
+KTY.WAR,Grupa KĘTY SA,EU,Basic Materials,2026-12-23,1160.0,PLN,68.25,68,82.38,44.44,71.89,72.24,gestiegen,11.6,False,Punkte < 70; Bewertung < 50
+PKN.WAR,Polski Koncern Naftowy ORLEN SA,EU,Energy,2026-12-23,124.62,PLN,68.18,69,61.34,88.33,53.13,72.04,gestiegen,-7.87,False,Punkte < 70
+MYCR.ST,Mycronic publ AB,EU,Industrials,2026-12-23,307.8,SEK,68.01,70,93.3,24.99,58.19,96.12,gestiegen,5.5,False,Punkte < 70; Bewertung < 50
+SAVE.ST,Nordnet AB,EU,Financial Services,2026-12-23,359.4,SEK,68.01,71,94.88,17.28,63.58,96.63,unverändert,14.91,False,Punkte < 70; Bewertung < 50
+IMB.LSE,Imperial Brands PLC,EU,Consumer Defensive,2026-12-24,3835.0,GBX,67.89,72,79.13,92.03,37.08,59.39,unverändert,8.96,False,Punkte < 70
+PUIG.MC,Puig Brands SA,EU,Consumer Defensive,2026-12-24,21.86,EUR,67.83,73,69.85,52.87,56.25,98.01,gestiegen,9.18,False,Punkte < 70
+SSAB-B.ST,SSAB AB (publ),EU,Basic Materials,2026-12-23,97.66,SEK,67.8,74,39.43,52.99,95.56,94.18,gestiegen,41.43,False,Punkte < 70; Qualität < 50
+SEB-A.ST,Skandinaviska Enskilda Banken AB (publ),EU,Financial Services,2026-12-23,206.4,SEK,67.8,75,74.13,44.89,64.25,91.38,unverändert,16.65,False,Punkte < 70; Bewertung < 50
+RILBA.CO,Ringkjoebing Landbobank A/S,EU,Financial Services,2026-12-23,1691.0,DKK,67.75,76,84.96,19.46,75.61,92.45,gestiegen,16.28,False,Punkte < 70; Bewertung < 50
+PUB.PA,Publicis Groupe SA,EU,Communication Services,2026-12-24,105.75,EUR,67.63,77,68.89,54.46,59.99,91.73,gestiegen,11.07,False,Punkte < 70
+BATS.LSE,British American Tobacco PLC,EU,Consumer Defensive,2026-12-24,4520.0,GBX,67.5,78,68.92,76.27,39.31,89.64,unverändert,6.59,False,Punkte < 70
+NXT.LSE,Next PLC,EU,Consumer Cyclical,2026-12-24,14980.0,GBX,67.47,79,85.5,30.13,63.22,92.4,unverändert,16.62,False,Punkte < 70; Bewertung < 50
+RR.LSE,Rolls-Royce Holdings PLC,EU,Industrials,2026-12-24,1500.0,GBX,67.43,80,94.24,12.35,73.44,88.57,gestiegen,15.61,False,Punkte < 70; Bewertung < 50
+HIK.LSE,Hikma Pharmaceuticals PLC,EU,Healthcare,2026-12-24,1733.0,GBX,67.38,81,64.38,97.14,24.48,88.32,gesenkt,5.38,False,Punkte < 70; Schätzungen gesenkt
+STB.OL,Storebrand ASA,EU,Financial Services,2026-12-23,207.8,NOK,67.35,82,81.59,28.93,69.06,91.89,unverändert,19.31,False,Punkte < 70; Bewertung < 50
+GTT.PA,Gaztransport & Technigaz SAS,EU,Energy,2026-12-24,205.8,EUR,67.26,83,97.62,28.33,50.6,91.22,unverändert,8.91,False,Punkte < 70; Bewertung < 50
+KRX.IR,Kingspan Group plc,EU,Industrials,2026-12-24,92.3,EUR,67.11,84,60.98,32.02,90.4,91.07,gestiegen,29.48,False,Punkte < 70; Bewertung < 50
+SHB-A.ST,Svenska Handelsbanken AB (publ),EU,Financial Services,2026-12-23,158.05,SEK,66.7,85,71.7,50.73,52.36,97.09,gestiegen,7.59,False,Punkte < 70
+TREL-B.ST,Trelleborg AB (publ),EU,Industrials,2026-12-23,490.0,SEK,66.66,86,69.44,33.16,76.44,92.14,gestiegen,19.87,False,Punkte < 70; Bewertung < 50
+AZA.ST,Avanza Bank Holding AB (publ),EU,Financial Services,2026-12-23,386.8,SEK,66.64,87,94.89,28.0,53.74,88.67,unverändert,9.52,False,Punkte < 70; Bewertung < 50
 ATS.VI,AT & S Austria Technologie & Systemtechnik Aktiengesellschaft,EU,Technology,2026-12-23,101.2,EUR,66.3,88,61.2,32.0,99.8,74.95,gestiegen,,False,Punkte < 70; Bewertung < 50
-AKER.OL,Aker ASA,EU,Industrials,2026-12-23,1016.0,NOK,66.12,89,88.05,59.71,40.17,73.67,gestiegen,-82.45,False,Punkte < 70
-AM.PA,Dassault Aviation SA,EU,Industrials,2026-12-23,371.8,EUR,66.04,90,70.78,53.45,54.97,88.47,unverändert,19.81,False,Punkte < 70
-HEIO.AS,Heineken Holding NV,EU,Consumer Defensive,2026-12-23,79.2,EUR,65.95,91,56.14,67.02,53.06,95.46,unverändert,15.78,False,Punkte < 70
-AIXA.XETRA,AIXTRON SE,EU,Technology,2026-12-23,30.12,EUR,65.92,92,63.13,30.35,98.36,74.03,gestiegen,127.98,False,Punkte < 70; Bewertung < 50
-GMAB.CO,Genmab A/S,EU,Healthcare,2026-12-23,3688.0,DKK,65.89,93,65.81,18.57,86.21,99.74,gestiegen,31.6,False,Punkte < 70; Bewertung < 50
-ZAL.XETRA,Zalando SE,EU,Consumer Cyclical,2026-12-23,26.46,EUR,65.86,94,52.31,47.22,81.52,89.9,gestiegen,16.77,False,Punkte < 70; Bewertung < 50
-ISS.CO,ISS A/S,EU,Industrials,2026-12-23,321.4,DKK,65.85,95,56.08,50.14,66.94,98.78,unverändert,18.01,False,Punkte < 70
-MKS.LSE,Marks and Spencer Group PLC,EU,Consumer Cyclical,2026-12-23,426.9,GBX,65.84,96,54.58,36.28,83.31,97.86,gestiegen,38.7,False,Punkte < 70; Bewertung < 50
-AGN.AS,Aegon NV,EU,Financial Services,2026-12-23,8.046,EUR,65.83,97,48.15,65.21,66.83,91.89,gestiegen,10.15,False,Punkte < 70; Qualität < 50
-VPK.AS,Koninklijke Vopak NV,EU,Energy,2026-12-23,60.85,EUR,65.66,98,77.3,9.17,81.88,98.52,gestiegen,16.9,False,Punkte < 70; Bewertung < 50
-VIE.PA,Veolia Environnement VE SA,EU,Industrials,2026-12-23,35.97,EUR,65.26,99,46.61,86.56,45.12,91.79,unverändert,8.93,False,Punkte < 70; Qualität < 50
-CARL-B.CO,Carlsberg A/S,EU,Consumer Defensive,2026-12-23,1034.5,DKK,65.14,100,64.88,57.91,50.67,92.65,unverändert,8.01,False,Punkte < 70
-SPX.LSE,Spirax Group plc,EU,Industrials,2026-12-23,7900.0,GBX,65.02,101,73.03,42.33,59.31,88.52,unverändert,12.26,False,Punkte < 70; Bewertung < 50
-BBY.LSE,Balfour Beatty plc,EU,Industrials,2026-12-23,965.0,GBX,64.92,102,70.58,57.55,42.45,93.72,gesenkt,13.59,False,Punkte < 70; Schätzungen gesenkt
-INGA.AS,ING Groep NV,EU,Financial Services,2026-12-23,27.285,EUR,64.7,103,45.67,71.94,78.95,66.38,gestiegen,19.87,False,Punkte < 70; Qualität < 50
-GETI-B.ST,Getinge AB ser. B,EU,Healthcare,2026-12-23,297.5,SEK,64.47,104,54.23,48.87,67.45,95.61,gestiegen,10.33,False,Punkte < 70; Bewertung < 50
-TBCG.LSE,TBC Bank Group PLC,EU,Financial Services,2026-12-23,6000.0,GBX,64.43,105,60.61,51.6,56.79,95.77,unverändert,15.72,False,Punkte < 70
-FPE3.XETRA,Fuchs Petrolub SE Preference Shares,EU,Basic Materials,2026-12-23,43.06,EUR,64.42,106,78.28,43.59,47.66,90.61,gestiegen,0.9,False,Punkte < 70; Bewertung < 50
-CABK.MC,Caixabank SA,EU,Financial Services,2026-12-23,10.785,EUR,64.4,107,81.82,55.29,52.29,64.8,unverändert,16.1,False,Punkte < 70
-ARCAD.AS,Arcadis N.V.,EU,Industrials,2026-12-23,50.4,EUR,64.39,108,53.98,63.43,53.76,94.49,unverändert,17.61,False,Punkte < 70
-ZAB.WAR,Zabka Group S.A.,EU,Consumer Defensive,2026-12-23,31.44,PLN,64.35,109,64.52,35.28,66.85,97.3,unverändert,31.86,False,Punkte < 70; Bewertung < 50
-TCAP.LSE,TP ICAP Group PLC,EU,Financial Services,2026-12-23,332.0,GBX,64.22,110,48.54,76.01,49.01,92.04,unverändert,7.07,False,Punkte < 70; Qualität < 50
-SAND.ST,Sandvik AB,EU,Industrials,2026-12-23,349.9,SEK,64.19,111,79.37,44.54,66.38,63.27,gestiegen,13.92,False,Punkte < 70; Bewertung < 50
-RS1.LSE,RS GROUP PLC,EU,Industrials,2026-12-23,798.5,GBX,64.17,112,57.82,60.01,52.23,93.83,unverändert,8.63,False,Punkte < 70
-GET.PA,Getlink SE,EU,Industrials,2026-12-23,20.88,EUR,64.1,113,64.89,35.52,66.33,95.87,gestiegen,10.43,False,Punkte < 70; Bewertung < 50
-BNZL.LSE,Bunzl PLC,EU,Industrials,2026-12-23,2948.0,GBX,64.01,114,57.43,67.54,41.17,98.01,unverändert,5.07,False,Punkte < 70
-GSK.LSE,GSK plc,EU,Healthcare,2026-12-23,1921.5,GBX,63.96,115,80.15,83.97,26.08,61.99,unverändert,4.24,False,Punkte < 70
-TEP.PA,Teleperformance SE,EU,Industrials,2026-12-23,62.8,EUR,63.92,116,55.88,97.67,18.94,90.0,gesenkt,2.88,False,Punkte < 70; Schätzungen gesenkt
-CCH.LSE,Coca Cola HBC AG,EU,Consumer Defensive,2026-12-23,4576.0,GBX,63.89,117,71.95,49.53,47.38,90.41,unverändert,10.6,False,Punkte < 70; Bewertung < 50
-TSCO.LSE,Tesco PLC,EU,Consumer Defensive,2026-12-23,534.8,GBX,63.81,118,52.75,57.01,59.14,94.74,gestiegen,10.17,False,Punkte < 70
-SKA-B.ST,Skanska AB (publ),EU,Industrials,2026-12-23,330.3,SEK,63.66,119,56.12,61.79,50.42,93.88,unverändert,9.56,False,Punkte < 70
-SAN.PA,Sanofi SA,EU,Healthcare,2026-12-23,100.66,EUR,63.65,120,60.92,54.88,53.58,91.33,gestiegen,5.55,False,Punkte < 70
-ITRK.LSE,Intertek Group PLC,EU,Industrials,2026-12-23,5935.0,GBX,63.59,121,79.12,36.96,46.48,94.95,unverändert,8.37,False,Punkte < 70; Bewertung < 50
-IMI.LSE,IMI PLC,EU,Industrials,2026-12-23,3106.0,GBX,63.54,122,85.64,37.35,42.7,89.18,unverändert,8.79,False,Punkte < 70; Bewertung < 50
-ASSA-B.ST,ASSA ABLOY AB (publ),EU,Industrials,2026-12-23,401.1,SEK,63.5,123,68.83,31.11,70.11,87.76,gestiegen,15.38,False,Punkte < 70; Bewertung < 50
-KGF.LSE,Kingfisher PLC,EU,Consumer Cyclical,2026-12-23,351.7,GBX,63.46,124,47.46,61.04,61.35,93.14,gestiegen,10.3,False,Punkte < 70; Qualität < 50
-BVI.PA,Bureau Veritas SA,EU,Industrials,2026-12-23,32.65,EUR,63.44,125,78.31,53.16,35.42,89.03,unverändert,8.53,False,Punkte < 70
-ERF.PA,Eurofins Scientific SE,EU,Healthcare,2026-12-23,94.14,EUR,63.39,126,46.45,53.99,65.83,97.5,gestiegen,14.42,False,Punkte < 70; Qualität < 50
-HSX.LSE,Hiscox Ltd,EU,Financial Services,2026-12-23,2074.0,GBX,63.38,127,61.48,33.29,68.23,97.76,unverändert,22.48,False,Punkte < 70; Bewertung < 50
-QIA.XETRA,QIAGEN NV,EU,Healthcare,2026-12-23,45.525,EUR,63.34,128,68.94,47.13,50.75,90.97,gestiegen,2.07,False,Punkte < 70; Bewertung < 50
-RAND.AS,Randstad NV,EU,Industrials,2026-12-23,42.75,EUR,63.29,129,42.49,76.07,48.69,96.79,unverändert,10.13,False,Punkte < 70; Qualität < 50
-NOKIA.HE,Nokia Oyj,EU,Technology,2026-12-23,7.746,EUR,63.28,130,57.38,50.22,79.33,68.37,gestiegen,17.77,False,Punkte < 70
+DEMANT.CO,Demant A/S,EU,Healthcare,2026-12-23,413.0,DKK,66.3,89,60.3,27.14,86.42,99.08,gestiegen,18.86,False,Punkte < 70; Bewertung < 50
+HEIO.AS,Heineken Holding NV,EU,Consumer Defensive,2026-12-24,79.15,EUR,66.1,90,56.14,67.02,53.16,96.07,unverändert,15.78,False,Punkte < 70
+AKER.OL,Aker ASA,EU,Industrials,2026-12-23,1016.0,NOK,66.08,91,88.05,59.41,40.27,73.72,gestiegen,-82.45,False,Punkte < 70
+AIXA.XETRA,AIXTRON SE,EU,Technology,2026-12-23,30.12,EUR,65.94,92,63.13,30.35,98.36,74.13,gestiegen,127.98,False,Punkte < 70; Bewertung < 50
+GMAB.CO,Genmab A/S,EU,Healthcare,2026-12-23,3688.0,DKK,65.91,93,65.81,18.57,86.31,99.74,gestiegen,31.6,False,Punkte < 70; Bewertung < 50
+ZAL.XETRA,Zalando SE,EU,Consumer Cyclical,2026-12-23,26.46,EUR,65.9,94,52.31,47.22,81.52,90.1,gestiegen,16.77,False,Punkte < 70; Bewertung < 50
+ISS.CO,ISS A/S,EU,Industrials,2026-12-23,321.4,DKK,65.86,95,56.08,50.14,66.94,98.83,unverändert,18.01,False,Punkte < 70
+AGN.AS,Aegon NV,EU,Financial Services,2026-12-24,8.146,EUR,65.82,96,48.15,65.21,66.93,91.68,gestiegen,10.15,False,Punkte < 70; Qualität < 50
+MKS.LSE,Marks and Spencer Group PLC,EU,Consumer Cyclical,2026-12-24,429.2,GBX,65.75,97,54.58,36.28,83.31,97.4,gestiegen,38.7,False,Punkte < 70; Bewertung < 50
+VPK.AS,Koninklijke Vopak NV,EU,Energy,2026-12-24,60.6,EUR,65.62,98,77.3,9.17,81.88,98.37,gestiegen,16.9,False,Punkte < 70; Bewertung < 50
+VIE.PA,Veolia Environnement VE SA,EU,Industrials,2026-12-24,36.06,EUR,65.37,99,46.83,86.56,44.91,92.24,unverändert,8.93,False,Punkte < 70; Qualität < 50
+CARL-B.CO,Carlsberg A/S,EU,Consumer Defensive,2026-12-23,1034.5,DKK,65.18,100,64.88,57.91,50.57,92.96,unverändert,8.01,False,Punkte < 70
+SKF-B.ST,AB SKF (publ),EU,Industrials,2026-12-23,276.1,SEK,64.96,101,59.46,74.61,43.12,88.47,gesenkt,15.78,False,Punkte < 70; Schätzungen gesenkt
+BBY.LSE,Balfour Beatty plc,EU,Industrials,2026-12-24,970.5,GBX,64.91,102,70.58,57.85,42.45,93.29,gesenkt,13.59,False,Punkte < 70; Schätzungen gesenkt
+SPX.LSE,Spirax Group plc,EU,Industrials,2026-12-24,7940.0,GBX,64.89,103,73.03,41.88,59.31,88.42,unverändert,12.26,False,Punkte < 70; Bewertung < 50
+GETI-B.ST,Getinge AB ser. B,EU,Healthcare,2026-12-23,297.5,SEK,64.51,104,54.23,48.87,67.45,95.82,gestiegen,10.33,False,Punkte < 70; Bewertung < 50
+INGA.AS,ING Groep NV,EU,Financial Services,2026-12-24,27.435,EUR,64.46,105,45.67,71.94,78.95,65.15,gestiegen,19.87,False,Punkte < 70; Qualität < 50
+ARCAD.AS,Arcadis N.V.,EU,Industrials,2026-12-24,50.25,EUR,64.43,106,53.98,63.43,53.87,94.57,unverändert,17.61,False,Punkte < 70
+ZAB.WAR,Zabka Group S.A.,EU,Consumer Defensive,2026-12-23,31.44,PLN,64.33,107,64.52,35.28,66.75,97.35,unverändert,31.86,False,Punkte < 70; Bewertung < 50
+FPE3.XETRA,Fuchs Petrolub SE Preference Shares,EU,Basic Materials,2026-12-23,43.06,EUR,64.27,108,78.28,42.74,47.76,90.82,gestiegen,0.9,False,Punkte < 70; Bewertung < 50
+GET.PA,Getlink SE,EU,Industrials,2026-12-24,21.0,EUR,64.23,109,64.89,35.52,66.38,96.43,gestiegen,10.43,False,Punkte < 70; Bewertung < 50
+SAND.ST,Sandvik AB,EU,Industrials,2026-12-23,349.9,SEK,64.23,110,79.37,44.39,66.38,63.62,gestiegen,13.92,False,Punkte < 70; Bewertung < 50
+TBCG.LSE,TBC Bank Group PLC,EU,Financial Services,2026-12-24,6060.0,GBX,64.21,111,60.61,51.6,56.59,94.9,unverändert,15.72,False,Punkte < 70
+CABK.MC,Caixabank SA,EU,Financial Services,2026-12-24,10.83,EUR,64.2,112,81.82,55.82,52.29,63.11,unverändert,16.1,False,Punkte < 70
+SAN.PA,Sanofi SA,EU,Healthcare,2026-12-24,100.8,EUR,64.19,113,60.92,54.88,53.68,93.88,gestiegen,5.55,False,Punkte < 70
+KGF.LSE,Kingfisher PLC,EU,Consumer Cyclical,2026-12-24,352.0,GBX,64.15,114,47.46,63.36,61.35,93.67,gestiegen,10.3,False,Punkte < 70; Qualität < 50
+RS1.LSE,RS GROUP PLC,EU,Industrials,2026-12-24,800.5,GBX,64.14,115,58.04,60.01,52.23,93.37,unverändert,8.63,False,Punkte < 70
+BNZL.LSE,Bunzl PLC,EU,Industrials,2026-12-24,2946.0,GBX,64.1,116,57.43,67.39,41.27,98.52,unverändert,5.07,False,Punkte < 70
+TCAP.LSE,TP ICAP Group PLC,EU,Financial Services,2026-12-24,335.4,GBX,64.07,117,48.54,75.48,49.01,91.94,unverändert,7.07,False,Punkte < 70; Qualität < 50
+TEP.PA,Teleperformance SE,EU,Industrials,2026-12-24,63.16,EUR,64.04,118,56.1,97.67,18.94,90.31,gesenkt,2.88,False,Punkte < 70; Schätzungen gesenkt
+GSK.LSE,GSK plc,EU,Healthcare,2026-12-24,1929.0,GBX,64.03,119,80.15,83.97,26.08,62.35,unverändert,4.24,False,Punkte < 70
+BVI.PA,Bureau Veritas SA,EU,Industrials,2026-12-24,32.79,EUR,63.97,120,78.52,53.0,34.81,92.32,unverändert,8.46,False,Punkte < 70
+CCH.LSE,Coca Cola HBC AG,EU,Consumer Defensive,2026-12-24,4600.0,GBX,63.85,121,71.95,49.53,47.17,90.46,unverändert,10.6,False,Punkte < 70; Bewertung < 50
+TSCO.LSE,Tesco PLC,EU,Consumer Defensive,2026-12-24,537.0,GBX,63.78,122,52.75,57.01,59.14,94.57,gestiegen,10.17,False,Punkte < 70
+SKA-B.ST,Skanska AB (publ),EU,Industrials,2026-12-23,330.3,SEK,63.7,123,56.12,61.63,50.52,94.13,unverändert,9.56,False,Punkte < 70
+ITRK.LSE,Intertek Group PLC,EU,Industrials,2026-12-24,5935.0,GBX,63.62,124,79.12,36.96,46.48,95.1,unverändert,8.37,False,Punkte < 70; Bewertung < 50
+ASSA-B.ST,ASSA ABLOY AB (publ),EU,Industrials,2026-12-23,401.1,SEK,63.56,125,68.83,31.26,70.11,87.86,gestiegen,15.38,False,Punkte < 70; Bewertung < 50
+QIA.XETRA,QIAGEN NV,EU,Healthcare,2026-12-23,45.525,EUR,63.53,126,68.94,47.7,50.75,91.17,gestiegen,2.07,False,Punkte < 70; Bewertung < 50
+IMI.LSE,IMI PLC,EU,Industrials,2026-12-24,3130.0,GBX,63.33,127,85.64,37.35,42.5,88.37,unverändert,8.79,False,Punkte < 70; Bewertung < 50
+RAND.AS,Randstad NV,EU,Industrials,2026-12-24,43.04,EUR,63.31,128,42.49,76.07,48.69,96.84,unverändert,10.13,False,Punkte < 70; Qualität < 50
+NOKIA.HE,Nokia Oyj,EU,Technology,2026-12-23,7.746,EUR,63.27,129,57.38,50.22,79.23,68.47,gestiegen,17.77,False,Punkte < 70
+ALFA.ST,Alfa Laval AB,EU,Industrials,2026-12-23,547.8,SEK,63.25,130,77.09,31.29,76.63,65.71,gestiegen,18.65,False,Punkte < 70; Bewertung < 50
 SUBC.OL,Subsea 7 S.A.,EU,Energy,2026-12-23,402.4,NOK,63.24,131,73.24,25.0,60.43,99.54,gestiegen,5.04,False,Punkte < 70; Bewertung < 50
-ALFA.ST,Alfa Laval AB,EU,Industrials,2026-12-23,547.8,SEK,63.2,132,77.09,31.44,76.68,65.2,gestiegen,18.65,False,Punkte < 70; Bewertung < 50
-AMS.MC,Amadeus IT Group S.A.,EU,Technology,2026-12-23,62.98,EUR,63.07,133,82.03,67.3,59.85,33.37,unverändert,13.04,False,Punkte < 70
-HNR1.XETRA,Hannover Rück SE,EU,Financial Services,2026-12-23,298.2,EUR,63.06,134,66.18,47.48,52.76,90.71,gestiegen,5.55,False,Punkte < 70; Bewertung < 50
-UNA.AS,Unilever PLC,EU,Consumer Defensive,2026-12-23,61.26,EUR,63.0,135,76.96,35.19,54.09,87.96,unverändert,9.17,False,Punkte < 70; Bewertung < 50
-SECU-B.ST,Securitas AB,EU,Industrials,2026-12-23,167.6,SEK,62.96,136,55.35,69.33,44.36,89.64,unverändert,9.17,False,Punkte < 70
-JYSK.CO,Jyske Bank A/S,EU,Financial Services,2026-12-23,1088.0,DKK,62.9,137,31.66,54.89,82.28,95.56,gestiegen,16.72,False,Punkte < 70; Qualität < 50
-INDU-C.ST,Industrivarden AB ser. C,EU,Financial Services,2026-12-23,548.8,SEK,62.84,138,94.97,12.06,50.0,94.18,fehlt,,False,Punkte < 70; Bewertung < 50
-IFX.XETRA,Infineon Technologies AG,EU,Technology,2026-12-23,49.22,EUR,62.71,139,56.59,49.78,79.76,66.73,unverändert,35.49,False,Punkte < 70; Bewertung < 50
-HSBA.LSE,HSBC Holdings PLC,EU,Financial Services,2026-12-23,1218.0,GBX,62.7,140,71.09,79.74,35.56,62.7,gesenkt,9.67,False,Punkte < 70; Schätzungen gesenkt
-NOVO-B.CO,Novo Nordisk A/S,EU,Healthcare,2026-12-23,273.95,DKK,62.62,141,92.55,86.27,48.56,5.74,gestiegen,-0.77,False,Punkte < 70
-DTG.XETRA,Daimler Truck Holding AG,EU,Industrials,2026-12-23,48.04,EUR,62.61,142,38.85,78.72,53.98,88.88,gesenkt,21.92,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-GALP.LS,Galp Energia SGPS S.A.,EU,Energy,2026-12-23,19.1,EUR,62.53,143,73.45,53.33,52.82,69.8,gestiegen,-11.27,False,Punkte < 70
-LGEN.LSE,Legal & General Group PLC,EU,Financial Services,2026-12-23,303.3,GBX,62.49,144,65.86,68.24,28.03,93.32,gesenkt,6.38,False,Punkte < 70; Schätzungen gesenkt
-ZEAL.CO,Zealand Pharma A/S,EU,Healthcare,2026-12-23,231.5,DKK,62.44,145,91.55,91.43,48.26,0.26,gestiegen,-74.4,False,Punkte < 70
-KCR.HE,Konecranes Plc,EU,Industrials,2026-12-23,31.14,EUR,62.36,146,80.02,74.31,54.78,30.41,unverändert,15.11,False,Punkte < 70
-DPLM.LSE,Diploma PLC,EU,Industrials,2026-12-23,7500.0,GBX,62.36,147,85.33,15.92,56.33,93.47,gestiegen,5.18,False,Punkte < 70; Bewertung < 50
-LUND-B.ST,L E Lundbergföretagen AB (publ),EU,Industrials,2026-12-23,585.5,SEK,62.34,148,71.45,41.11,50.0,90.66,fehlt,,False,Punkte < 70; Bewertung < 50
-CNA.LSE,Centrica PLC,EU,Utilities,2026-12-23,162.3,GBX,62.32,149,83.68,81.17,63.94,4.69,gestiegen,12.82,False,Punkte < 70
-FORTUM.HE,Fortum Oyj,EU,Utilities,2026-12-23,22.77,EUR,62.25,150,57.23,21.93,83.2,93.98,gestiegen,16.72,False,Punkte < 70; Bewertung < 50
-IMB.LSE,Imperial Brands PLC,EU,Consumer Defensive,2026-12-23,3657.0,GBX,62.21,151,79.13,92.03,36.87,31.22,unverändert,8.96,False,Punkte < 70
-SGE.LSE,Sage Group PLC,EU,Technology,2026-12-23,1164.5,GBX,62.21,152,74.07,50.73,59.81,61.76,unverändert,15.38,False,Punkte < 70
-RXL.PA,Rexel S.A,EU,Technology,2026-12-23,33.18,EUR,62.16,153,44.42,85.08,83.28,33.72,gestiegen,21.96,False,Punkte < 70; Qualität < 50
-ROR.LSE,Rotork PLC,EU,Industrials,2026-12-23,498.6,GBX,62.14,154,89.55,22.46,39.52,98.93,unverändert,6.77,False,Punkte < 70; Bewertung < 50
-BG.VI,BAWAG Group AG,EU,Financial Services,2026-12-23,150.2,EUR,62.13,155,55.13,52.63,73.17,70.71,unverändert,27.5,False,Punkte < 70
-MNG.LSE,M&G Plc,EU,Financial Services,2026-12-23,321.3,GBX,62.13,156,46.29,75.68,44.83,90.56,unverändert,11.09,False,Punkte < 70; Qualität < 50
-BT-A.LSE,BT Group Plc,EU,Communication Services,2026-12-23,224.7,GBX,61.79,157,51.9,67.44,45.17,90.33,unverändert,5.19,False,Punkte < 70
-HOT.XETRA,HOCHTIEF Aktiengesellschaft,EU,Industrials,2026-12-23,355.8,EUR,61.73,158,65.42,53.37,87.22,34.8,gestiegen,29.16,False,Punkte < 70
-HEN3.XETRA,Henkel AG & Co. KGaA vz. (Pref Shares),EU,Consumer Defensive,2026-12-23,86.56,EUR,61.72,159,65.12,50.33,42.85,94.44,unverändert,6.85,False,Punkte < 70
-INDT.ST,Indutrade AB,EU,Industrials,2026-12-23,270.6,SEK,61.65,160,66.96,16.62,79.4,87.81,gestiegen,16.29,False,Punkte < 70; Bewertung < 50
-LOTB.BR,Lotus Bakeries,EU,Consumer Defensive,2026-12-23,14720.0,EUR,61.6,161,79.4,4.46,66.95,99.64,gestiegen,14.32,False,Punkte < 70; Bewertung < 50
-SDLF.LSE,Standard Life PLC,EU,Financial Services,2026-12-23,871.5,GBX,61.51,162,34.98,76.18,51.37,95.66,unverändert,12.01,False,Punkte < 70; Qualität < 50
-KPN.AS,Koninklijke KPN NV,EU,Communication Services,2026-12-23,4.816,EUR,61.27,163,72.45,54.72,31.9,89.39,unverändert,7.16,False,Punkte < 70
-TLX.XETRA,Talanx AG,EU,Financial Services,2026-12-23,141.3,EUR,61.21,164,66.48,37.43,53.66,92.45,gestiegen,6.92,False,Punkte < 70; Bewertung < 50
+UNA.AS,Unilever PLC,EU,Consumer Defensive,2026-12-24,61.22,EUR,63.23,132,76.96,35.19,54.09,89.08,unverändert,9.17,False,Punkte < 70; Bewertung < 50
+HSX.LSE,Hiscox Ltd,EU,Financial Services,2026-12-24,2074.0,GBX,63.22,133,61.48,32.77,68.23,97.65,unverändert,22.48,False,Punkte < 70; Bewertung < 50
+FORTUM.HE,Fortum Oyj,EU,Utilities,2026-12-23,22.77,EUR,63.13,134,57.23,21.93,86.53,94.23,gestiegen,19.53,False,Punkte < 70; Bewertung < 50
+HNR1.XETRA,Hannover Rück SE,EU,Financial Services,2026-12-23,298.2,EUR,63.13,135,66.18,47.48,52.86,90.92,gestiegen,5.55,False,Punkte < 70; Bewertung < 50
+SECU-B.ST,Securitas AB,EU,Industrials,2026-12-23,167.6,SEK,63.12,136,55.57,69.63,44.26,89.9,unverändert,9.17,False,Punkte < 70
+ERF.PA,Eurofins Scientific SE,EU,Healthcare,2026-12-24,94.14,EUR,63.1,137,46.45,53.42,65.83,96.79,gestiegen,14.42,False,Punkte < 70; Qualität < 50
+AMS.MC,Amadeus IT Group S.A.,EU,Technology,2026-12-24,62.48,EUR,63.09,138,82.03,67.3,59.85,33.47,unverändert,13.04,False,Punkte < 70
+EPI-A.ST,Epiroc AB (publ),EU,Industrials,2026-12-23,239.8,SEK,63.0,139,84.35,25.74,74.99,62.55,unverändert,22.26,False,Punkte < 70; Bewertung < 50
+JYSK.CO,Jyske Bank A/S,EU,Financial Services,2026-12-23,1088.0,DKK,62.94,140,31.66,54.89,82.28,95.77,gestiegen,16.72,False,Punkte < 70; Qualität < 50
+INDU-C.ST,Industrivarden AB ser. C,EU,Financial Services,2026-12-23,548.8,SEK,62.89,141,94.97,12.06,50.0,94.44,fehlt,,False,Punkte < 70; Bewertung < 50
+DTG.XETRA,Daimler Truck Holding AG,EU,Industrials,2026-12-23,48.04,EUR,62.74,142,39.07,78.72,53.98,89.23,gesenkt,21.92,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+IFX.XETRA,Infineon Technologies AG,EU,Technology,2026-12-23,49.22,EUR,62.73,143,56.59,49.78,79.76,66.84,unverändert,35.49,False,Punkte < 70; Bewertung < 50
+NOVO-B.CO,Novo Nordisk A/S,EU,Healthcare,2026-12-23,273.95,DKK,62.68,144,92.55,86.27,48.56,6.05,gestiegen,-0.77,False,Punkte < 70
+KCR.HE,Konecranes Plc,EU,Industrials,2026-12-23,31.14,EUR,62.44,145,80.23,74.16,54.89,30.56,unverändert,15.11,False,Punkte < 70
+ZEAL.CO,Zealand Pharma A/S,EU,Healthcare,2026-12-23,231.5,DKK,62.42,146,91.49,91.43,48.26,0.26,gestiegen,-74.4,False,Punkte < 70
+LUND-B.ST,L E Lundbergföretagen AB (publ),EU,Industrials,2026-12-23,585.5,SEK,62.39,147,71.45,41.11,50.0,90.87,fehlt,,False,Punkte < 70; Bewertung < 50
+GALP.LS,Galp Energia SGPS S.A.,EU,Energy,2026-12-24,19.035,EUR,62.37,148,73.45,53.33,52.82,68.98,gestiegen,-11.27,False,Punkte < 70
+SGE.LSE,Sage Group PLC,EU,Technology,2026-12-24,1163.0,GBX,62.36,149,74.07,50.73,60.32,61.89,unverändert,15.38,False,Punkte < 70
+LGEN.LSE,Legal & General Group PLC,EU,Financial Services,2026-12-24,304.9,GBX,62.28,150,65.86,67.72,28.13,92.81,gesenkt,6.38,False,Punkte < 70; Schätzungen gesenkt
+DPLM.LSE,Diploma PLC,EU,Industrials,2026-12-24,7490.0,GBX,62.27,151,85.33,15.76,56.43,93.11,gestiegen,5.18,False,Punkte < 70; Bewertung < 50
+CNA.LSE,Centrica PLC,EU,Utilities,2026-12-24,162.9,GBX,62.23,152,83.68,81.17,63.94,4.23,gestiegen,12.82,False,Punkte < 70
+ROR.LSE,Rotork PLC,EU,Industrials,2026-12-24,498.6,GBX,62.17,153,89.55,22.61,39.42,98.98,unverändert,6.77,False,Punkte < 70; Bewertung < 50
+BG.VI,BAWAG Group AG,EU,Financial Services,2026-12-23,150.2,EUR,62.07,154,55.13,52.1,73.28,70.92,unverändert,27.5,False,Punkte < 70
+MNG.LSE,M&G Plc,EU,Financial Services,2026-12-24,323.7,GBX,62.06,155,46.29,75.68,44.83,90.23,unverändert,11.09,False,Punkte < 70; Qualität < 50
+INDT.ST,Indutrade AB,EU,Industrials,2026-12-23,270.6,SEK,61.78,156,67.17,16.62,79.51,87.96,gestiegen,16.29,False,Punkte < 70; Bewertung < 50
+HEN3.XETRA,Henkel AG & Co. KGaA vz. (Pref Shares),EU,Consumer Defensive,2026-12-23,86.56,EUR,61.77,157,65.12,50.33,42.85,94.69,unverändert,6.85,False,Punkte < 70
+EBS.VI,Erste Group Bank AG,EU,Financial Services,2026-12-23,105.1,EUR,61.74,158,70.41,56.33,56.04,62.6,unverändert,12.64,False,Punkte < 70
+HOT.XETRA,HOCHTIEF Aktiengesellschaft,EU,Industrials,2026-12-23,355.8,EUR,61.72,159,65.42,53.37,87.22,34.74,gestiegen,29.16,False,Punkte < 70
+BT-A.LSE,BT Group Plc,EU,Communication Services,2026-12-24,222.7,GBX,61.71,160,51.9,67.44,45.17,89.95,unverändert,5.19,False,Punkte < 70
+LOTB.BR,Lotus Bakeries,EU,Consumer Defensive,2026-12-24,14740.0,EUR,61.6,161,79.4,4.46,66.95,99.64,gestiegen,14.32,False,Punkte < 70; Bewertung < 50
+SDLF.LSE,Standard Life PLC,EU,Financial Services,2026-12-24,877.0,GBX,61.45,162,34.98,76.18,51.27,95.46,unverändert,12.01,False,Punkte < 70; Qualität < 50
+KPN.AS,Koninklijke KPN NV,EU,Communication Services,2026-12-24,4.837,EUR,61.28,163,72.45,54.72,31.9,89.44,unverändert,7.16,False,Punkte < 70
+TLX.XETRA,Talanx AG,EU,Financial Services,2026-12-23,141.3,EUR,61.25,164,66.48,37.16,53.77,92.86,gestiegen,6.92,False,Punkte < 70; Bewertung < 50
 DTE.XETRA,Deutsche Telekom AG,EU,Communication Services,2026-12-23,29.17,EUR,61.18,165,62.62,74.92,67.82,33.57,unverändert,22.27,False,Punkte < 70
-OR.PA,LOréal S.A.,EU,Consumer Defensive,2026-12-23,453.75,EUR,60.97,166,80.73,9.82,63.28,92.4,gestiegen,11.16,False,Punkte < 70; Bewertung < 50
-SAAB-B.ST,Saab AB (publ),EU,Industrials,2026-12-23,758.1,SEK,60.93,167,67.72,5.85,82.93,92.09,gestiegen,31.23,False,Punkte < 70; Bewertung < 50
-AGS.BR,ageas SA/NV,EU,Financial Services,2026-12-23,76.85,EUR,60.92,168,61.23,71.57,22.64,95.0,unverändert,-10.82,False,Punkte < 70
-CS.PA,AXA SA,EU,Financial Services,2026-12-23,48.5,EUR,60.89,169,55.68,60.69,43.79,90.33,unverändert,7.28,False,Punkte < 70
-SAB.MC,Banco de Sabadell S.A,EU,Financial Services,2026-12-23,3.429,EUR,60.82,170,59.69,27.37,70.51,92.19,gestiegen,15.09,False,Punkte < 70; Bewertung < 50
-ALK-B.CO,ALK-Abelló A/S,EU,Healthcare,2026-12-23,255.8,DKK,60.76,171,85.29,22.17,69.13,61.76,gestiegen,8.54,False,Punkte < 70; Bewertung < 50
-AAF.LSE,Airtel Africa Plc,EU,Communication Services,2026-12-23,298.8,GBX,60.69,172,82.25,71.03,71.07,2.45,unverändert,42.18,False,Punkte < 70
-FDJU.PA,FDJ United,EU,Consumer Cyclical,2026-12-23,23.7,EUR,60.68,173,58.27,81.78,43.78,59.03,gesenkt,17.75,False,Punkte < 70; Schätzungen gesenkt
-BA.LSE,BAE Systems plc,EU,Industrials,2026-12-23,2159.0,GBX,60.67,174,66.2,39.94,52.86,88.06,unverändert,14.05,False,Punkte < 70; Bewertung < 50
-RMV.LSE,Rightmove PLC,EU,Communication Services,2026-12-23,551.8,GBX,60.46,175,96.73,31.08,45.33,61.68,unverändert,10.52,False,Punkte < 70; Bewertung < 50
-SWED-A.ST,Swedbank AB (publ),EU,Financial Services,2026-12-23,397.1,SEK,60.14,176,44.7,47.9,60.66,97.96,unverändert,12.77,False,Punkte < 70; Qualität < 50; Bewertung < 50
-ELE.MC,Endesa SA,EU,Utilities,2026-12-23,44.68,EUR,60.13,177,66.27,39.75,42.54,98.37,gestiegen,1.56,False,Punkte < 70; Bewertung < 50
-AZN.LSE,AstraZeneca PLC,EU,Healthcare,2026-12-23,13858.0,GBX,60.11,178,77.77,57.47,41.48,60.2,unverändert,10.32,False,Punkte < 70
-SMIN.LSE,Smiths Group PLC,EU,Industrials,2026-12-23,2860.0,GBX,60.08,179,75.62,34.65,65.7,61.53,gestiegen,13.41,False,Punkte < 70; Bewertung < 50
-DSFIR.AS,DSM-Firmenich AG,EU,Basic Materials,2026-12-23,118.0,EUR,60.0,180,42.52,32.48,76.94,99.44,gestiegen,16.16,False,Punkte < 70; Qualität < 50; Bewertung < 50
-ENR.XETRA,Siemens Energy AG,EU,Industrials,2026-12-23,136.84,EUR,59.97,181,84.82,38.58,93.6,7.4,gestiegen,35.64,False,Punkte < 70; Bewertung < 50
-ORA.PA,Orange S.A.,EU,Communication Services,2026-12-23,17.245,EUR,59.9,182,69.11,70.21,16.33,87.65,gesenkt,-14.59,False,Punkte < 70; Schätzungen gesenkt
-ESSITY-B.ST,Essity AB (publ),EU,Consumer Defensive,2026-12-23,293.3,SEK,59.9,183,61.61,64.56,29.95,88.93,gesenkt,7.0,False,Punkte < 70; Schätzungen gesenkt
-TEL2-B.ST,Tele2 AB (publ),EU,Communication Services,2026-12-23,171.1,SEK,59.79,184,79.14,54.87,18.4,88.67,gesenkt,-7.08,False,Punkte < 70; Schätzungen gesenkt
-TELIA.ST,Telia Company AB,EU,Communication Services,2026-12-23,53.48,SEK,59.74,185,47.93,41.85,62.2,96.73,unverändert,13.02,False,Punkte < 70; Qualität < 50; Bewertung < 50
-ADS.XETRA,adidas AG,EU,Consumer Cyclical,2026-12-23,162.65,EUR,59.73,186,73.19,35.53,68.12,59.29,unverändert,22.24,False,Punkte < 70; Bewertung < 50
-EDEN.PA,Edenred SA,EU,Financial Services,2026-12-23,25.4,EUR,59.71,187,46.18,66.48,38.32,98.27,gesenkt,12.52,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-CVC.AS,CVC Capital Partners PLC,EU,Financial Services,2026-12-23,14.55,EUR,59.45,188,88.68,32.41,51.22,59.69,unverändert,14.38,False,Punkte < 70; Bewertung < 50
-SKF-B.ST,AB SKF (publ),EU,Industrials,2026-12-23,276.1,SEK,59.4,189,59.24,74.46,43.12,61.17,gesenkt,15.78,False,Punkte < 70; Schätzungen gesenkt
-ABI.BR,Anheuser Busch Inbev SA NV,EU,Consumer Defensive,2026-12-23,70.72,EUR,59.39,190,79.08,33.62,32.02,96.28,unverändert,7.77,False,Punkte < 70; Bewertung < 50
-LI.PA,Klepierre SA,EU,Real Estate,2026-12-23,39.86,EUR,59.33,191,50.41,65.94,38.27,90.77,unverändert,3.52,False,Punkte < 70
-ADM.LSE,Admiral Group PLC,EU,Financial Services,2026-12-23,4174.0,GBX,59.28,192,73.71,31.91,40.73,95.05,unverändert,10.97,False,Punkte < 70; Bewertung < 50
-METSO.HE,Metso Oyj,EU,Industrials,2026-12-23,15.58,EUR,59.19,193,72.89,48.16,74.24,33.62,unverändert,25.44,False,Punkte < 70; Bewertung < 50
-ENX.PA,Euronext N.V.,EU,Financial Services,2026-12-23,180.0,EUR,59.16,194,79.68,9.33,54.72,96.22,gestiegen,7.96,False,Punkte < 70; Bewertung < 50
-SOF.BR,Sofina Société Anonyme,EU,Financial Services,2026-12-23,291.4,EUR,59.06,195,80.68,18.72,50.0,88.37,fehlt,,False,Punkte < 70; Bewertung < 50
-AD.AS,Koninklijke Ahold Delhaize NV,EU,Consumer Defensive,2026-12-23,36.23,EUR,59.03,196,49.44,88.36,40.15,60.36,unverändert,8.94,False,Punkte < 70; Qualität < 50
-ACX.MC,Acerinox,EU,Basic Materials,2026-12-23,15.68,EUR,58.77,197,40.22,49.57,64.53,90.87,unverändert,62.83,False,Punkte < 70; Qualität < 50; Bewertung < 50
-DCC.LSE,DCC plc,EU,Energy,2026-12-23,6475.0,GBX,58.76,198,52.35,28.33,65.8,97.6,unverändert,17.55,False,Punkte < 70; Bewertung < 50
-MOWI.OL,Mowi ASA,EU,Consumer Defensive,2026-12-23,224.2,NOK,58.74,199,66.84,41.28,88.42,31.33,gestiegen,22.55,False,Punkte < 70; Bewertung < 50
-NIBE-B.ST,NIBE Industrier AB (publ),EU,Industrials,2026-12-23,41.93,SEK,58.6,200,50.5,16.88,81.66,94.08,gestiegen,23.97,False,Punkte < 70; Bewertung < 50
-ULVR.LSE,Unilever PLC,EU,Consumer Defensive,2026-12-23,5126.0,GBX,58.43,201,76.9,43.28,49.44,60.92,unverändert,7.49,False,Punkte < 70; Bewertung < 50
-REL.LSE,Relx PLC,EU,Industrials,2026-12-23,3342.0,GBX,58.36,202,82.15,39.06,48.01,59.74,unverändert,11.23,False,Punkte < 70; Bewertung < 50
-DIE.BR,D'Ieteren Group SA,EU,Consumer Cyclical,2026-12-23,174.2,EUR,58.29,203,56.47,36.91,57.45,88.83,unverändert,15.08,False,Punkte < 70; Bewertung < 50
-MAERSK-B.CO,A.P. Møller - Mærsk A/S,EU,Industrials,2026-12-23,21780.0,DKK,58.23,204,51.96,43.7,50.11,95.97,gestiegen,-58.86,False,Punkte < 70; Bewertung < 50
-ENGI.PA,Engie S.A.,EU,Utilities,2026-12-23,26.54,EUR,58.19,205,22.4,86.22,47.69,89.95,gestiegen,3.29,False,Punkte < 70; Qualität < 50
-STAN.LSE,Standard Chartered PLC,EU,Financial Services,2026-12-23,1914.0,GBX,58.18,206,58.61,59.28,52.37,63.42,unverändert,13.04,False,Punkte < 70
-DB1.XETRA,Deutsche Börse AG,EU,Financial Services,2026-12-23,324.7,EUR,58.12,207,73.9,12.03,53.24,98.16,gestiegen,8.04,False,Punkte < 70; Bewertung < 50
-NG.LSE,National Grid PLC,EU,Utilities,2026-12-23,1265.5,GBX,58.1,208,30.93,61.69,61.94,89.54,unverändert,14.62,False,Punkte < 70; Qualität < 50
-AKRBP.OL,Aker BP ASA,EU,Energy,2026-12-23,311.1,NOK,58.07,209,58.92,55.0,50.23,70.41,gestiegen,-20.05,False,Punkte < 70
-TEF.MC,Telefonica,EU,Communication Services,2026-12-23,3.755,EUR,58.04,210,32.08,82.97,63.6,58.88,unverändert,15.29,False,Punkte < 70; Qualität < 50
-VALMT.HE,Valmet Oyj,EU,Industrials,2026-12-23,28.86,EUR,58.04,211,56.34,56.18,59.48,61.12,unverändert,12.76,False,Punkte < 70
-EPI-A.ST,Epiroc AB (publ),EU,Industrials,2026-12-23,239.8,SEK,57.97,212,84.35,25.9,74.99,37.19,unverändert,22.26,False,Punkte < 70; Bewertung < 50
-SSE.LSE,SSE PLC,EU,Utilities,2026-12-23,2683.0,GBX,57.82,213,27.69,51.95,71.55,93.21,unverändert,22.18,False,Punkte < 70; Qualität < 50
-PNDORA.CO,Pandora A/S,EU,Consumer Cyclical,2026-12-23,910.8,DKK,57.77,214,85.02,40.8,10.57,97.09,gesenkt,-28.53,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-BESI.AS,BE Semiconductor Industries NV,EU,Technology,2026-12-23,138.2,EUR,57.75,215,94.83,24.95,63.19,36.33,unverändert,45.72,False,Punkte < 70; Bewertung < 50
-KBCA.BR,KBC Ancora,EU,Financial Services,2026-12-23,86.2,EUR,57.75,216,46.1,46.32,53.84,94.39,gestiegen,0.0,False,Punkte < 70; Qualität < 50; Bewertung < 50
-ELIS.PA,Elis SA,EU,Industrials,2026-12-23,26.3,EUR,57.64,217,56.28,75.96,40.04,58.78,unverändert,8.84,False,Punkte < 70
-SAP.XETRA,SAP SE,EU,Technology,2026-12-23,189.72,EUR,57.3,218,82.21,38.79,67.66,30.1,unverändert,18.02,False,Punkte < 70; Bewertung < 50
-DBK.XETRA,Deutsche Bank Aktiengesellschaft,EU,Financial Services,2026-12-23,30.52,EUR,57.23,219,53.57,62.01,77.92,30.87,gestiegen,19.18,False,Punkte < 70
-NESTE.HE,Neste Oil Oyj,EU,Energy,2026-12-23,21.92,EUR,57.13,220,71.78,36.67,50.02,69.64,gestiegen,-26.37,False,Punkte < 70; Bewertung < 50
-ADYEN.AS,Adyen NV,EU,Technology,2026-12-23,844.6,EUR,57.0,221,94.13,66.0,48.41,0.82,gesenkt,19.06,False,Punkte < 70; Schätzungen gesenkt
-SW.PA,Sodexo SA,EU,Industrials,2026-12-23,63.0,EUR,56.99,222,37.97,58.05,46.78,96.94,gestiegen,3.87,False,Punkte < 70; Qualität < 50
-ZEG.LSE,Zegona Communications Plc,EU,Communication Services,2026-12-23,2130.0,GBX,56.95,223,37.39,48.08,59.12,94.69,gesenkt,545.47,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-WTB.LSE,Whitbread PLC,EU,Consumer Cyclical,2026-12-23,2740.0,GBX,56.93,224,51.94,45.46,48.64,89.13,gestiegen,-3.77,False,Punkte < 70; Bewertung < 50
-MRK.XETRA,Merck KGaA,EU,Healthcare,2026-12-23,154.25,EUR,56.92,225,53.81,42.5,45.8,93.52,unverändert,6.25,False,Punkte < 70; Bewertung < 50
-AI.PA,Air Liquide SA,EU,Basic Materials,2026-12-23,184.88,EUR,56.81,226,67.63,15.38,54.44,95.31,unverändert,12.09,False,Punkte < 70; Bewertung < 50
-MT.AS,ArcelorMittal SA,EU,Basic Materials,2026-12-23,57.02,EUR,56.8,227,40.7,44.44,57.99,94.9,gesenkt,138.63,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-SOI.PA,Soitec SA,EU,Technology,2026-12-23,106.7,EUR,56.71,228,50.4,8.0,98.36,75.0,gestiegen,,False,Punkte < 70; Bewertung < 50
-SCR.PA,SCOR SE,EU,Financial Services,2026-12-23,39.18,EUR,56.69,229,51.06,46.96,42.24,95.36,unverändert,1.82,False,Punkte < 70; Bewertung < 50
-EBS.VI,Erste Group Bank AG,EU,Financial Services,2026-12-23,105.1,EUR,56.67,230,70.41,56.33,56.04,37.3,unverändert,12.64,False,Punkte < 70
-EN.PA,Bouygues SA,EU,Industrials,2026-12-23,48.27,EUR,56.44,231,43.43,90.07,57.37,32.76,unverändert,19.06,False,Punkte < 70; Qualität < 50
-CDR.WAR,CD PROJEKT SA,EU,Communication Services,2026-12-23,308.9,PLN,56.36,232,83.06,5.18,49.58,88.78,gesenkt,63.97,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-EOAN.XETRA,E.ON SE,EU,Utilities,2026-12-23,19.21,EUR,56.35,233,26.12,68.83,51.98,91.58,unverändert,13.86,False,Punkte < 70; Qualität < 50
-SRT3.XETRA,Sartorius Aktiengesellschaft,EU,Healthcare,2026-12-23,303.5,EUR,56.22,234,46.84,19.47,75.84,91.68,gestiegen,21.11,False,Punkte < 70; Qualität < 50; Bewertung < 50
-AXFO.ST,Axfood AB,EU,Consumer Defensive,2026-12-23,282.6,SEK,56.21,235,57.76,55.39,52.49,59.54,unverändert,11.91,False,Punkte < 70
-MANTA.HE,Mandatum Oyj,EU,Financial Services,2026-12-23,5.86,EUR,56.18,236,62.09,51.03,92.68,8.11,gestiegen,37.25,False,Punkte < 70
-PHIA.AS,Koninklijke Philips NV,EU,Healthcare,2026-12-23,26.98,EUR,56.16,237,42.75,49.16,50.97,91.53,gestiegen,3.44,False,Punkte < 70; Qualität < 50; Bewertung < 50
-IBE.MC,Iberdrola S.A.,EU,Utilities,2026-12-23,23.88,EUR,55.91,238,53.65,23.3,60.53,94.29,gestiegen,8.82,False,Punkte < 70; Bewertung < 50
-FNTN.XETRA,freenet AG,EU,Communication Services,2026-12-23,27.8,EUR,55.88,239,57.43,82.0,48.87,29.64,unverändert,12.73,False,Punkte < 70
-WPP.LSE,WPP PLC,EU,Communication Services,2026-12-23,411.1,GBX,55.82,240,29.53,60.92,50.82,95.1,gestiegen,5.64,False,Punkte < 70; Qualität < 50
-CTEC.LSE,ConvaTec Group PLC,EU,Healthcare,2026-12-23,295.6,GBX,55.81,241,46.25,53.48,41.62,90.82,gestiegen,-4.27,False,Punkte < 70; Qualität < 50
-LAGR-B.ST,Lagercrantz Group AB (publ),EU,Industrials,2026-12-23,239.8,SEK,55.79,242,74.93,12.94,71.19,61.4,gestiegen,15.75,False,Punkte < 70; Bewertung < 50
-SAF.PA,Safran SA,EU,Industrials,2026-12-23,328.9,EUR,55.79,243,85.85,21.77,51.0,59.23,gesenkt,21.69,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-UU.LSE,United Utilities Group PLC,EU,Utilities,2026-12-23,1520.0,GBX,55.77,244,50.17,60.82,24.78,96.58,gesenkt,5.28,False,Punkte < 70; Schätzungen gesenkt
-BAYN.XETRA,Bayer AG NA,EU,Healthcare,2026-12-23,55.84,EUR,55.68,245,42.21,47.85,45.73,98.11,unverändert,6.98,False,Punkte < 70; Qualität < 50; Bewertung < 50
-IMCD.AS,IMCD NV,EU,Basic Materials,2026-12-23,100.05,EUR,55.65,246,53.93,25.64,55.11,96.43,gestiegen,8.94,False,Punkte < 70; Bewertung < 50
-DGE.LSE,Diageo PLC,EU,Consumer Defensive,2026-12-23,1914.5,GBX,55.54,247,68.89,41.61,23.71,92.7,unverändert,-1.05,False,Punkte < 70; Bewertung < 50
-HEIA.AS,Heineken,EU,Consumer Defensive,2026-12-23,82.5,EUR,55.49,248,51.31,50.31,35.67,93.01,unverändert,8.04,False,Punkte < 70
-PSON.LSE,Pearson PLC,EU,Communication Services,2026-12-23,1331.0,GBX,55.3,249,51.43,36.26,48.01,94.03,unverändert,11.31,False,Punkte < 70; Bewertung < 50
-PZU.WAR,Powszechny Zaklad Ubezpieczen SA,EU,Financial Services,2026-12-23,67.56,PLN,55.29,250,68.3,54.56,34.98,62.09,unverändert,7.2,False,Punkte < 70
-NEX.PA,Nexans S.A.,EU,Industrials,2026-12-23,102.0,EUR,55.26,251,51.45,75.93,78.52,6.07,unverändert,31.01,False,Punkte < 70
-KRZ.IR,Kerry Group,EU,Consumer Defensive,2026-12-23,110.9,EUR,55.26,252,57.51,14.18,60.95,96.12,unverändert,11.93,False,Punkte < 70; Bewertung < 50
-HO.PA,Thales S.A.,EU,Industrials,2026-12-23,283.2,EUR,55.22,253,72.61,35.26,50.76,59.64,unverändert,14.09,False,Punkte < 70; Bewertung < 50
-VK.PA,Vallourec,EU,Basic Materials,2026-12-23,16.535,EUR,55.19,254,72.75,54.7,50.8,34.95,gesenkt,55.24,False,Punkte < 70; Schätzungen gesenkt
-KNEBV.HE,KONE Oyj,EU,Industrials,2026-12-23,60.92,EUR,55.12,255,81.33,40.9,56.24,32.19,unverändert,12.28,False,Punkte < 70; Bewertung < 50
-PAF.LSE,Pan African Resources PLC,EU,Basic Materials,2026-12-23,95.65,GBX,54.97,256,94.71,89.74,14.89,1.99,gesenkt,2.28,False,Punkte < 70; Schätzungen gesenkt
-GL9.IR,Glanbia PLC,EU,Consumer Defensive,2026-12-23,18.49,EUR,54.89,257,56.41,51.35,48.13,65.51,gestiegen,4.95,False,Punkte < 70
-STMPA.PA,STMicroelectronics N.V.,EU,Technology,2026-12-23,41.92,EUR,54.85,258,27.22,40.7,86.52,74.39,gestiegen,95.04,False,Punkte < 70; Qualität < 50; Bewertung < 50
-CBK.XETRA,Commerzbank AG,EU,Financial Services,2026-12-23,33.47,EUR,54.81,259,62.48,53.54,62.66,35.08,unverändert,24.54,False,Punkte < 70
-CSG.AS,CSG N.V.,EU,Industrials,2026-12-23,8.44,EUR,54.73,260,60.38,90.43,46.02,12.5,gesenkt,27.96,False,Punkte < 70; Schätzungen gesenkt
-TRYG.CO,Tryg A/S,EU,Financial Services,2026-12-23,175.0,DKK,54.61,261,53.58,37.8,66.74,62.04,gestiegen,10.36,False,Punkte < 70; Bewertung < 50
-ALLFG.AS,Allfunds Group Ltd,EU,Financial Services,2026-12-23,10.14,EUR,54.61,262,53.34,14.15,65.32,93.67,unverändert,14.93,False,Punkte < 70; Bewertung < 50
-DG.PA,Vinci S.A.,EU,Industrials,2026-12-23,116.15,EUR,54.55,263,65.94,89.79,43.97,6.63,gesenkt,17.16,False,Punkte < 70; Schätzungen gesenkt
-EDP.LS,EDP - Energias de Portugal S.A.,EU,Utilities,2026-12-23,5.018,EUR,54.55,264,17.31,72.44,48.86,95.15,gestiegen,-2.62,False,Punkte < 70; Qualität < 50
-HWDN.LSE,Howden Joinery Group Plc,EU,Consumer Cyclical,2026-12-23,801.5,GBX,54.49,265,79.84,49.91,45.93,32.86,unverändert,10.29,False,Punkte < 70; Bewertung < 50
-SVT.LSE,Severn Trent PLC,EU,Utilities,2026-12-23,3188.0,GBX,54.48,266,42.23,32.97,59.98,92.86,unverändert,16.19,False,Punkte < 70; Qualität < 50; Bewertung < 50
-DSY.PA,Dassault Systemes SE,EU,Technology,2026-12-23,23.46,EUR,54.46,267,79.45,41.05,56.7,30.97,gestiegen,7.25,False,Punkte < 70; Bewertung < 50
-AED.BR,Aedifica,EU,Real Estate,2026-12-23,67.45,EUR,54.45,268,59.4,63.37,35.58,59.44,unverändert,2.05,False,Punkte < 70
-GLEN.LSE,Glencore PLC,EU,Basic Materials,2026-12-23,485.2,GBX,54.28,269,46.61,66.67,42.83,64.59,gestiegen,-0.3,False,Punkte < 70; Qualität < 50
-EXPN.LSE,Experian PLC,EU,Industrials,2026-12-23,3264.0,GBX,54.15,270,80.69,47.84,49.05,28.62,unverändert,13.41,False,Punkte < 70; Bewertung < 50
-CPG.LSE,Compass Group PLC,EU,Consumer Cyclical,2026-12-23,36.76,USD,54.04,271,67.93,22.42,40.44,89.74,unverändert,10.05,False,Punkte < 70; Bewertung < 50
-LR.PA,Legrand SA,EU,Industrials,2026-12-23,137.2,EUR,53.98,272,73.9,39.92,80.54,8.47,gestiegen,16.71,False,Punkte < 70; Bewertung < 50
-SHC.LSE,Shaftesbury Capital PLC,EU,Real Estate,2026-12-23,154.5,GBX,53.88,273,44.02,40.84,73.36,60.61,unverändert,178.53,False,Punkte < 70; Qualität < 50; Bewertung < 50
-SBMO.AS,SBM Offshore N.V.,EU,Energy,2026-12-23,38.74,EUR,53.84,274,66.37,51.67,6.88,96.48,gesenkt,-30.4,False,Punkte < 70; Schätzungen gesenkt
-RBREW.CO,Royal Unibrew A/S,EU,Consumer Defensive,2026-12-23,488.6,DKK,53.84,275,72.05,57.61,47.89,29.23,unverändert,10.65,False,Punkte < 70
-AMUN.PA,Amundi SA,EU,Financial Services,2026-12-23,99.45,EUR,53.83,276,55.13,19.64,52.2,96.63,gestiegen,3.21,False,Punkte < 70; Bewertung < 50
-CWK.LSE,Cranswick PLC,EU,Consumer Defensive,2026-12-23,5070.0,GBX,53.82,277,63.03,39.73,49.36,63.16,unverändert,11.91,False,Punkte < 70; Bewertung < 50
-HAG.XETRA,Hensoldt AG,EU,Industrials,2026-12-23,96.2,EUR,53.76,278,58.68,11.13,84.47,61.28,gestiegen,32.35,False,Punkte < 70; Bewertung < 50
-SWEC-B.ST,Sweco AB (publ),EU,Industrials,2026-12-23,149.5,SEK,53.71,279,67.63,55.77,53.7,30.26,unverändert,12.8,False,Punkte < 70
-AUTO.LSE,Auto Trader Group plc,EU,Communication Services,2026-12-23,582.0,GBX,53.62,280,91.09,41.44,38.62,31.38,unverändert,9.13,False,Punkte < 70; Bewertung < 50
-ITX.MC,Industria de Diseno Textil SA,EU,Consumer Cyclical,2026-12-23,59.44,EUR,53.61,281,89.68,10.65,47.34,61.02,unverändert,9.54,False,Punkte < 70; Bewertung < 50
-CRDA.LSE,Croda International PLC,EU,Basic Materials,2026-12-23,4081.0,GBX,53.49,282,47.12,27.78,51.06,98.21,unverändert,11.92,False,Punkte < 70; Qualität < 50; Bewertung < 50
-ACKB.BR,Ackermans & Van Haaren NV,EU,Industrials,2026-12-23,259.8,EUR,53.49,283,53.42,63.31,35.65,63.62,unverändert,-0.91,False,Punkte < 70
-NDA-FI.HE,Nordea Bank Abp,EU,Financial Services,2026-12-23,15.985,EUR,53.47,284,41.87,69.54,43.1,63.72,unverändert,9.92,False,Punkte < 70; Qualität < 50
-IGG.LSE,IG Group Holdings PLC,EU,Financial Services,2026-12-23,982.0,GBX,53.4,285,70.7,84.93,42.62,1.53,fehlt,9.34,False,Punkte < 70
-ABDN.LSE,Abrdn PLC,EU,Financial Services,2026-12-23,231.4,GBX,53.39,286,46.5,58.63,27.86,89.08,unverändert,-0.7,False,Punkte < 70; Qualität < 50
-TEL.OL,Telenor ASA,EU,Communication Services,2026-12-23,139.5,NOK,53.38,287,81.57,78.05,11.6,32.5,gesenkt,-18.49,False,Punkte < 70; Schätzungen gesenkt
-LATO-B.ST,Investment AB Latour (publ),EU,Industrials,2026-12-23,220.1,SEK,53.35,288,66.53,36.3,50.0,59.11,fehlt,,False,Punkte < 70; Bewertung < 50
-SY1.XETRA,Symrise AG,EU,Basic Materials,2026-12-23,99.1,EUR,53.28,289,53.31,15.38,55.59,97.7,unverändert,11.15,False,Punkte < 70; Bewertung < 50
-MUV2.XETRA,Münchener Rück AG,EU,Financial Services,2026-12-23,595.8,EUR,53.25,290,64.83,47.19,38.1,62.4,unverändert,-1.58,False,Punkte < 70; Bewertung < 50
-BEIJ-B.ST,Beijer Ref AB (publ),EU,Industrials,2026-12-23,178.9,SEK,53.2,291,49.49,18.04,86.23,61.4,gestiegen,20.47,False,Punkte < 70; Qualität < 50; Bewertung < 50
-DRX.LSE,Drax Group PLC,EU,Utilities,2026-12-23,848.0,GBX,53.18,292,46.36,60.82,47.55,60.87,gestiegen,-35.25,False,Punkte < 70; Qualität < 50
-SAN.MC,Banco Santander S.A.,EU,Financial Services,2026-12-23,10.634,EUR,53.13,293,65.15,51.55,54.18,35.77,gesenkt,21.68,False,Punkte < 70; Schätzungen gesenkt
-RI.PA,Pernod Ricard S.A.,EU,Consumer Defensive,2026-12-23,68.06,EUR,52.97,294,57.28,69.27,26.21,59.59,unverändert,1.92,False,Punkte < 70
-ADP.PA,Aeroports de Paris SA,EU,Industrials,2026-12-23,121.0,EUR,52.97,295,61.18,63.61,25.06,62.24,gesenkt,8.05,False,Punkte < 70; Schätzungen gesenkt
-LSEG.LSE,London Stock Exchange Group PLC,EU,Financial Services,2026-12-23,10965.0,GBX,52.93,296,50.59,15.14,64.29,89.46,unverändert,14.34,False,Punkte < 70; Bewertung < 50
-BAB.LSE,Babcock International Group PLC,EU,Industrials,2026-12-23,1245.0,GBX,52.83,297,68.32,41.44,65.71,27.76,unverändert,30.51,False,Punkte < 70; Bewertung < 50
-AC.PA,Accor S. A.,EU,Consumer Cyclical,2026-12-23,49.81,EUR,52.74,298,54.77,33.71,62.99,60.66,unverändert,21.48,False,Punkte < 70; Bewertung < 50
-G24.XETRA,Scout24 AG,EU,Communication Services,2026-12-23,91.3,EUR,52.68,299,86.08,24.56,56.44,33.01,unverändert,17.83,False,Punkte < 70; Bewertung < 50
-EVD.XETRA,CTS Eventim AG & Co KgaA,EU,Communication Services,2026-12-23,75.75,EUR,52.68,300,82.82,37.44,51.76,27.65,unverändert,9.75,False,Punkte < 70; Bewertung < 50
-LHA.XETRA,Deutsche Lufthansa AG,EU,Industrials,2026-12-23,8.932,EUR,52.64,301,10.8,93.16,54.94,61.89,gesenkt,28.5,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-RUI.PA,Rubis SCA,EU,Energy,2026-12-23,37.04,EUR,52.62,302,46.13,50.0,32.74,90.46,unverändert,0.51,False,Punkte < 70; Qualität < 50
-KBC.BR,KBC Groep NV,EU,Financial Services,2026-12-23,106.4,EUR,52.57,303,64.57,60.97,44.3,34.39,gesenkt,13.94,False,Punkte < 70; Schätzungen gesenkt
-FRE.XETRA,Fresenius SE & Co. KGaA,EU,Healthcare,2026-12-23,52.12,EUR,52.37,304,39.58,71.36,20.05,88.21,gesenkt,4.6,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-BAS.XETRA,BASF SE,EU,Basic Materials,2026-12-23,50.15,EUR,52.35,305,40.31,58.55,50.44,65.05,gestiegen,-3.57,False,Punkte < 70; Qualität < 50
-BPT.LSE,Bridgepoint Group Plc,EU,Financial Services,2026-12-23,414.0,GBX,52.33,306,58.69,28.07,32.09,98.42,unverändert,-21.3,False,Punkte < 70; Bewertung < 50
-SU.PA,Schneider Electric S.E.,EU,Industrials,2026-12-23,235.85,EUR,52.32,307,75.37,34.33,79.01,6.84,gestiegen,21.06,False,Punkte < 70; Bewertung < 50
-ACS.MC,ACS Actividades de Construcción y Servicios S.A.,EU,Industrials,2026-12-23,87.5,EUR,52.3,308,64.43,50.13,75.69,7.6,gestiegen,21.16,False,Punkte < 70
-RAA.XETRA,RATIONAL Aktiengesellschaft,EU,Industrials,2026-12-23,632.5,EUR,52.3,309,93.47,38.72,33.14,31.48,unverändert,5.69,False,Punkte < 70; Bewertung < 50
-GBF.XETRA,Bilfinger SE,EU,Industrials,2026-12-23,57.65,EUR,52.26,310,61.9,87.21,47.17,0.46,gesenkt,31.7,False,Punkte < 70; Schätzungen gesenkt
-RKT.LSE,Reckitt Benckiser Group PLC,EU,Consumer Defensive,2026-12-23,5100.0,GBX,52.24,311,79.68,61.28,25.52,33.16,unverändert,3.53,False,Punkte < 70
-SBRY.LSE,J Sainsbury PLC,EU,Consumer Defensive,2026-12-23,305.2,GBX,52.24,312,36.32,88.5,26.37,63.11,unverändert,2.2,False,Punkte < 70; Qualität < 50
-QQ.LSE,Qinetiq Group PLC,EU,Industrials,2026-12-23,546.0,GBX,52.23,313,58.25,50.3,39.42,61.63,gesenkt,11.77,False,Punkte < 70; Schätzungen gesenkt
-SAMPO.HE,Sampo Oyj A,EU,Financial Services,2026-12-23,10.515,EUR,52.17,314,60.46,31.16,57.8,58.98,unverändert,11.29,False,Punkte < 70; Bewertung < 50
-WRT1V.HE,Wartsila Oyj Abp,EU,Industrials,2026-12-23,26.8,EUR,52.17,315,83.09,46.59,60.13,2.81,unverändert,18.55,False,Punkte < 70; Bewertung < 50
-EVK.XETRA,Evonik Industries AG,EU,Basic Materials,2026-12-23,18.71,EUR,52.12,316,44.54,55.56,20.62,98.57,unverändert,-21.35,False,Punkte < 70; Qualität < 50
-NN.AS,NN Group NV,EU,Financial Services,2026-12-23,84.24,EUR,51.96,317,20.66,71.81,36.5,93.42,unverändert,5.07,False,Punkte < 70; Qualität < 50
-FRES.LSE,Fresnillo PLC,EU,Basic Materials,2026-12-23,2292.0,GBX,51.89,318,96.65,82.48,7.95,1.43,gesenkt,-6.8,False,Punkte < 70; Schätzungen gesenkt
-CAP.PA,Capgemini SE,EU,Technology,2026-12-23,128.95,EUR,51.87,319,53.78,88.57,31.59,28.47,unverändert,-17.13,False,Punkte < 70
-ASRNL.AS,ASR Nederland NV,EU,Financial Services,2026-12-23,81.86,EUR,51.72,320,28.84,53.17,42.28,96.02,unverändert,4.67,False,Punkte < 70; Qualität < 50
-GRF.MC,Grifols S.A.,EU,Healthcare,2026-12-23,9.858,EUR,51.68,321,45.55,55.83,48.17,60.08,gesenkt,20.57,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-LLOY.LSE,Lloyds Banking Group PLC,EU,Financial Services,2026-12-23,94.14,GBX,51.56,322,67.5,65.02,32.86,34.18,gesenkt,11.73,False,Punkte < 70; Schätzungen gesenkt
-THULE.ST,Thule Group AB,EU,Consumer Cyclical,2026-12-23,221.4,SEK,51.45,323,72.42,43.93,50.79,30.2,unverändert,11.68,False,Punkte < 70; Bewertung < 50
-GBLB.BR,Groep Brussel Lambert NV,EU,Financial Services,2026-12-23,84.05,EUR,51.43,324,37.98,5.21,84.86,87.6,gestiegen,17.4,False,Punkte < 70; Qualität < 50; Bewertung < 50
-VIS.MC,Viscofan,EU,Consumer Cyclical,2026-12-23,53.5,EUR,51.43,325,75.79,49.96,36.16,35.82,gesenkt,10.57,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-ALV.XETRA,Allianz SE VNA O.N.,EU,Financial Services,2026-12-23,482.6,EUR,51.42,326,64.57,16.55,37.76,92.35,unverändert,6.37,False,Punkte < 70; Bewertung < 50
-NSIS-B.CO,Novonesis (Novozymes) A/S,EU,Basic Materials,2026-12-23,475.1,DKK,51.42,327,63.26,5.13,54.58,87.55,unverändert,11.7,False,Punkte < 70; Bewertung < 50
-III.LSE,3I Group PLC,EU,Financial Services,2026-12-23,2675.0,GBX,51.39,328,79.61,61.26,26.33,28.06,unverändert,-10.48,False,Punkte < 70
-HM-B.ST,H & M Hennes & Mauritz AB (publ),EU,Consumer Cyclical,2026-12-23,174.2,SEK,51.3,329,71.08,49.18,22.72,60.0,gesenkt,1.84,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-RED.MC,Redeia Corporacion S.A.,EU,Utilities,2026-12-23,16.97,EUR,51.3,330,33.84,58.87,33.5,90.26,unverändert,3.42,False,Punkte < 70; Qualität < 50
-ACA.PA,Credit Agricole SA,EU,Financial Services,2026-12-23,15.65,EUR,51.29,331,59.13,95.35,33.49,6.68,unverändert,7.15,False,Punkte < 70
-AMV0.XETRA,AUMOVIO N,EU,Consumer Cyclical,2026-12-23,29.7,EUR,51.27,332,52.15,92.59,48.79,1.38,gesenkt,28.71,False,Punkte < 70; Schätzungen gesenkt
-SPIE.PA,SPIE SA,EU,Industrials,2026-12-23,49.0,EUR,51.25,333,48.89,67.44,54.96,29.9,unverändert,12.49,False,Punkte < 70; Qualität < 50
-LMP.LSE,LondonMetric Property Plc,EU,Real Estate,2026-12-23,193.2,GBX,51.08,334,57.05,53.36,34.63,59.85,unverändert,7.3,False,Punkte < 70
-IHG.LSE,InterContinental Hotels Group PLC,EU,Consumer Cyclical,2026-12-23,172.05,USD,50.97,335,57.47,12.98,47.45,93.14,unverändert,11.33,False,Punkte < 70; Bewertung < 50
-BLND.LSE,British Land Company PLC,EU,Real Estate,2026-12-23,440.4,GBX,50.97,336,45.39,58.83,40.58,62.5,unverändert,6.38,False,Punkte < 70; Qualität < 50
-GJF.OL,Gjensidige Forsikring ASA,EU,Financial Services,2026-12-23,294.8,NOK,50.85,337,70.74,32.95,59.0,33.21,unverändert,12.01,False,Punkte < 70; Bewertung < 50
-ELISA.HE,Elisa Oyj,EU,Communication Services,2026-12-23,36.44,EUR,50.82,338,72.88,66.46,25.56,29.74,unverändert,3.46,False,Punkte < 70
-SYENS.BR,Syensqo,EU,Basic Materials,2026-12-23,80.15,EUR,50.64,339,47.72,31.62,43.29,88.01,gesenkt,16.24,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-SIE.XETRA,Siemens Aktiengesellschaft,EU,Industrials,2026-12-23,263.55,EUR,50.63,340,60.44,45.48,34.56,62.45,gesenkt,13.53,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-WISE.LSE,Wise plc,EU,Technology,2026-12-23,970.0,GBX,50.51,341,93.91,12.0,51.69,32.04,gesenkt,19.79,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-CAST.ST,Castellum AB,EU,Real Estate,2026-12-23,141.8,SEK,50.5,342,42.97,37.06,38.05,94.13,unverändert,2.95,False,Punkte < 70; Qualität < 50; Bewertung < 50
-NWG.LSE,NatWest Group PLC,EU,Financial Services,2026-12-23,597.4,GBX,50.43,343,73.11,83.59,25.47,6.17,gesenkt,7.94,False,Punkte < 70; Schätzungen gesenkt
-HOC.LSE,Hochschild Mining plc,EU,Basic Materials,2026-12-23,408.4,GBX,50.41,344,93.74,78.63,9.01,1.89,gesenkt,-0.67,False,Punkte < 70; Schätzungen gesenkt
-BC8.XETRA,Bechtle AG,EU,Technology,2026-12-23,36.86,EUR,50.41,345,52.15,65.14,52.43,26.84,unverändert,8.46,False,Punkte < 70
-HIAB.HE,Hiab B,EU,Industrials,2026-12-23,49.6,EUR,50.36,346,72.1,61.82,48.68,5.51,gesenkt,26.55,False,Punkte < 70; Schätzungen gesenkt
-RIO.LSE,Rio Tinto PLC,EU,Basic Materials,2026-12-23,6086.0,GBX,50.34,347,83.86,86.32,8.87,6.89,gesenkt,-7.66,False,Punkte < 70; Schätzungen gesenkt
-SN.LSE,Smith & Nephew PLC,EU,Healthcare,2026-12-23,1258.5,GBX,50.26,348,51.9,81.87,31.17,32.14,gesenkt,8.43,False,Punkte < 70; Schätzungen gesenkt
-SRP.LSE,Serco Group,EU,Industrials,2026-12-23,297.4,GBX,50.25,349,52.12,64.57,47.06,33.52,unverändert,6.96,False,Punkte < 70
-FLS.CO,FLSmidth & Co.,EU,Industrials,2026-12-23,489.0,DKK,50.08,350,74.17,50.19,32.76,35.46,unverändert,-4.49,False,Punkte < 70
-HEI.XETRA,Heidelberg Materials AG,EU,Basic Materials,2026-12-23,171.55,EUR,49.91,351,62.86,48.72,53.66,27.3,unverändert,11.75,False,Punkte < 70; Bewertung < 50
-RYA.IR,Ryanair Holdings plc,EU,Industrials,2026-12-23,26.83,EUR,49.72,352,77.55,64.14,18.96,28.42,gesenkt,5.97,False,Punkte < 70; Schätzungen gesenkt
-TUB.BR,Tubize-Fin,EU,Healthcare,2026-12-23,243.8,EUR,49.63,353,50.1,17.01,50.0,89.23,fehlt,,False,Punkte < 70; Bewertung < 50
-PRU.LSE,Prudential plc,EU,Financial Services,2026-12-23,956.0,GBX,49.4,354,70.77,54.5,56.02,2.7,unverändert,17.58,False,Punkte < 70
-LAND.LSE,Land Securities Group PLC,EU,Real Estate,2026-12-23,727.0,GBX,49.39,355,37.7,51.71,27.88,90.92,unverändert,0.18,False,Punkte < 70; Qualität < 50
-VWS.CO,Vestas Wind Systems A/S,EU,Industrials,2026-12-23,168.7,DKK,49.18,356,74.49,35.39,65.2,8.42,unverändert,30.61,False,Punkte < 70; Bewertung < 50
-FR.PA,Valeo SA,EU,Consumer Cyclical,2026-12-23,11.835,EUR,49.17,357,50.43,87.3,44.22,5.82,gesenkt,20.81,False,Punkte < 70; Schätzungen gesenkt
-JMT.LS,Jeronimo Martins SGPS SA,EU,Consumer Defensive,2026-12-23,19.25,EUR,48.88,358,63.49,55.73,36.99,33.27,gesenkt,12.69,False,Punkte < 70; Schätzungen gesenkt
-ORK.OL,Orkla ASA,EU,Consumer Defensive,2026-12-23,111.2,NOK,48.86,359,57.15,65.62,36.65,30.74,unverändert,1.83,False,Punkte < 70
-FGR.PA,Eiffage SA,EU,Industrials,2026-12-23,112.95,EUR,48.84,360,57.68,92.66,29.95,4.44,gesenkt,10.23,False,Punkte < 70; Schätzungen gesenkt
-AKZA.AS,Akzo Nobel NV,EU,Basic Materials,2026-12-23,66.82,EUR,48.71,361,55.06,43.59,36.38,60.97,unverändert,9.57,False,Punkte < 70; Bewertung < 50
-DIM.PA,Sartorius Stedim Biotech SA,EU,Healthcare,2026-12-23,236.0,EUR,48.65,362,51.76,12.97,70.27,61.58,unverändert,21.73,False,Punkte < 70; Bewertung < 50
-RHM.XETRA,Rheinmetall AG,EU,Industrials,2026-12-23,824.3,EUR,48.48,363,81.85,45.5,49.96,0.31,gesenkt,38.19,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-JMAT.LSE,Johnson Matthey PLC,EU,Basic Materials,2026-12-23,2624.0,GBX,48.12,364,39.57,56.41,41.01,59.49,gesenkt,13.37,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-AIR.PA,Airbus Group SE,EU,Industrials,2026-12-23,210.35,EUR,48.07,365,71.32,31.34,49.09,32.81,gesenkt,17.14,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-MTX.XETRA,MTU Aero Engines AG,EU,Industrials,2026-12-23,329.1,EUR,48.04,366,75.44,46.97,49.13,6.94,unverändert,10.73,False,Punkte < 70; Bewertung < 50
-AV.LSE,Aviva PLC,EU,Financial Services,2026-12-23,763.4,GBX,47.98,367,10.33,51.8,55.61,90.15,unverändert,13.54,False,Punkte < 70; Qualität < 50
-AKE.PA,Arkema SA,EU,Basic Materials,2026-12-23,54.85,EUR,47.73,368,41.24,72.65,18.45,62.91,gesenkt,6.38,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-BNR.XETRA,Brenntag SE,EU,Basic Materials,2026-12-23,54.62,EUR,47.45,369,46.23,64.96,17.3,65.1,gesenkt,-3.22,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-AYV.PA,Ayvens SA,EU,Industrials,2026-12-23,10.44,EUR,47.42,370,21.32,96.5,44.27,29.18,unverändert,12.78,False,Punkte < 70; Qualität < 50
-VOE.VI,Voestalpine AG,EU,Basic Materials,2026-12-23,34.84,EUR,47.42,371,54.23,66.67,55.01,3.67,gesenkt,70.48,False,Punkte < 70; Schätzungen gesenkt
-TUI1.XETRA,TUI AG,EU,Consumer Cyclical,2026-12-23,7.23,EUR,47.4,372,63.67,77.38,14.19,27.04,gesenkt,0.0,False,Punkte < 70; Schätzungen gesenkt
-ORSTED.CO,Orsted A/S,EU,Utilities,2026-12-23,156.85,DKK,47.37,373,18.82,40.91,78.86,58.93,gestiegen,21.08,False,Punkte < 70; Qualität < 50; Bewertung < 50
-INCH.LSE,Inchcape PLC,EU,Consumer Cyclical,2026-12-23,709.5,GBX,47.21,374,68.54,82.53,21.03,3.78,gesenkt,6.86,False,Punkte < 70; Schätzungen gesenkt
-FER.MC,Ferrovial S.A.,EU,Industrials,2026-12-23,57.92,EUR,47.2,375,67.77,9.26,72.06,32.7,gestiegen,17.78,False,Punkte < 70; Bewertung < 50
-BARC.LSE,Barclays PLC,EU,Financial Services,2026-12-23,408.15,GBX,47.19,376,57.28,64.8,52.23,3.72,gesenkt,21.2,False,Punkte < 70; Schätzungen gesenkt
-ADDT-B.ST,Addtech AB (publ.),EU,Industrials,2026-12-23,352.0,SEK,47.16,377,77.13,11.32,58.41,32.96,unverändert,15.04,False,Punkte < 70; Bewertung < 50
-BOL.ST,Boliden AB,EU,Basic Materials,2026-12-23,449.1,SEK,47.0,378,78.23,65.81,24.35,4.95,gesenkt,8.05,False,Punkte < 70; Schätzungen gesenkt
-ANA.MC,Acciona,EU,Industrials,2026-12-23,187.2,EUR,46.98,379,37.44,65.26,50.45,34.11,gestiegen,-14.0,False,Punkte < 70; Qualität < 50
-STJ.LSE,St. James's Place plc,EU,Financial Services,2026-12-23,1103.0,GBX,46.95,380,66.57,41.45,64.92,1.94,unverändert,24.97,False,Punkte < 70; Bewertung < 50
-SALM.OL,SalMar ASA,EU,Consumer Defensive,2026-12-23,557.5,NOK,46.91,381,68.07,23.02,58.47,30.56,gesenkt,43.5,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-AAL.LSE,Anglo American PLC,EU,Basic Materials,2026-12-23,3157.0,GBX,46.86,382,63.13,23.93,59.3,35.56,gesenkt,51.07,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-NKT.CO,NKT A/S,EU,Industrials,2026-12-23,783.0,DKK,46.59,383,52.67,26.96,90.62,6.99,gestiegen,31.74,False,Punkte < 70; Bewertung < 50
-CA.PA,Carrefour SA,EU,Consumer Defensive,2026-12-23,13.25,EUR,46.46,384,38.27,76.32,35.42,35.26,gesenkt,11.61,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-INF.LSE,Informa PLC,EU,Communication Services,2026-12-23,921.6,GBX,46.42,385,51.14,37.64,60.83,32.3,unverändert,21.46,False,Punkte < 70; Bewertung < 50
-TE.PA,Technip Energies BV,EU,Energy,2026-12-23,36.5,EUR,46.25,386,63.17,25.83,56.69,33.32,gesenkt,58.74,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-SGRO.LSE,Segro Plc,EU,Real Estate,2026-12-23,968.0,GBX,46.24,387,43.98,16.27,38.82,96.38,unverändert,5.46,False,Punkte < 70; Qualität < 50; Bewertung < 50
-BIM.PA,Biomerieux SA,EU,Healthcare,2026-12-23,96.15,EUR,46.23,388,64.44,45.81,39.21,28.21,unverändert,4.75,False,Punkte < 70; Bewertung < 50
-COLO-B.CO,Coloplast A/S,EU,Healthcare,2026-12-23,482.5,DKK,46.22,389,69.02,58.85,18.84,30.46,gesenkt,2.53,False,Punkte < 70; Schätzungen gesenkt
-NDA.XETRA,Aurubis AG,EU,Industrials,2026-12-23,121.5,EUR,45.88,390,67.98,77.58,21.05,4.13,gesenkt,7.35,False,Punkte < 70; Schätzungen gesenkt
-DLN.LSE,Derwent London PLC,EU,Real Estate,2026-12-23,1979.0,GBX,45.8,391,33.0,25.23,45.35,91.28,unverändert,8.18,False,Punkte < 70; Qualität < 50; Bewertung < 50
-MRO.LSE,Melrose Industries PLC,EU,Industrials,2026-12-23,687.6,GBX,45.76,392,43.0,55.44,54.11,27.35,gesenkt,24.77,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-KEMIRA.HE,Kemira Oyj,EU,Basic Materials,2026-12-23,15.99,EUR,45.69,393,56.22,63.25,50.24,2.24,gesenkt,30.79,False,Punkte < 70; Schätzungen gesenkt
-QLT.LSE,Quilter PLC,EU,Financial Services,2026-12-23,195.6,GBX,45.68,394,43.55,35.45,46.69,60.41,unverändert,13.24,False,Punkte < 70; Qualität < 50; Bewertung < 50
-LEG.XETRA,LEG Immobilien SE,EU,Real Estate,2026-12-23,57.8,EUR,45.65,395,36.86,73.25,42.24,28.57,gestiegen,-3.42,False,Punkte < 70; Qualität < 50
-INPST.AS,Inpost SA,EU,Industrials,2026-10-22,15.39,EUR,45.57,396,40.45,26.52,77.2,37.5,gestiegen,24.34,False,Punkte < 70; Qualität < 50; Bewertung < 50
-SDR.LSE,Schroders PLC,EU,Financial Services,2026-10-01,589.0,GBX,45.32,397,61.84,37.13,39.92,37.5,unverändert,4.47,False,Punkte < 70; Bewertung < 50
-NHY.OL,Norsk Hydro ASA,EU,Basic Materials,2026-12-23,66.7,NOK,45.21,398,74.35,82.48,6.61,3.16,gesenkt,-11.61,False,Punkte < 70; Schätzungen gesenkt
-JD.LSE,JD Sports Fashion PLC,EU,Consumer Cyclical,2026-12-23,77.24,GBX,44.98,399,61.61,63.15,14.26,35.71,gesenkt,1.23,False,Punkte < 70; Schätzungen gesenkt
-GAW.LSE,Games Workshop Group PLC,EU,Consumer Cyclical,2026-12-23,14910.0,GBX,44.88,400,96.22,23.84,37.0,4.03,unverändert,6.61,False,Punkte < 70; Bewertung < 50
-URW.PA,Unibail-Rodamco-Westfield,EU,Real Estate,2026-12-23,96.06,EUR,44.83,401,42.68,71.67,28.5,34.9,unverändert,1.04,False,Punkte < 70; Qualität < 50
-UPM.HE,UPM-Kymmene Oyj,EU,Basic Materials,2026-12-23,21.1,EUR,44.79,402,53.28,61.54,47.56,7.65,gesenkt,28.62,False,Punkte < 70; Schätzungen gesenkt
-HLN.LSE,Haleon PLC,EU,Healthcare,2026-12-23,364.1,GBX,44.78,403,57.02,58.78,26.64,31.58,gesenkt,6.31,False,Punkte < 70; Schätzungen gesenkt
-SGO.PA,Compagnie de Saint-Gobain S.A.,EU,Industrials,2026-12-23,73.16,EUR,44.71,404,57.79,86.59,20.25,3.32,gesenkt,4.36,False,Punkte < 70; Schätzungen gesenkt
-ELI.BR,Elia Group SA/NV,EU,Utilities,2026-12-23,144.7,EUR,44.67,405,32.83,19.84,46.25,91.48,unverändert,7.28,False,Punkte < 70; Qualität < 50; Bewertung < 50
-HLMA.LSE,Halma PLC,EU,Industrials,2026-12-23,3628.0,GBX,44.61,406,79.16,14.65,64.66,5.15,gestiegen,9.61,False,Punkte < 70; Bewertung < 50
-ABF.LSE,Associated British Foods PLC,EU,Consumer Defensive,2026-12-23,1816.5,GBX,44.48,407,52.16,76.1,33.78,6.79,gesenkt,11.69,False,Punkte < 70; Schätzungen gesenkt
-VTY.LSE,Vistry Group PLC,EU,Consumer Cyclical,2026-12-23,48.78,GBX,44.4,408,33.99,92.59,44.16,0.05,gesenkt,24.4,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-PAH3.XETRA,Porsche Automobil Holding SE,EU,Consumer Cyclical,2026-12-23,24.74,EUR,43.96,409,53.43,62.63,48.51,0.71,gesenkt,34.93,False,Punkte < 70; Schätzungen gesenkt
-PLUS.LSE,Plus500 Ltd,EU,Financial Services,2026-12-23,3576.0,GBX,43.96,410,80.3,45.19,29.98,5.36,unverändert,4.37,False,Punkte < 70; Bewertung < 50
-COV.PA,Covivio SA,EU,Real Estate,2026-12-23,46.38,EUR,43.89,411,50.94,86.89,25.89,2.09,unverändert,1.48,False,Punkte < 70
-GLE.PA,Societe Generale S.A.,EU,Financial Services,2026-12-23,69.79,EUR,43.49,412,22.12,59.05,64.12,30.31,gestiegen,11.86,False,Punkte < 70; Qualität < 50
-FME.XETRA,Fresenius Medical Care AG & Co. KGaA,EU,Healthcare,2026-12-23,40.26,EUR,43.43,413,39.34,93.69,6.92,32.35,gesenkt,-8.29,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-TPE.WAR,Tauron Polska Energia S.A.,EU,Utilities,2026-12-23,8.83,PLN,43.34,414,55.26,71.5,8.06,34.34,gesenkt,-5.24,False,Punkte < 70; Schätzungen gesenkt
-KBX.XETRA,Knorr-Bremse AG,EU,Consumer Cyclical,2026-12-23,100.0,EUR,43.26,415,74.32,30.29,47.51,7.55,unverändert,15.06,False,Punkte < 70; Bewertung < 50
-NEM.XETRA,Nemetschek AG O.N.,EU,Technology,2026-12-23,54.45,EUR,43.22,416,68.06,39.87,50.92,0.51,gesenkt,22.49,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-INVP.LSE,Investec PLC,EU,Financial Services,2026-12-23,558.5,GBX,43.2,417,31.43,74.68,32.19,35.31,gesenkt,9.73,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-ITV.LSE,ITV PLC,EU,Communication Services,2026-12-23,67.4,GBX,42.86,418,61.36,85.79,9.92,2.6,gesenkt,-2.12,False,Punkte < 70; Schätzungen gesenkt
-TOM.OL,Tomra Systems ASA,EU,Industrials,2026-12-23,84.4,NOK,42.48,419,64.4,42.07,49.88,0.87,gesenkt,53.04,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-LIGHT.AS,Signify N.V.,EU,Industrials,2026-12-23,14.44,EUR,42.36,420,46.18,96.81,15.95,1.58,gesenkt,-5.32,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-MAP.MC,Mapfre,EU,Financial Services,2026-12-23,4.096,EUR,42.3,421,61.02,52.94,37.25,7.24,unverändert,3.86,False,Punkte < 70
-BKG.LSE,The Berkeley Group Holdings plc,EU,Consumer Cyclical,2026-12-23,2922.0,GBX,42.27,422,72.83,74.07,4.35,4.08,gesenkt,-10.91,False,Punkte < 70; Schätzungen gesenkt
-BN.PA,Danone SA,EU,Consumer Defensive,2026-12-23,66.56,EUR,42.23,423,53.15,45.35,35.8,30.0,unverändert,7.17,False,Punkte < 70; Bewertung < 50
-SCA-B.ST,Svenska Cellulosa Aktiebolaget SCA (publ),EU,Basic Materials,2026-12-23,105.6,SEK,41.83,424,36.11,26.5,92.69,6.02,gestiegen,39.82,False,Punkte < 70; Qualität < 50; Bewertung < 50
-DNP.WAR,Dino Polska SA,EU,Consumer Defensive,2026-12-23,37.36,PLN,41.67,425,66.44,11.84,51.63,29.34,gesenkt,18.23,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-SAGA-B.ST,AB Sagax (publ),EU,Real Estate,2026-12-23,201.2,SEK,41.63,426,60.36,26.28,43.06,30.92,gestiegen,-16.82,False,Punkte < 70; Bewertung < 50
-TEG.XETRA,TAG Immobilien AG,EU,Real Estate,2026-12-23,12.35,EUR,41.6,427,29.36,59.82,68.23,3.93,gestiegen,12.27,False,Punkte < 70; Qualität < 50
-MC.PA,LVMH Moët Hennessy - Louis Vuitton,EU,Consumer Cyclical,2026-12-23,372.3,EUR,41.55,428,77.09,50.7,22.15,1.07,gesenkt,6.66,False,Punkte < 70; Schätzungen gesenkt
-BWY.LSE,Bellway PLC,EU,Consumer Cyclical,2026-12-23,2100.0,GBX,41.54,429,66.28,56.73,7.52,27.96,gesenkt,-14.65,False,Punkte < 70; Schätzungen gesenkt
-LIFCO-B.ST,Lifco AB (publ),EU,Industrials,2026-12-23,314.0,SEK,41.44,430,79.19,15.32,33.51,27.4,gesenkt,9.42,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-VOD.LSE,Vodafone Group PLC,EU,Communication Services,2026-12-23,126.7,GBX,41.31,431,33.62,50.72,24.3,62.35,unverändert,1.67,False,Punkte < 70; Qualität < 50
-SDF.XETRA,K+S Aktiengesellschaft,EU,Basic Materials,2026-12-23,12.86,EUR,41.29,432,84.98,36.75,20.48,7.45,unverändert,-1.34,False,Punkte < 70; Bewertung < 50
-RWE.XETRA,RWE AG,EU,Utilities,2026-12-23,60.5,EUR,41.15,433,3.91,35.06,49.22,94.54,gestiegen,2.3,False,Punkte < 70; Qualität < 50; Bewertung < 50
-PSN.LSE,Persimmon PLC,EU,Consumer Cyclical,2026-12-23,1187.5,GBX,41.02,434,40.99,66.64,23.05,31.53,unverändert,-0.41,False,Punkte < 70; Qualität < 50
-UMG.AS,Universal Music Group N.V.,EU,Communication Services,2026-12-23,18.49,EUR,41.0,435,53.9,27.08,50.48,27.19,unverändert,9.94,False,Punkte < 70; Bewertung < 50
-SHL.XETRA,Siemens Healthineers AG,EU,Healthcare,2026-12-23,46.03,EUR,40.91,436,46.72,62.99,18.15,33.06,gesenkt,0.61,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-RTO.LSE,Rentokil Initial PLC,EU,Industrials,2026-12-23,383.3,GBX,40.38,437,54.31,61.41,32.12,3.52,unverändert,7.47,False,Punkte < 70
-KGX.XETRA,Kion Group AG,EU,Industrials,2026-12-23,31.82,EUR,40.37,438,37.88,81.07,34.79,0.2,gesenkt,14.6,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-YAR.OL,Yara International ASA,EU,Basic Materials,2026-12-23,404.6,NOK,40.13,439,71.42,64.1,6.18,5.66,gesenkt,-15.16,False,Punkte < 70; Schätzungen gesenkt
-BOL.PA,Bollore SA,EU,Communication Services,2026-12-23,4.078,EUR,40.1,440,28.31,10.36,67.1,61.22,unverändert,22.42,False,Punkte < 70; Qualität < 50; Bewertung < 50
-WEIR.LSE,Weir Group PLC,EU,Industrials,2026-12-23,2368.0,GBX,39.98,441,63.44,51.7,30.74,1.68,gesenkt,9.38,False,Punkte < 70; Schätzungen gesenkt
-BBOX.LSE,Tritax Big Box REIT plc,EU,Real Estate,2026-12-23,148.1,GBX,38.99,442,54.09,34.26,29.86,33.67,unverändert,5.41,False,Punkte < 70; Bewertung < 50
-TW.LSE,Taylor Wimpey PLC,EU,Consumer Cyclical,2026-12-23,71.54,GBX,38.89,443,65.15,71.12,4.86,1.73,gesenkt,-12.27,False,Punkte < 70; Schätzungen gesenkt
-KGH.WAR,KGHM Polska Miedz S.A.,EU,Basic Materials,2026-12-23,236.0,PLN,38.74,444,60.27,67.52,11.59,4.39,gesenkt,-27.48,False,Punkte < 70; Schätzungen gesenkt
-HUH1V.HE,Huhtamaki Oyj,EU,Consumer Cyclical,2026-12-23,26.74,EUR,38.63,445,55.81,69.1,13.95,5.61,gesenkt,1.34,False,Punkte < 70; Schätzungen gesenkt
-BMW.XETRA,Bayerische Motoren Werke Aktiengesellschaft,EU,Consumer Cyclical,2026-12-23,62.7,EUR,38.52,446,13.86,86.86,49.97,0.77,gesenkt,42.42,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-BKT.MC,Bankinter,EU,Financial Services,2026-12-23,13.18,EUR,38.49,447,52.52,40.87,43.72,7.91,unverändert,10.21,False,Punkte < 70; Bewertung < 50
-EQT.ST,EQT AB (publ),EU,Financial Services,2026-12-23,299.5,SEK,38.45,448,68.83,10.42,58.15,3.27,gesenkt,38.18,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-WDP.BR,Warehouses de Pauw Comm VA,EU,Real Estate,2026-12-23,21.1,EUR,38.39,449,55.33,60.54,23.0,4.54,gesenkt,3.42,False,Punkte < 70; Schätzungen gesenkt
-WIE.VI,Wienerberger AG,EU,Basic Materials,2026-12-23,14.56,EUR,38.29,450,37.57,72.22,35.54,0.41,gesenkt,16.12,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-ENT.LSE,Entain PLC,EU,Consumer Cyclical,2026-12-23,485.7,GBX,37.66,451,42.68,56.9,41.71,1.02,gesenkt,16.75,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-BRBY.LSE,Burberry Group PLC,EU,Consumer Cyclical,2026-12-23,981.6,GBX,37.64,452,46.33,27.78,63.16,5.05,gesenkt,84.09,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-BTRW.LSE,Barratt Redrow plc,EU,Consumer Cyclical,2026-12-23,286.0,GBX,37.6,453,62.97,53.91,18.58,2.91,unverändert,-15.04,False,Punkte < 70
-HOLM-B.ST,Holmen AB (publ),EU,Basic Materials,2026-12-23,278.4,SEK,37.58,454,50.95,38.89,47.59,3.37,unverändert,14.46,False,Punkte < 70; Bewertung < 50
-RNO.PA,Renault SA,EU,Consumer Cyclical,2026-12-23,28.61,EUR,37.56,455,37.97,71.75,10.94,27.5,gesenkt,-3.44,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-MBG.XETRA,Mercedes-Benz Group AG,EU,Consumer Cyclical,2026-12-23,39.78,EUR,37.46,456,41.14,86.88,12.56,1.28,gesenkt,3.54,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-MRL.MC,Merlin Properties SOCIMI SA,EU,Real Estate,2026-12-23,11.49,EUR,37.41,457,54.02,48.29,32.66,4.85,unverändert,6.95,False,Punkte < 70; Bewertung < 50
-R3NK.XETRA,Renk Group AG,EU,Industrials,2026-12-23,38.815,EUR,37.29,458,62.43,21.48,51.99,0.97,gesenkt,31.08,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-FRA.XETRA,Fraport AG,EU,Industrials,2026-12-23,63.9,EUR,37.14,459,50.1,62.96,20.58,6.12,gesenkt,5.19,False,Punkte < 70; Schätzungen gesenkt
-RMS.PA,Hermes International SCA,EU,Consumer Cyclical,2026-12-23,1193.5,EUR,37.1,460,94.4,12.52,22.06,0.66,gesenkt,6.98,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-BAKKA.OL,P/f Bakkafrost,EU,Consumer Defensive,2026-12-23,410.6,NOK,36.93,461,37.0,43.95,57.32,2.55,gesenkt,73.33,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-VNA.XETRA,Vonovia SE,EU,Real Estate,2026-12-23,17.925,EUR,36.7,462,33.13,89.66,16.09,1.63,gesenkt,0.02,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-BALD-B.ST,Fastighets AB Balder (publ),EU,Real Estate,2026-12-23,57.98,SEK,36.68,463,42.58,36.96,36.17,28.11,unverändert,5.86,False,Punkte < 70; Qualität < 50; Bewertung < 50
-BEI.XETRA,Beiersdorf Aktiengesellschaft,EU,Consumer Defensive,2026-12-23,76.26,EUR,36.6,464,70.13,32.57,26.55,3.88,unverändert,4.69,False,Punkte < 70; Bewertung < 50
-ROCK-B.CO,ROCKWOOL International A/S,EU,Industrials,2026-12-23,174.2,DKK,36.44,465,65.08,37.32,25.21,6.43,gesenkt,9.42,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-WIHL.ST,Wihlborgs Fastigheter AB,EU,Real Estate,2026-12-23,85.1,SEK,36.03,466,50.99,41.11,19.54,27.86,gesenkt,4.97,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-FTK.XETRA,flatexDEGIRO AG,EU,Financial Services,2026-12-23,25.78,EUR,35.99,467,78.07,3.66,45.55,1.33,gesenkt,14.96,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-ICG.LSE,Intermediate Capital Group PLC,EU,Financial Services,2026-12-23,1757.0,GBX,35.46,468,39.72,61.03,29.48,4.59,gesenkt,8.32,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-PNN.LSE,Pennon Group Plc,EU,Utilities,2026-12-23,354.8,GBX,35.24,469,23.99,66.67,44.06,1.79,gesenkt,24.5,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-P911.XETRA,Porsche AG,EU,Consumer Cyclical,2026-12-23,47.99,EUR,34.82,470,56.63,42.33,3.61,31.73,gesenkt,-20.76,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-TKA.XETRA,thyssenkrupp AG,EU,Industrials,2026-12-23,10.74,EUR,33.69,471,27.03,66.08,6.52,37.14,gesenkt,-5.39,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-KER.PA,Kering SA,EU,Consumer Cyclical,2026-12-23,150.0,EUR,33.66,472,46.02,28.11,50.58,0.92,gesenkt,43.12,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-DSV.CO,DSV A/S,EU,Industrials,2026-12-23,1430.5,DKK,33.11,473,42.9,27.05,50.83,3.83,gesenkt,27.08,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-EL.PA,EssilorLuxottica S. A.,EU,Healthcare,2026-12-23,158.7,EUR,32.79,474,44.13,51.58,25.63,1.22,gesenkt,6.74,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-EDPR.LS,EDP Renovaveis,EU,Utilities,2026-12-23,14.02,EUR,32.53,475,7.69,15.22,56.13,61.94,gestiegen,5.28,False,Punkte < 70; Qualität < 50; Bewertung < 50
-VSURE.ST,Verisure Plc,EU,Industrials,2026-12-23,11.815,EUR,32.45,476,39.51,5.26,55.94,26.48,unverändert,19.71,False,Punkte < 70; Qualität < 50; Bewertung < 50
-BEZ.LSE,Beazley plc,EU,Financial Services,2026-10-01,1308.5,GBX,32.18,477,56.25,22.97,8.25,37.5,gesenkt,-10.09,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-MNDI.LSE,Mondi PLC,EU,Basic Materials,2026-12-23,717.2,GBX,32.0,478,29.24,37.61,52.15,3.98,gesenkt,100.26,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-ANTO.LSE,Antofagasta PLC,EU,Basic Materials,2026-12-23,2896.0,GBX,31.56,479,56.49,45.3,11.44,2.14,gesenkt,-6.01,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-STERV.HE,Stora Enso Oyj R,EU,Consumer Cyclical,2026-12-23,8.64,EUR,31.55,480,10.18,52.7,57.86,4.29,gesenkt,42.99,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-ALO.PA,Alstom S.A.,EU,Industrials,2026-12-23,9.168,EUR,31.42,481,26.15,57.39,36.78,0.15,gesenkt,16.48,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-UTG.LSE,Unite Group PLC,EU,Real Estate,2026-12-23,484.2,GBX,31.39,482,9.39,60.74,29.72,29.8,unverändert,0.55,False,Punkte < 70; Qualität < 50
-PRX.AS,Prosus N.V.,EU,Consumer Cyclical,2026-12-23,34.435,EUR,30.94,483,43.39,57.11,14.13,0.56,gesenkt,-1.19,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-EXO.AS,Exor N.V.,EU,Financial Services,2026-12-23,75.05,EUR,30.33,484,67.27,6.82,8.1,32.09,gesenkt,-52.57,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
-AAK.ST,AAK AB,EU,Consumer Defensive,2026-12-23,190.4,SEK,29.88,485,43.88,48.74,17.19,1.17,gesenkt,5.02,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-SESG.PA,SES S. A.,EU,Communication Services,2026-12-23,4.98,EUR,29.65,486,50.28,53.85,0.82,4.49,gesenkt,,False,Punkte < 70; Schätzungen gesenkt
-GFC.PA,Gecina SA,EU,Real Estate,2026-12-23,66.0,EUR,29.03,487,19.12,69.57,21.19,3.01,unverändert,-2.27,False,Punkte < 70; Qualität < 50
+OR.PA,LOréal S.A.,EU,Consumer Defensive,2026-12-24,456.0,EUR,61.09,166,80.73,9.82,63.28,93.01,gestiegen,11.16,False,Punkte < 70; Bewertung < 50
+SAAB-B.ST,Saab AB (publ),EU,Industrials,2026-12-23,758.1,SEK,61.04,167,67.93,5.85,82.93,92.32,gestiegen,31.23,False,Punkte < 70; Bewertung < 50
+AGS.BR,ageas SA/NV,EU,Financial Services,2026-12-24,77.2,EUR,60.95,168,61.23,71.57,22.64,95.15,unverändert,-10.82,False,Punkte < 70
+AM.PA,Dassault Aviation SA,EU,Industrials,2026-12-24,371.4,EUR,60.84,169,70.94,53.45,55.08,62.14,unverändert,19.81,False,Punkte < 70
+ALK-B.CO,ALK-Abelló A/S,EU,Healthcare,2026-12-23,255.8,DKK,60.79,170,85.22,22.17,69.13,61.99,gestiegen,8.54,False,Punkte < 70; Bewertung < 50
+RMV.LSE,Rightmove PLC,EU,Communication Services,2026-12-24,554.8,GBX,60.69,171,96.73,32.41,45.38,61.12,unverändert,10.52,False,Punkte < 70; Bewertung < 50
+FDJU.PA,FDJ United,EU,Consumer Cyclical,2026-12-24,23.9,EUR,60.67,172,58.27,81.78,43.67,59.13,gesenkt,17.75,False,Punkte < 70; Schätzungen gesenkt
+SAB.MC,Banco de Sabadell S.A,EU,Financial Services,2026-12-24,3.413,EUR,60.6,173,59.69,27.37,70.51,91.12,gestiegen,15.09,False,Punkte < 70; Bewertung < 50
+AAF.LSE,Airtel Africa Plc,EU,Communication Services,2026-12-24,301.6,GBX,60.6,174,82.25,71.03,70.97,2.14,unverändert,42.18,False,Punkte < 70
+CS.PA,AXA SA,EU,Financial Services,2026-12-24,48.73,EUR,60.58,175,55.68,60.69,42.41,90.51,unverändert,7.28,False,Punkte < 70
+BA.LSE,BAE Systems plc,EU,Industrials,2026-12-24,2163.0,GBX,60.45,176,66.42,39.33,52.24,88.16,unverändert,14.01,False,Punkte < 70; Bewertung < 50
+SWED-A.ST,Swedbank AB (publ),EU,Financial Services,2026-12-23,397.1,SEK,60.29,177,44.7,48.43,60.66,98.06,unverändert,12.77,False,Punkte < 70; Qualität < 50; Bewertung < 50
+ELE.MC,Endesa SA,EU,Utilities,2026-12-24,44.49,EUR,60.15,178,66.27,39.75,42.54,98.47,gestiegen,1.56,False,Punkte < 70; Bewertung < 50
+SMIN.LSE,Smiths Group PLC,EU,Industrials,2026-12-24,2878.0,GBX,60.07,179,75.62,34.65,65.7,61.51,gestiegen,13.41,False,Punkte < 70; Bewertung < 50
+ENR.XETRA,Siemens Energy AG,EU,Industrials,2026-12-23,136.84,EUR,60.04,180,84.98,38.58,93.5,7.65,gestiegen,35.64,False,Punkte < 70; Bewertung < 50
+ORA.PA,Orange S.A.,EU,Communication Services,2026-12-24,17.255,EUR,60.01,181,69.11,70.21,16.43,88.06,gesenkt,-14.59,False,Punkte < 70; Schätzungen gesenkt
+DSFIR.AS,DSM-Firmenich AG,EU,Basic Materials,2026-12-24,118.75,EUR,60.0,182,42.52,32.48,76.94,99.44,gestiegen,16.17,False,Punkte < 70; Qualität < 50; Bewertung < 50
+ESSITY-B.ST,Essity AB (publ),EU,Consumer Defensive,2026-12-23,293.3,SEK,59.99,183,61.61,64.56,30.05,89.29,gesenkt,7.0,False,Punkte < 70; Schätzungen gesenkt
+TEL2-B.ST,Tele2 AB (publ),EU,Communication Services,2026-12-23,171.1,SEK,59.87,184,79.14,54.87,18.51,88.93,gesenkt,-7.08,False,Punkte < 70; Schätzungen gesenkt
+CVC.AS,CVC Capital Partners PLC,EU,Financial Services,2026-12-24,14.58,EUR,59.76,185,88.68,33.73,51.22,59.59,unverändert,14.38,False,Punkte < 70; Bewertung < 50
+AZN.LSE,AstraZeneca PLC,EU,Healthcare,2026-12-24,13916.0,GBX,59.75,186,77.77,57.47,40.1,60.15,unverändert,10.37,False,Punkte < 70
+TELIA.ST,Telia Company AB,EU,Communication Services,2026-12-23,53.48,SEK,59.74,187,47.93,41.85,62.2,96.73,unverändert,13.02,False,Punkte < 70; Qualität < 50; Bewertung < 50
+ADS.XETRA,adidas AG,EU,Consumer Cyclical,2026-12-23,162.65,EUR,59.71,188,73.19,35.53,68.02,59.34,unverändert,22.24,False,Punkte < 70; Bewertung < 50
+LI.PA,Klepierre SA,EU,Real Estate,2026-12-24,40.12,EUR,59.49,189,50.41,65.94,38.37,91.43,unverändert,3.52,False,Punkte < 70
+EDEN.PA,Edenred SA,EU,Financial Services,2026-12-24,25.51,EUR,59.49,190,46.18,66.48,38.21,97.3,gesenkt,12.52,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+METSO.HE,Metso Oyj,EU,Industrials,2026-12-23,15.58,EUR,59.31,191,73.11,48.31,74.24,33.67,unverändert,25.44,False,Punkte < 70; Bewertung < 50
+ADM.LSE,Admiral Group PLC,EU,Financial Services,2026-12-24,4182.0,GBX,59.26,192,73.71,31.65,40.93,95.03,unverändert,10.97,False,Punkte < 70; Bewertung < 50
+AD.AS,Koninklijke Ahold Delhaize NV,EU,Consumer Defensive,2026-12-24,36.52,EUR,59.17,193,49.44,88.36,40.15,61.07,unverändert,8.94,False,Punkte < 70; Qualität < 50
+ENX.PA,Euronext N.V.,EU,Financial Services,2026-12-24,179.7,EUR,59.1,194,79.68,9.33,54.62,96.02,gestiegen,7.96,False,Punkte < 70; Bewertung < 50
+SOF.BR,Sofina Société Anonyme,EU,Financial Services,2026-12-24,291.6,EUR,58.97,195,80.68,18.72,50.0,87.91,fehlt,,False,Punkte < 70; Bewertung < 50
+ACX.MC,Acerinox,EU,Basic Materials,2026-12-24,15.83,EUR,58.82,196,40.22,49.57,64.64,91.02,unverändert,62.83,False,Punkte < 70; Qualität < 50; Bewertung < 50
+DCC.LSE,DCC plc,EU,Energy,2026-12-24,6480.0,GBX,58.82,197,52.35,28.33,65.8,97.91,unverändert,17.55,False,Punkte < 70; Bewertung < 50
+ABI.BR,Anheuser Busch Inbev SA NV,EU,Consumer Defensive,2026-12-24,70.44,EUR,58.77,198,79.08,33.62,29.3,96.58,gesenkt,7.55,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+NIBE-B.ST,NIBE Industrier AB (publ),EU,Industrials,2026-12-23,41.93,SEK,58.7,199,50.72,16.73,81.76,94.29,gestiegen,23.97,False,Punkte < 70; Bewertung < 50
+ULVR.LSE,Unilever PLC,EU,Consumer Defensive,2026-12-24,5111.0,GBX,58.61,200,76.9,43.28,49.44,61.84,unverändert,7.49,False,Punkte < 70; Bewertung < 50
+MAERSK-B.CO,A.P. Møller - Mærsk A/S,EU,Industrials,2026-12-23,21780.0,DKK,58.38,201,52.18,43.7,50.11,96.35,gestiegen,-58.86,False,Punkte < 70; Bewertung < 50
+DIE.BR,D'Ieteren Group SA,EU,Consumer Cyclical,2026-12-24,174.3,EUR,58.37,202,56.47,36.52,57.34,89.8,unverändert,15.08,False,Punkte < 70; Bewertung < 50
+MUV2.XETRA,Münchener Rück AG,EU,Financial Services,2026-12-23,595.8,EUR,58.3,203,64.83,47.19,38.1,87.65,unverändert,-1.58,False,Punkte < 70; Bewertung < 50
+REL.LSE,Relx PLC,EU,Industrials,2026-12-24,3332.0,GBX,58.29,204,82.15,39.06,47.81,59.64,unverändert,11.23,False,Punkte < 70; Bewertung < 50
+VALMT.HE,Valmet Oyj,EU,Industrials,2026-12-23,28.86,EUR,58.18,205,56.56,56.18,59.48,61.51,unverändert,12.76,False,Punkte < 70
+ENGI.PA,Engie S.A.,EU,Utilities,2026-12-24,26.61,EUR,58.17,206,22.4,86.22,47.69,89.85,gestiegen,3.29,False,Punkte < 70; Qualität < 50
+NG.LSE,National Grid PLC,EU,Utilities,2026-12-24,1271.0,GBX,58.15,207,30.93,61.69,62.04,89.69,unverändert,14.62,False,Punkte < 70; Qualität < 50
+AKRBP.OL,Aker BP ASA,EU,Energy,2026-12-23,311.1,NOK,58.1,208,58.92,55.0,50.23,70.56,gestiegen,-20.05,False,Punkte < 70
+DB1.XETRA,Deutsche Börse AG,EU,Financial Services,2026-12-23,324.7,EUR,58.09,209,73.9,12.03,53.03,98.27,gestiegen,8.04,False,Punkte < 70; Bewertung < 50
+MOWI.OL,Mowi ASA,EU,Consumer Defensive,2026-12-23,224.2,NOK,57.85,210,66.84,41.28,84.78,31.43,gestiegen,22.66,False,Punkte < 70; Bewertung < 50
+KBCA.BR,KBC Ancora,EU,Financial Services,2026-12-24,86.8,EUR,57.79,211,46.1,46.85,53.84,93.93,gestiegen,0.0,False,Punkte < 70; Qualität < 50; Bewertung < 50
+PNDORA.CO,Pandora A/S,EU,Consumer Cyclical,2026-12-23,910.8,DKK,57.79,212,85.02,40.8,10.57,97.19,gesenkt,-28.53,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+ELIS.PA,Elis SA,EU,Industrials,2026-12-24,26.26,EUR,57.77,213,56.49,76.11,40.04,58.9,unverändert,8.84,False,Punkte < 70
+SSE.LSE,SSE PLC,EU,Utilities,2026-12-24,2702.0,GBX,57.71,214,27.69,51.95,71.65,92.5,unverändert,22.18,False,Punkte < 70; Qualität < 50
+HSBA.LSE,HSBC Holdings PLC,EU,Financial Services,2026-12-24,1230.6,GBX,57.51,215,71.09,79.22,35.67,37.3,gesenkt,9.67,False,Punkte < 70; Schätzungen gesenkt
+BESI.AS,BE Semiconductor Industries NV,EU,Technology,2026-12-24,140.5,EUR,57.3,216,94.83,24.95,63.19,34.08,unverändert,45.72,False,Punkte < 70; Bewertung < 50
+SAP.XETRA,SAP SE,EU,Technology,2026-12-23,189.72,EUR,57.3,217,82.21,38.79,67.66,30.1,unverändert,18.02,False,Punkte < 70; Bewertung < 50
+DBK.XETRA,Deutsche Bank Aktiengesellschaft,EU,Financial Services,2026-12-23,30.52,EUR,57.28,218,53.57,62.01,77.92,31.12,gestiegen,19.18,False,Punkte < 70
+NESTE.HE,Neste Oil Oyj,EU,Energy,2026-12-23,21.92,EUR,57.21,219,71.78,36.67,50.02,70.03,gestiegen,-26.37,False,Punkte < 70; Bewertung < 50
+ADYEN.AS,Adyen NV,EU,Technology,2026-12-24,846.4,EUR,56.99,220,94.13,66.0,48.3,0.87,gesenkt,19.06,False,Punkte < 70; Schätzungen gesenkt
+SW.PA,Sodexo SA,EU,Industrials,2026-12-24,62.85,EUR,56.98,221,37.97,58.05,46.78,96.89,gestiegen,3.87,False,Punkte < 70; Qualität < 50
+MRK.XETRA,Merck KGaA,EU,Healthcare,2026-12-23,154.25,EUR,56.96,222,53.81,42.5,45.8,93.72,unverändert,6.25,False,Punkte < 70; Bewertung < 50
+MT.AS,ArcelorMittal SA,EU,Basic Materials,2026-12-24,57.36,EUR,56.85,223,40.7,44.44,57.89,95.31,gesenkt,138.63,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+AI.PA,Air Liquide SA,EU,Basic Materials,2026-12-24,186.0,EUR,56.85,224,67.63,15.38,54.44,95.51,unverändert,12.09,False,Punkte < 70; Bewertung < 50
+RXL.PA,Rexel S.A,EU,Technology,2026-12-24,33.35,EUR,56.84,225,44.42,85.08,83.28,7.14,gestiegen,21.96,False,Punkte < 70; Qualität < 50
+ZEG.LSE,Zegona Communications Plc,EU,Communication Services,2026-12-24,2145.0,GBX,56.83,226,37.39,48.08,59.12,94.08,gesenkt,545.47,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+RKT.LSE,Reckitt Benckiser Group PLC,EU,Consumer Defensive,2026-12-24,5106.0,GBX,56.79,227,79.68,61.28,23.25,58.78,gesenkt,3.34,False,Punkte < 70; Schätzungen gesenkt
+WTB.LSE,Whitbread PLC,EU,Consumer Cyclical,2026-12-24,2766.0,GBX,56.72,228,51.94,44.3,48.74,89.39,gestiegen,-3.77,False,Punkte < 70; Bewertung < 50
+SOI.PA,Soitec SA,EU,Technology,2026-12-24,110.1,EUR,56.71,229,50.4,8.0,98.36,75.0,gestiegen,,False,Punkte < 70; Bewertung < 50
+SCR.PA,SCOR SE,EU,Financial Services,2026-12-24,39.28,EUR,56.7,230,51.06,46.96,42.24,95.41,unverändert,1.82,False,Punkte < 70; Bewertung < 50
+EN.PA,Bouygues SA,EU,Industrials,2026-12-24,48.55,EUR,56.46,231,43.43,90.07,57.27,32.96,unverändert,19.06,False,Punkte < 70; Qualität < 50
+CDR.WAR,CD PROJEKT SA,EU,Communication Services,2026-12-23,308.9,PLN,56.41,232,83.06,5.18,49.58,89.03,gesenkt,63.97,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+EOAN.XETRA,E.ON SE,EU,Utilities,2026-12-23,19.21,EUR,56.35,233,26.12,68.83,51.93,91.63,unverändert,13.86,False,Punkte < 70; Qualität < 50
+SRT3.XETRA,Sartorius Aktiengesellschaft,EU,Healthcare,2026-12-23,303.5,EUR,56.24,234,46.84,19.47,75.84,91.79,gestiegen,21.11,False,Punkte < 70; Qualität < 50; Bewertung < 50
+AXFO.ST,Axfood AB,EU,Consumer Defensive,2026-12-23,282.6,SEK,56.24,235,57.76,55.39,52.49,59.69,unverändert,11.91,False,Punkte < 70
+PHIA.AS,Koninklijke Philips NV,EU,Healthcare,2026-12-24,27.11,EUR,56.21,236,42.75,49.16,51.18,91.53,gestiegen,3.44,False,Punkte < 70; Qualität < 50; Bewertung < 50
+MANTA.HE,Mandatum Oyj,EU,Financial Services,2026-12-23,5.86,EUR,56.2,237,62.09,51.03,92.68,8.21,gestiegen,37.25,False,Punkte < 70
+LAGR-B.ST,Lagercrantz Group AB (publ),EU,Industrials,2026-12-23,239.8,SEK,55.92,238,75.15,12.94,71.19,61.71,gestiegen,15.75,False,Punkte < 70; Bewertung < 50
+DGE.LSE,Diageo PLC,EU,Consumer Defensive,2026-12-24,1918.5,GBX,55.75,239,68.89,41.61,23.81,93.62,unverändert,-1.05,False,Punkte < 70; Bewertung < 50
+UU.LSE,United Utilities Group PLC,EU,Utilities,2026-12-24,1525.0,GBX,55.75,240,50.17,60.82,24.78,96.48,gesenkt,5.28,False,Punkte < 70; Schätzungen gesenkt
+BAYN.XETRA,Bayer AG NA,EU,Healthcare,2026-12-23,55.84,EUR,55.73,241,42.21,47.85,45.83,98.21,unverändert,6.98,False,Punkte < 70; Qualität < 50; Bewertung < 50
+WPP.LSE,WPP PLC,EU,Communication Services,2026-12-24,410.0,GBX,55.72,242,29.53,60.92,50.82,94.64,gestiegen,5.64,False,Punkte < 70; Qualität < 50
+FNTN.XETRA,freenet AG,EU,Communication Services,2026-12-23,27.8,EUR,55.71,243,57.43,81.33,48.87,29.64,unverändert,12.73,False,Punkte < 70
+IMCD.AS,IMCD NV,EU,Basic Materials,2026-12-24,99.78,EUR,55.7,244,53.93,25.64,55.11,96.68,gestiegen,8.94,False,Punkte < 70; Bewertung < 50
+CTEC.LSE,ConvaTec Group PLC,EU,Healthcare,2026-12-24,296.4,GBX,55.7,245,46.25,53.48,41.62,90.23,gestiegen,-4.27,False,Punkte < 70; Qualität < 50
+IBE.MC,Iberdrola S.A.,EU,Utilities,2026-12-24,23.9,EUR,55.56,246,53.65,21.72,60.63,94.39,gestiegen,8.82,False,Punkte < 70; Bewertung < 50
+SIE.XETRA,Siemens Aktiengesellschaft,EU,Industrials,2026-12-23,263.55,EUR,55.54,247,60.65,45.48,33.74,87.7,gesenkt,13.53,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+HEIA.AS,Heineken,EU,Consumer Defensive,2026-12-24,82.98,EUR,55.41,248,51.31,50.31,34.7,93.83,unverändert,8.14,False,Punkte < 70
+PZU.WAR,Powszechny Zaklad Ubezpieczen SA,EU,Financial Services,2026-12-23,67.56,PLN,55.34,249,68.3,54.56,34.88,62.45,unverändert,7.2,False,Punkte < 70
+KRZ.IR,Kerry Group,EU,Consumer Defensive,2026-12-24,110.3,EUR,55.3,250,57.51,14.18,60.95,96.35,unverändert,11.93,False,Punkte < 70; Bewertung < 50
+KNEBV.HE,KONE Oyj,EU,Industrials,2026-12-23,60.92,EUR,55.26,251,81.55,40.9,56.24,32.55,unverändert,12.28,False,Punkte < 70; Bewertung < 50
+VK.PA,Vallourec,EU,Basic Materials,2026-12-24,16.605,EUR,55.18,252,72.75,54.7,50.8,34.9,gesenkt,55.24,False,Punkte < 70; Schätzungen gesenkt
+HO.PA,Thales S.A.,EU,Industrials,2026-12-24,283.1,EUR,55.14,253,72.83,35.26,50.76,58.9,unverändert,14.09,False,Punkte < 70; Bewertung < 50
+NEX.PA,Nexans S.A.,EU,Industrials,2026-12-24,103.0,EUR,55.1,254,51.45,76.23,78.52,4.9,unverändert,31.01,False,Punkte < 70
+PSON.LSE,Pearson PLC,EU,Communication Services,2026-12-24,1337.5,GBX,55.07,255,51.43,34.92,47.81,94.8,unverändert,11.31,False,Punkte < 70; Bewertung < 50
+AED.BR,Aedifica,EU,Real Estate,2026-12-24,67.7,EUR,55.06,256,59.4,64.89,35.48,60.71,unverändert,2.05,False,Punkte < 70
+PAF.LSE,Pan African Resources PLC,EU,Basic Materials,2026-12-24,98.7,GBX,54.97,257,94.71,89.74,14.89,1.99,gesenkt,2.28,False,Punkte < 70; Schätzungen gesenkt
+GL9.IR,Glanbia PLC,EU,Consumer Defensive,2026-12-24,18.55,EUR,54.97,258,56.41,52.25,48.13,64.74,gestiegen,4.95,False,Punkte < 70
+CSG.AS,CSG N.V.,EU,Industrials,2026-12-24,8.645,EUR,54.86,259,60.38,90.43,46.54,12.5,gesenkt,29.82,False,Punkte < 70; Schätzungen gesenkt
+STMPA.PA,STMicroelectronics N.V.,EU,Technology,2026-12-24,42.475,EUR,54.75,260,27.22,40.7,86.52,73.93,gestiegen,95.04,False,Punkte < 70; Qualität < 50; Bewertung < 50
+TRYG.CO,Tryg A/S,EU,Financial Services,2026-12-23,175.0,DKK,54.69,261,53.58,37.8,66.74,62.4,gestiegen,10.36,False,Punkte < 70; Bewertung < 50
+CBK.XETRA,Commerzbank AG,EU,Financial Services,2026-12-23,33.47,EUR,54.66,262,62.48,53.01,62.56,35.1,unverändert,24.54,False,Punkte < 70
+DG.PA,Vinci S.A.,EU,Industrials,2026-12-24,116.6,EUR,54.65,263,66.16,89.79,43.66,7.19,gesenkt,17.16,False,Punkte < 70; Schätzungen gesenkt
+EDP.LS,EDP - Energias de Portugal S.A.,EU,Utilities,2026-12-24,5.08,EUR,54.59,264,17.31,72.44,48.96,95.26,gestiegen,-2.62,False,Punkte < 70; Qualität < 50
+ALLFG.AS,Allfunds Group Ltd,EU,Financial Services,2026-12-24,10.11,EUR,54.58,265,53.34,14.15,65.32,93.57,unverändert,14.93,False,Punkte < 70; Bewertung < 50
+HWDN.LSE,Howden Joinery Group Plc,EU,Consumer Cyclical,2026-12-24,799.5,GBX,54.53,266,79.84,49.91,45.73,33.32,unverändert,10.29,False,Punkte < 70; Bewertung < 50
+DSY.PA,Dassault Systemes SE,EU,Technology,2026-12-24,23.47,EUR,54.44,267,79.45,41.05,56.8,30.71,gestiegen,7.25,False,Punkte < 70; Bewertung < 50
+SVT.LSE,Severn Trent PLC,EU,Utilities,2026-12-24,3224.0,GBX,54.38,268,42.23,32.97,59.78,92.6,unverändert,16.19,False,Punkte < 70; Qualität < 50; Bewertung < 50
+CPG.LSE,Compass Group PLC,EU,Consumer Cyclical,2026-12-24,36.5,USD,54.27,269,67.93,22.42,40.39,90.97,unverändert,10.05,False,Punkte < 70; Bewertung < 50
+EXPN.LSE,Experian PLC,EU,Industrials,2026-12-24,3236.0,GBX,54.27,270,80.69,47.99,49.15,28.88,unverändert,13.41,False,Punkte < 70; Bewertung < 50
+GLEN.LSE,Glencore PLC,EU,Basic Materials,2026-12-24,483.1,GBX,54.11,271,46.61,66.67,42.83,63.75,gestiegen,-0.3,False,Punkte < 70; Qualität < 50
+JMT.LS,Jeronimo Martins SGPS SA,EU,Consumer Defensive,2026-12-24,19.34,EUR,53.97,272,63.49,55.73,36.99,58.72,gesenkt,12.69,False,Punkte < 70; Schätzungen gesenkt
+SBMO.AS,SBM Offshore N.V.,EU,Energy,2026-12-24,38.84,EUR,53.94,273,66.37,51.67,6.88,96.94,gesenkt,-30.4,False,Punkte < 70; Schätzungen gesenkt
+HAG.XETRA,Hensoldt AG,EU,Industrials,2026-12-23,96.2,EUR,53.92,274,58.9,11.13,84.58,61.63,gestiegen,32.35,False,Punkte < 70; Bewertung < 50
+SHC.LSE,Shaftesbury Capital PLC,EU,Real Estate,2026-12-24,155.0,GBX,53.91,275,44.02,40.84,73.26,60.92,unverändert,178.53,False,Punkte < 70; Qualität < 50; Bewertung < 50
+RBREW.CO,Royal Unibrew A/S,EU,Consumer Defensive,2026-12-23,488.6,DKK,53.84,276,72.05,57.61,47.79,29.39,unverändert,10.65,False,Punkte < 70
+AMUN.PA,Amundi SA,EU,Financial Services,2026-12-24,100.0,EUR,53.75,277,55.13,19.64,52.2,96.28,gestiegen,3.21,False,Punkte < 70; Bewertung < 50
+SWEC-B.ST,Sweco AB (publ),EU,Industrials,2026-12-23,149.5,SEK,53.75,278,67.84,55.77,53.49,30.41,unverändert,12.8,False,Punkte < 70
+LR.PA,Legrand SA,EU,Industrials,2026-12-24,138.05,EUR,53.74,279,73.9,40.22,80.64,6.79,gestiegen,16.71,False,Punkte < 70; Bewertung < 50
+ITX.MC,Industria de Diseno Textil SA,EU,Consumer Cyclical,2026-12-24,59.7,EUR,53.6,280,89.68,10.65,47.34,60.97,unverändert,9.54,False,Punkte < 70; Bewertung < 50
+LATO-B.ST,Investment AB Latour (publ),EU,Industrials,2026-12-23,220.1,SEK,53.46,281,66.75,36.3,50.0,59.29,fehlt,,False,Punkte < 70; Bewertung < 50
+TEL.OL,Telenor ASA,EU,Communication Services,2026-12-23,139.5,NOK,53.41,282,81.57,78.05,11.5,32.76,gesenkt,-18.49,False,Punkte < 70; Schätzungen gesenkt
+IGG.LSE,IG Group Holdings PLC,EU,Financial Services,2026-12-24,978.0,GBX,53.39,283,70.7,84.93,42.62,1.48,fehlt,9.34,False,Punkte < 70
+AUTO.LSE,Auto Trader Group plc,EU,Communication Services,2026-12-24,582.2,GBX,53.36,284,91.09,41.44,38.52,30.2,unverändert,9.13,False,Punkte < 70; Bewertung < 50
+ABDN.LSE,Abrdn PLC,EU,Financial Services,2026-12-24,233.2,GBX,53.34,285,46.5,58.63,27.86,88.83,unverändert,-0.7,False,Punkte < 70; Qualität < 50
+BEIJ-B.ST,Beijer Ref AB (publ),EU,Industrials,2026-12-23,178.9,SEK,53.28,286,49.71,17.89,86.23,61.71,gestiegen,20.47,False,Punkte < 70; Qualität < 50; Bewertung < 50
+DRX.LSE,Drax Group PLC,EU,Utilities,2026-12-24,850.0,GBX,53.27,287,46.36,60.82,47.55,61.35,gestiegen,-35.25,False,Punkte < 70; Qualität < 50
+RI.PA,Pernod Ricard S.A.,EU,Consumer Defensive,2026-12-24,68.08,EUR,53.23,288,57.28,69.27,27.03,59.85,unverändert,1.92,False,Punkte < 70
+SY1.XETRA,Symrise AG,EU,Basic Materials,2026-12-23,99.1,EUR,53.2,289,53.31,14.96,55.59,97.86,unverändert,11.15,False,Punkte < 70; Bewertung < 50
+AC.PA,Accor S. A.,EU,Consumer Cyclical,2026-12-24,50.48,EUR,53.03,290,54.77,33.71,64.43,60.36,unverändert,21.8,False,Punkte < 70; Bewertung < 50
+TEF.MC,Telefonica,EU,Communication Services,2026-12-24,3.748,EUR,53.02,291,32.08,82.97,63.7,33.62,unverändert,15.29,False,Punkte < 70; Qualität < 50
+CRDA.LSE,Croda International PLC,EU,Basic Materials,2026-12-24,4094.0,GBX,52.98,292,47.12,26.07,50.95,97.96,unverändert,11.92,False,Punkte < 70; Qualität < 50; Bewertung < 50
+LSEG.LSE,London Stock Exchange Group PLC,EU,Financial Services,2026-12-24,10955.0,GBX,52.93,293,50.59,15.14,64.29,89.49,unverändert,14.34,False,Punkte < 70; Bewertung < 50
+BAB.LSE,Babcock International Group PLC,EU,Industrials,2026-12-24,1250.0,GBX,52.91,294,68.32,41.59,65.6,28.06,unverändert,30.51,False,Punkte < 70; Bewertung < 50
+SAN.MC,Banco Santander S.A.,EU,Financial Services,2026-12-24,10.74,EUR,52.82,295,65.15,51.29,54.18,34.54,gesenkt,21.68,False,Punkte < 70; Schätzungen gesenkt
+ADP.PA,Aeroports de Paris SA,EU,Industrials,2026-12-24,122.0,EUR,52.81,296,61.18,63.61,24.96,61.58,gesenkt,8.05,False,Punkte < 70; Schätzungen gesenkt
+EVD.XETRA,CTS Eventim AG & Co KgaA,EU,Communication Services,2026-12-23,75.75,EUR,52.69,297,82.82,37.44,51.86,27.6,unverändert,9.75,False,Punkte < 70; Bewertung < 50
+STAN.LSE,Standard Chartered PLC,EU,Financial Services,2026-12-24,1927.0,GBX,52.68,298,58.61,59.28,52.17,36.17,unverändert,13.04,False,Punkte < 70
+G24.XETRA,Scout24 AG,EU,Communication Services,2026-12-23,91.3,EUR,52.67,299,86.08,24.56,56.33,33.11,unverändert,17.83,False,Punkte < 70; Bewertung < 50
+KBC.BR,KBC Groep NV,EU,Financial Services,2026-12-24,107.3,EUR,52.65,300,64.57,61.5,44.4,34.03,gesenkt,13.94,False,Punkte < 70; Schätzungen gesenkt
+LHA.XETRA,Deutsche Lufthansa AG,EU,Industrials,2026-12-23,8.932,EUR,52.65,301,10.8,93.16,54.73,62.19,gesenkt,28.5,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+RUI.PA,Rubis SCA,EU,Energy,2026-12-24,37.14,EUR,52.62,302,46.13,50.0,32.64,90.61,unverändert,0.51,False,Punkte < 70; Qualität < 50
+BAS.XETRA,BASF SE,EU,Basic Materials,2026-12-23,50.15,EUR,52.44,303,40.31,58.55,50.54,65.36,gestiegen,-3.57,False,Punkte < 70; Qualität < 50
+FRE.XETRA,Fresenius SE & Co. KGaA,EU,Healthcare,2026-12-23,52.12,EUR,52.4,304,39.58,71.36,19.94,88.52,gesenkt,4.6,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+SBRY.LSE,J Sainsbury PLC,EU,Consumer Defensive,2026-12-24,307.5,GBX,52.31,305,36.32,88.5,26.57,63.24,unverändert,2.2,False,Punkte < 70; Qualität < 50
+QQ.LSE,Qinetiq Group PLC,EU,Industrials,2026-12-24,545.0,GBX,52.3,306,58.47,50.45,39.42,61.43,gesenkt,11.77,False,Punkte < 70; Schätzungen gesenkt
+RAA.XETRA,RATIONAL Aktiengesellschaft,EU,Industrials,2026-12-23,632.5,EUR,52.29,307,93.47,38.57,33.14,31.58,unverändert,5.69,False,Punkte < 70; Bewertung < 50
+BPT.LSE,Bridgepoint Group Plc,EU,Financial Services,2026-12-24,411.4,GBX,52.28,308,58.69,28.07,32.09,98.16,unverändert,-21.3,False,Punkte < 70; Bewertung < 50
+GBF.XETRA,Bilfinger SE,EU,Industrials,2026-12-23,57.65,EUR,52.26,309,61.9,87.21,47.17,0.46,gesenkt,31.7,False,Punkte < 70; Schätzungen gesenkt
+WRT1V.HE,Wartsila Oyj Abp,EU,Industrials,2026-12-23,26.8,EUR,52.19,310,83.3,46.59,60.03,2.7,unverändert,18.55,False,Punkte < 70; Bewertung < 50
+SAMPO.HE,Sampo Oyj A,EU,Financial Services,2026-12-23,10.515,EUR,52.16,311,60.46,30.9,57.8,59.23,unverändert,11.29,False,Punkte < 70; Bewertung < 50
+SU.PA,Schneider Electric S.E.,EU,Industrials,2026-12-24,235.85,EUR,52.15,312,75.37,34.64,79.11,5.48,gestiegen,21.06,False,Punkte < 70; Bewertung < 50
+EVK.XETRA,Evonik Industries AG,EU,Basic Materials,2026-12-23,18.71,EUR,52.13,313,44.54,55.56,20.62,98.62,unverändert,-21.35,False,Punkte < 70; Qualität < 50
+NDA-FI.HE,Nordea Bank Abp,EU,Financial Services,2026-12-23,15.985,EUR,52.12,314,41.87,69.54,37.52,63.98,unverändert,10.03,False,Punkte < 70; Qualität < 50
+ACS.MC,ACS Actividades de Construcción y Servicios S.A.,EU,Industrials,2026-12-24,88.1,EUR,52.1,315,64.43,50.28,75.69,6.38,gestiegen,21.16,False,Punkte < 70
+FRES.LSE,Fresnillo PLC,EU,Basic Materials,2026-12-24,2313.0,GBX,52.0,316,96.65,82.91,8.06,1.33,gesenkt,-6.8,False,Punkte < 70; Schätzungen gesenkt
+CAP.PA,Capgemini SE,EU,Technology,2026-12-24,129.75,EUR,51.94,317,53.78,88.57,31.69,28.72,unverändert,-17.13,False,Punkte < 70
+GRF.MC,Grifols S.A.,EU,Healthcare,2026-12-24,9.98,EUR,51.74,318,45.55,55.83,48.01,60.56,gesenkt,20.57,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+ASRNL.AS,ASR Nederland NV,EU,Financial Services,2026-12-24,82.44,EUR,51.69,319,28.84,53.17,42.28,95.87,unverändert,4.67,False,Punkte < 70; Qualität < 50
+NN.AS,NN Group NV,EU,Financial Services,2026-12-24,84.32,EUR,51.63,320,20.66,70.75,36.4,93.21,unverändert,5.07,False,Punkte < 70; Qualität < 50
+III.LSE,3I Group PLC,EU,Financial Services,2026-12-24,2694.0,GBX,51.55,321,79.61,61.79,26.13,28.42,unverändert,-10.48,False,Punkte < 70
+GBLB.BR,Groep Brussel Lambert NV,EU,Financial Services,2026-12-24,84.3,EUR,51.53,322,37.98,5.21,84.75,88.24,gestiegen,17.4,False,Punkte < 70; Qualität < 50; Bewertung < 50
+HM-B.ST,H & M Hennes & Mauritz AB (publ),EU,Consumer Cyclical,2026-12-23,174.2,SEK,51.53,323,71.08,49.96,22.82,60.05,gesenkt,1.84,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+TE.PA,Technip Energies BV,EU,Energy,2026-12-24,36.24,EUR,51.52,324,63.17,25.83,56.59,59.8,gesenkt,58.74,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+ALV.XETRA,Allianz SE VNA O.N.,EU,Financial Services,2026-12-23,482.6,EUR,51.46,325,64.57,16.55,37.61,92.76,unverändert,6.37,False,Punkte < 70; Bewertung < 50
+NSIS-B.CO,Novonesis (Novozymes) A/S,EU,Basic Materials,2026-12-23,475.1,DKK,51.46,326,63.26,5.13,54.58,87.76,unverändert,11.7,False,Punkte < 70; Bewertung < 50
+THULE.ST,Thule Group AB,EU,Consumer Cyclical,2026-12-23,221.4,SEK,51.43,327,72.42,43.93,50.58,30.36,unverändert,11.68,False,Punkte < 70; Bewertung < 50
+RED.MC,Redeia Corporacion S.A.,EU,Utilities,2026-12-24,16.96,EUR,51.39,328,33.84,58.87,33.45,90.77,unverändert,3.42,False,Punkte < 70; Qualität < 50
+ACA.PA,Credit Agricole SA,EU,Financial Services,2026-12-24,15.72,EUR,51.31,329,59.13,95.35,33.69,6.53,unverändert,7.15,False,Punkte < 70
+VIS.MC,Viscofan,EU,Consumer Cyclical,2026-12-24,53.4,EUR,51.25,330,75.79,49.18,36.16,35.87,gesenkt,10.57,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+AMV0.XETRA,AUMOVIO N,EU,Consumer Cyclical,2026-12-23,29.7,EUR,51.23,331,52.09,92.59,48.69,1.43,gesenkt,28.71,False,Punkte < 70; Schätzungen gesenkt
+IHG.LSE,InterContinental Hotels Group PLC,EU,Consumer Cyclical,2026-12-24,171.95,USD,51.17,332,57.47,13.75,47.15,93.52,unverändert,11.46,False,Punkte < 70; Bewertung < 50
+SPIE.PA,SPIE SA,EU,Industrials,2026-12-24,49.18,EUR,51.14,333,48.89,67.14,54.96,29.74,unverändert,12.49,False,Punkte < 70; Qualität < 50
+LMP.LSE,LondonMetric Property Plc,EU,Real Estate,2026-12-24,194.2,GBX,51.14,334,57.05,53.36,34.73,60.0,unverändert,7.3,False,Punkte < 70
+BLND.LSE,British Land Company PLC,EU,Real Estate,2026-12-24,444.0,GBX,50.92,335,45.39,58.83,40.58,62.24,unverändert,6.38,False,Punkte < 70; Qualität < 50
+SAF.PA,Safran SA,EU,Industrials,2026-12-24,331.2,EUR,50.79,336,86.06,21.77,51.72,33.01,gesenkt,21.69,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+ELISA.HE,Elisa Oyj,EU,Communication Services,2026-12-23,36.44,EUR,50.78,337,72.88,66.46,25.46,29.69,unverändert,3.46,False,Punkte < 70
+GJF.OL,Gjensidige Forsikring ASA,EU,Financial Services,2026-12-23,294.8,NOK,50.67,338,70.74,32.16,59.0,33.27,unverändert,12.01,False,Punkte < 70; Bewertung < 50
+SYENS.BR,Syensqo,EU,Basic Materials,2026-12-24,80.7,EUR,50.58,339,47.72,31.62,43.18,87.81,gesenkt,16.24,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+CAST.ST,Castellum AB,EU,Real Estate,2026-12-23,141.8,SEK,50.54,340,42.97,37.06,38.05,94.34,unverändert,2.95,False,Punkte < 70; Qualität < 50; Bewertung < 50
+HIAB.HE,Hiab B,EU,Industrials,2026-12-23,49.6,EUR,50.47,341,72.32,61.82,48.68,5.77,gesenkt,26.55,False,Punkte < 70; Schätzungen gesenkt
+WISE.LSE,Wise plc,EU,Technology,2026-12-24,977.2,GBX,50.44,342,93.91,12.0,51.69,31.73,gesenkt,19.79,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+BC8.XETRA,Bechtle AG,EU,Technology,2026-12-23,36.86,EUR,50.43,343,52.15,65.14,52.43,26.94,unverändert,8.46,False,Punkte < 70
+RIO.LSE,Rio Tinto PLC,EU,Basic Materials,2026-12-24,6072.0,GBX,50.42,344,83.86,86.32,8.87,7.3,gesenkt,-7.73,False,Punkte < 70; Schätzungen gesenkt
+HOC.LSE,Hochschild Mining plc,EU,Basic Materials,2026-12-24,418.2,GBX,50.39,345,93.74,78.63,9.01,1.79,gesenkt,-0.67,False,Punkte < 70; Schätzungen gesenkt
+NWG.LSE,NatWest Group PLC,EU,Financial Services,2026-12-24,598.0,GBX,50.24,346,73.11,83.06,25.68,5.61,gesenkt,8.05,False,Punkte < 70; Schätzungen gesenkt
+SN.LSE,Smith & Nephew PLC,EU,Healthcare,2026-12-24,1265.0,GBX,50.22,347,51.9,81.87,31.17,31.94,gesenkt,8.43,False,Punkte < 70; Schätzungen gesenkt
+FLS.CO,FLSmidth & Co.,EU,Industrials,2026-12-23,489.0,DKK,50.17,348,74.39,50.04,32.76,35.77,unverändert,-4.49,False,Punkte < 70
+SRP.LSE,Serco Group,EU,Industrials,2026-12-24,296.2,GBX,49.97,349,52.12,64.57,47.16,31.99,unverändert,6.96,False,Punkte < 70
+HEI.XETRA,Heidelberg Materials AG,EU,Basic Materials,2026-12-23,171.55,EUR,49.93,350,62.86,48.72,53.66,27.4,unverändert,11.75,False,Punkte < 70; Bewertung < 50
+AKZA.AS,Akzo Nobel NV,EU,Basic Materials,2026-12-24,66.96,EUR,49.83,351,55.06,47.86,36.38,61.22,unverändert,9.57,False,Punkte < 70; Bewertung < 50
+RYA.IR,Ryanair Holdings plc,EU,Industrials,2026-12-24,26.93,EUR,49.82,352,77.77,64.3,18.96,28.37,gesenkt,5.97,False,Punkte < 70; Schätzungen gesenkt
+TUB.BR,Tubize-Fin,EU,Healthcare,2026-12-24,243.0,EUR,49.62,353,50.1,17.01,50.0,89.18,fehlt,,False,Punkte < 70; Bewertung < 50
+PRU.LSE,Prudential plc,EU,Financial Services,2026-12-24,956.2,GBX,49.36,354,70.77,54.5,56.02,2.5,unverändert,17.58,False,Punkte < 70
+LAND.LSE,Land Securities Group PLC,EU,Real Estate,2026-12-24,729.0,GBX,49.34,355,37.7,51.71,27.88,90.66,unverändert,0.18,False,Punkte < 70; Qualität < 50
+VWS.CO,Vestas Wind Systems A/S,EU,Industrials,2026-12-23,168.7,DKK,49.24,356,74.71,35.39,65.2,8.42,unverändert,30.61,False,Punkte < 70; Bewertung < 50
+FR.PA,Valeo SA,EU,Consumer Cyclical,2026-12-24,11.885,EUR,49.21,357,50.43,87.3,44.33,5.87,gesenkt,20.81,False,Punkte < 70; Schätzungen gesenkt
+FGR.PA,Eiffage SA,EU,Industrials,2026-12-24,113.2,EUR,48.94,358,57.9,92.66,29.95,4.59,gesenkt,10.23,False,Punkte < 70; Schätzungen gesenkt
+ORK.OL,Orkla ASA,EU,Consumer Defensive,2026-12-23,111.2,NOK,48.92,359,57.15,65.62,36.65,31.05,unverändert,1.83,False,Punkte < 70
+RHM.XETRA,Rheinmetall AG,EU,Industrials,2026-12-23,824.3,EUR,48.52,360,81.85,45.65,49.96,0.31,gesenkt,38.19,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+DIM.PA,Sartorius Stedim Biotech SA,EU,Healthcare,2026-12-24,236.0,EUR,48.44,361,51.76,12.97,70.27,60.51,unverändert,21.73,False,Punkte < 70; Bewertung < 50
+SALM.OL,SalMar ASA,EU,Consumer Defensive,2026-12-23,557.5,NOK,48.29,362,68.07,23.02,63.8,30.82,unverändert,44.3,False,Punkte < 70; Bewertung < 50
+MTX.XETRA,MTU Aero Engines AG,EU,Industrials,2026-12-23,329.1,EUR,48.23,363,75.65,46.97,49.48,7.09,unverändert,10.77,False,Punkte < 70; Bewertung < 50
+ACKB.BR,Ackermans & Van Haaren NV,EU,Industrials,2026-12-24,261.2,EUR,48.22,364,53.63,63.16,35.75,37.04,unverändert,-0.91,False,Punkte < 70
+CWK.LSE,Cranswick PLC,EU,Consumer Defensive,2026-12-24,5060.0,GBX,48.12,365,63.03,39.73,49.16,34.95,unverändert,11.91,False,Punkte < 70; Bewertung < 50
+JMAT.LSE,Johnson Matthey PLC,EU,Basic Materials,2026-12-24,2638.0,GBX,47.99,366,39.57,56.41,40.9,58.98,gesenkt,13.37,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+AIR.PA,Airbus Group SE,EU,Industrials,2026-12-24,210.2,EUR,47.99,367,71.54,31.19,48.99,32.4,gesenkt,17.14,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+AV.LSE,Aviva PLC,EU,Financial Services,2026-12-24,768.6,GBX,47.94,368,10.33,51.8,55.51,90.05,unverändert,13.54,False,Punkte < 70; Qualität < 50
+AYV.PA,Ayvens SA,EU,Industrials,2026-12-24,10.52,EUR,47.54,369,21.54,96.5,44.37,29.29,unverändert,12.78,False,Punkte < 70; Qualität < 50
+BNR.XETRA,Brenntag SE,EU,Basic Materials,2026-12-23,54.62,EUR,47.5,370,46.23,64.96,17.25,65.41,gesenkt,-3.22,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+VOE.VI,Voestalpine AG,EU,Basic Materials,2026-12-23,34.84,EUR,47.45,371,54.23,66.67,55.01,3.83,gesenkt,70.48,False,Punkte < 70; Schätzungen gesenkt
+ORSTED.CO,Orsted A/S,EU,Utilities,2026-12-23,156.85,DKK,47.45,372,18.82,40.91,78.96,59.18,gestiegen,21.08,False,Punkte < 70; Qualität < 50; Bewertung < 50
+TUI1.XETRA,TUI AG,EU,Consumer Cyclical,2026-12-23,7.23,EUR,47.39,373,63.67,77.38,14.09,27.09,gesenkt,0.0,False,Punkte < 70; Schätzungen gesenkt
+ADDT-B.ST,Addtech AB (publ.),EU,Industrials,2026-12-23,352.0,SEK,47.25,374,77.34,11.32,58.41,33.06,unverändert,15.04,False,Punkte < 70; Bewertung < 50
+INCH.LSE,Inchcape PLC,EU,Consumer Cyclical,2026-12-24,710.5,GBX,47.21,375,68.54,82.53,21.03,3.78,gesenkt,6.86,False,Punkte < 70; Schätzungen gesenkt
+FER.MC,Ferrovial S.A.,EU,Industrials,2026-12-24,58.08,EUR,47.2,376,67.99,9.26,71.96,32.5,gestiegen,17.78,False,Punkte < 70; Bewertung < 50
+BARC.LSE,Barclays PLC,EU,Financial Services,2026-12-24,409.75,GBX,47.05,377,57.28,64.8,52.12,3.16,gesenkt,21.2,False,Punkte < 70; Schätzungen gesenkt
+AAL.LSE,Anglo American PLC,EU,Basic Materials,2026-12-24,3194.0,GBX,46.96,378,63.13,24.36,59.2,35.66,gesenkt,51.07,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+STJ.LSE,St. James's Place plc,EU,Financial Services,2026-12-24,1101.5,GBX,46.94,379,66.57,41.45,64.92,1.89,unverändert,24.97,False,Punkte < 70; Bewertung < 50
+ANA.MC,Acciona,EU,Industrials,2026-12-24,188.7,EUR,46.92,380,37.44,65.26,50.45,33.83,gestiegen,-14.0,False,Punkte < 70; Qualität < 50
+BOL.ST,Boliden AB,EU,Basic Materials,2026-12-23,449.1,SEK,46.78,381,78.23,64.96,24.24,5.05,gesenkt,8.05,False,Punkte < 70; Schätzungen gesenkt
+CA.PA,Carrefour SA,EU,Consumer Defensive,2026-12-24,13.375,EUR,46.51,382,38.27,76.32,35.42,35.46,gesenkt,11.61,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+LLOY.LSE,Lloyds Banking Group PLC,EU,Financial Services,2026-12-24,94.64,GBX,46.42,383,67.5,65.02,32.86,8.52,gesenkt,11.73,False,Punkte < 70; Schätzungen gesenkt
+INF.LSE,Informa PLC,EU,Communication Services,2026-12-24,923.2,GBX,46.41,384,51.14,37.64,60.83,32.24,unverändert,21.46,False,Punkte < 70; Bewertung < 50
+COLO-B.CO,Coloplast A/S,EU,Healthcare,2026-12-23,482.5,DKK,46.26,385,69.02,58.85,18.84,30.66,gesenkt,2.53,False,Punkte < 70; Schätzungen gesenkt
+BIM.PA,Biomerieux SA,EU,Healthcare,2026-12-24,96.5,EUR,46.18,386,64.44,45.81,39.21,27.96,unverändert,4.75,False,Punkte < 70; Bewertung < 50
+SGRO.LSE,Segro Plc,EU,Real Estate,2026-12-24,968.4,GBX,46.15,387,43.98,16.27,38.77,95.97,unverändert,5.46,False,Punkte < 70; Qualität < 50; Bewertung < 50
+NDA.XETRA,Aurubis AG,EU,Industrials,2026-12-23,121.5,EUR,46.02,388,67.98,77.89,21.15,4.34,gesenkt,7.35,False,Punkte < 70; Schätzungen gesenkt
+DLN.LSE,Derwent London PLC,EU,Real Estate,2026-12-24,1980.0,GBX,45.94,389,33.0,25.23,45.35,91.99,unverändert,8.18,False,Punkte < 70; Qualität < 50; Bewertung < 50
+MRO.LSE,Melrose Industries PLC,EU,Industrials,2026-12-24,691.0,GBX,45.8,390,43.22,55.44,54.0,27.35,gesenkt,24.77,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+QLT.LSE,Quilter PLC,EU,Financial Services,2026-12-24,195.3,GBX,45.7,391,43.55,35.45,46.89,60.26,unverändert,13.24,False,Punkte < 70; Qualität < 50; Bewertung < 50
+KEMIRA.HE,Kemira Oyj,EU,Basic Materials,2026-12-23,15.99,EUR,45.7,392,56.22,63.25,50.24,2.3,gesenkt,30.79,False,Punkte < 70; Schätzungen gesenkt
+LEG.XETRA,LEG Immobilien SE,EU,Real Estate,2026-12-23,57.8,EUR,45.66,393,36.86,73.25,42.24,28.62,gestiegen,-3.42,False,Punkte < 70; Qualität < 50
+INPST.AS,Inpost SA,EU,Industrials,2026-10-22,15.39,EUR,45.57,394,40.45,26.52,77.2,37.5,gestiegen,24.34,False,Punkte < 70; Qualität < 50; Bewertung < 50
+SDR.LSE,Schroders PLC,EU,Financial Services,2026-10-01,589.0,GBX,45.34,395,61.84,37.13,40.02,37.5,unverändert,4.47,False,Punkte < 70; Bewertung < 50
+NHY.OL,Norsk Hydro ASA,EU,Basic Materials,2026-12-23,66.7,NOK,45.22,396,74.35,82.48,6.71,3.11,gesenkt,-11.36,False,Punkte < 70; Schätzungen gesenkt
+JD.LSE,JD Sports Fashion PLC,EU,Consumer Cyclical,2026-12-24,78.4,GBX,44.96,397,61.61,63.15,14.26,35.61,gesenkt,1.23,False,Punkte < 70; Schätzungen gesenkt
+HLN.LSE,Haleon PLC,EU,Healthcare,2026-12-24,365.2,GBX,44.95,398,57.02,58.78,26.64,32.45,gesenkt,6.31,False,Punkte < 70; Schätzungen gesenkt
+URW.PA,Unibail-Rodamco-Westfield,EU,Real Estate,2026-12-24,96.16,EUR,44.91,399,42.68,71.67,28.5,35.31,unverändert,1.04,False,Punkte < 70; Qualität < 50
+ELI.BR,Elia Group SA/NV,EU,Utilities,2026-12-24,144.6,EUR,44.84,400,32.83,19.84,46.36,92.19,unverändert,7.28,False,Punkte < 70; Qualität < 50; Bewertung < 50
+UPM.HE,UPM-Kymmene Oyj,EU,Basic Materials,2026-12-23,21.1,EUR,44.82,401,53.28,61.54,47.46,7.91,gesenkt,28.62,False,Punkte < 70; Schätzungen gesenkt
+SGO.PA,Compagnie de Saint-Gobain S.A.,EU,Industrials,2026-12-24,73.66,EUR,44.81,402,58.01,86.75,20.25,3.32,gesenkt,4.36,False,Punkte < 70; Schätzungen gesenkt
+GAW.LSE,Games Workshop Group PLC,EU,Consumer Cyclical,2026-12-24,14840.0,GBX,44.77,403,96.22,23.84,36.9,3.57,unverändert,6.61,False,Punkte < 70; Bewertung < 50
+ABF.LSE,Associated British Foods PLC,EU,Consumer Defensive,2026-12-24,1812.5,GBX,44.69,404,52.16,77.0,33.68,6.86,gesenkt,11.69,False,Punkte < 70; Schätzungen gesenkt
+HLMA.LSE,Halma PLC,EU,Industrials,2026-12-24,3642.0,GBX,44.66,405,79.16,14.65,64.76,5.31,gestiegen,9.61,False,Punkte < 70; Bewertung < 50
+VTY.LSE,Vistry Group PLC,EU,Consumer Cyclical,2026-12-24,49.0,GBX,44.4,406,33.99,92.59,44.16,0.05,gesenkt,24.4,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+PLUS.LSE,Plus500 Ltd,EU,Financial Services,2026-12-24,3590.0,GBX,43.99,407,80.3,45.19,30.03,5.48,unverändert,4.37,False,Punkte < 70; Bewertung < 50
+PAH3.XETRA,Porsche Automobil Holding SE,EU,Consumer Cyclical,2026-12-23,24.74,EUR,43.96,408,53.43,62.63,48.51,0.71,gesenkt,34.93,False,Punkte < 70; Schätzungen gesenkt
+COV.PA,Covivio SA,EU,Real Estate,2026-12-24,46.78,EUR,43.93,409,50.94,86.89,25.89,2.24,unverändert,1.48,False,Punkte < 70
+VOD.LSE,Vodafone Group PLC,EU,Communication Services,2026-12-24,127.05,GBX,43.89,410,33.62,50.72,34.96,61.94,unverändert,1.67,False,Punkte < 70; Qualität < 50
+FME.XETRA,Fresenius Medical Care AG & Co. KGaA,EU,Healthcare,2026-12-23,40.26,EUR,43.48,411,39.34,93.69,6.92,32.6,gesenkt,-8.29,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+GLE.PA,Societe Generale S.A.,EU,Financial Services,2026-12-24,69.98,EUR,43.4,412,22.12,59.05,64.12,29.85,gestiegen,11.86,False,Punkte < 70; Qualität < 50
+TPE.WAR,Tauron Polska Energia S.A.,EU,Utilities,2026-12-23,8.83,PLN,43.36,413,55.26,71.5,8.06,34.44,gesenkt,-5.24,False,Punkte < 70; Schätzungen gesenkt
+INVP.LSE,Investec PLC,EU,Financial Services,2026-12-24,566.0,GBX,43.33,414,31.43,75.2,32.08,35.41,gesenkt,9.73,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+KBX.XETRA,Knorr-Bremse AG,EU,Consumer Cyclical,2026-12-23,100.0,EUR,43.31,415,74.32,30.29,47.51,7.81,unverändert,15.06,False,Punkte < 70; Bewertung < 50
+NEM.XETRA,Nemetschek AG O.N.,EU,Technology,2026-12-23,54.45,EUR,43.23,416,68.06,39.87,50.92,0.56,gesenkt,22.49,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+NKT.CO,NKT A/S,EU,Industrials,2026-12-23,783.0,DKK,43.08,417,40.64,26.96,90.72,7.35,gestiegen,31.74,False,Punkte < 70; Qualität < 50; Bewertung < 50
+ITV.LSE,ITV PLC,EU,Communication Services,2026-12-24,67.3,GBX,43.06,418,61.36,86.46,10.03,2.65,gesenkt,-2.12,False,Punkte < 70; Schätzungen gesenkt
+AKE.PA,Arkema SA,EU,Basic Materials,2026-12-24,55.05,EUR,42.8,419,41.24,73.5,18.55,37.09,gesenkt,6.38,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+TOM.OL,Tomra Systems ASA,EU,Industrials,2026-12-23,84.4,NOK,42.55,420,64.61,42.07,49.88,0.92,gesenkt,53.04,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+BTRW.LSE,Barratt Redrow plc,EU,Consumer Cyclical,2026-12-24,293.3,GBX,42.54,421,62.97,53.52,18.79,27.86,unverändert,-15.04,False,Punkte < 70
+LIGHT.AS,Signify N.V.,EU,Industrials,2026-12-24,14.63,EUR,42.36,422,46.28,96.81,15.85,1.53,gesenkt,-5.32,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+BKG.LSE,The Berkeley Group Holdings plc,EU,Consumer Cyclical,2026-12-24,2934.0,GBX,42.25,423,72.77,74.07,4.35,4.08,gesenkt,-10.91,False,Punkte < 70; Schätzungen gesenkt
+MAP.MC,Mapfre,EU,Financial Services,2026-12-24,4.106,EUR,42.23,424,61.02,52.94,37.15,7.04,unverändert,3.86,False,Punkte < 70
+BN.PA,Danone SA,EU,Consumer Defensive,2026-12-24,66.84,EUR,42.19,425,53.15,45.35,35.44,30.26,unverändert,7.17,False,Punkte < 70; Bewertung < 50
+MC.PA,LVMH Moët Hennessy - Louis Vuitton,EU,Consumer Cyclical,2026-12-24,373.2,EUR,41.71,426,77.09,51.09,22.4,1.07,gesenkt,6.64,False,Punkte < 70; Schätzungen gesenkt
+SAGA-B.ST,AB Sagax (publ),EU,Real Estate,2026-12-23,201.2,SEK,41.71,427,60.36,26.28,43.17,31.17,gestiegen,-16.82,False,Punkte < 70; Bewertung < 50
+DNP.WAR,Dino Polska SA,EU,Consumer Defensive,2026-12-23,37.36,PLN,41.7,428,66.44,11.84,51.63,29.49,gesenkt,18.23,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+SCA-B.ST,Svenska Cellulosa Aktiebolaget SCA (publ),EU,Basic Materials,2026-12-23,105.6,SEK,41.68,429,36.11,25.64,92.79,6.22,gestiegen,39.82,False,Punkte < 70; Qualität < 50; Bewertung < 50
+TEG.XETRA,TAG Immobilien AG,EU,Real Estate,2026-12-23,12.35,EUR,41.67,430,29.36,59.82,68.33,4.13,gestiegen,12.27,False,Punkte < 70; Qualität < 50
+LIFCO-B.ST,Lifco AB (publ),EU,Industrials,2026-12-23,314.0,SEK,41.49,431,79.19,15.47,33.51,27.45,gesenkt,9.42,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+BWY.LSE,Bellway PLC,EU,Consumer Cyclical,2026-12-24,2122.0,GBX,41.49,432,66.22,56.73,7.52,27.81,gesenkt,-14.65,False,Punkte < 70; Schätzungen gesenkt
+SDF.XETRA,K+S Aktiengesellschaft,EU,Basic Materials,2026-12-23,12.86,EUR,41.34,433,84.98,36.75,20.48,7.7,unverändert,-1.34,False,Punkte < 70; Bewertung < 50
+RWE.XETRA,RWE AG,EU,Utilities,2026-12-23,60.5,EUR,41.24,434,3.91,35.06,49.32,94.85,gestiegen,2.3,False,Punkte < 70; Qualität < 50; Bewertung < 50
+PSN.LSE,Persimmon PLC,EU,Consumer Cyclical,2026-12-24,1200.5,GBX,41.1,435,40.99,66.64,23.26,31.63,unverändert,-0.41,False,Punkte < 70; Qualität < 50
+UMG.AS,Universal Music Group N.V.,EU,Communication Services,2026-12-24,18.525,EUR,40.97,436,53.9,27.08,50.37,27.19,unverändert,9.94,False,Punkte < 70; Bewertung < 50
+SHL.XETRA,Siemens Healthineers AG,EU,Healthcare,2026-12-23,46.03,EUR,40.91,437,46.72,62.99,18.04,33.16,gesenkt,0.61,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+RTO.LSE,Rentokil Initial PLC,EU,Industrials,2026-12-24,383.5,GBX,40.44,438,54.53,61.41,32.12,3.52,unverändert,7.47,False,Punkte < 70
+KGX.XETRA,Kion Group AG,EU,Industrials,2026-12-23,31.82,EUR,40.37,439,37.88,81.07,34.79,0.2,gesenkt,14.6,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+YAR.OL,Yara International ASA,EU,Basic Materials,2026-12-23,404.6,NOK,40.22,440,71.42,64.1,6.28,5.97,gesenkt,-15.16,False,Punkte < 70; Schätzungen gesenkt
+BOL.PA,Bollore SA,EU,Communication Services,2026-12-24,4.034,EUR,40.02,441,28.31,10.36,66.95,61.02,unverändert,22.42,False,Punkte < 70; Qualität < 50; Bewertung < 50
+WEIR.LSE,Weir Group PLC,EU,Industrials,2026-12-24,2378.0,GBX,40.01,442,63.44,51.85,30.74,1.63,gesenkt,9.38,False,Punkte < 70; Schätzungen gesenkt
+BBOX.LSE,Tritax Big Box REIT plc,EU,Real Estate,2026-12-24,148.8,GBX,38.98,443,54.09,34.26,30.06,33.37,unverändert,5.41,False,Punkte < 70; Bewertung < 50
+TW.LSE,Taylor Wimpey PLC,EU,Consumer Cyclical,2026-12-24,72.44,GBX,38.91,444,65.15,71.12,4.86,1.84,gesenkt,-12.27,False,Punkte < 70; Schätzungen gesenkt
+KGH.WAR,KGHM Polska Miedz S.A.,EU,Basic Materials,2026-12-23,236.0,PLN,38.74,445,60.27,67.52,11.49,4.54,gesenkt,-27.48,False,Punkte < 70; Schätzungen gesenkt
+HUH1V.HE,Huhtamaki Oyj,EU,Consumer Cyclical,2026-12-23,26.74,EUR,38.69,446,55.81,69.1,13.95,5.92,gesenkt,1.34,False,Punkte < 70; Schätzungen gesenkt
+BMW.XETRA,Bayerische Motoren Werke Aktiengesellschaft,EU,Consumer Cyclical,2026-12-23,62.7,EUR,38.53,447,13.86,86.86,49.97,0.82,gesenkt,42.42,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+EQT.ST,EQT AB (publ),EU,Financial Services,2026-12-23,299.5,SEK,38.42,448,68.83,10.42,58.05,3.27,gesenkt,38.18,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+BKT.MC,Bankinter,EU,Financial Services,2026-12-24,13.235,EUR,38.23,449,52.52,40.87,43.67,6.68,unverändert,10.21,False,Punkte < 70; Bewertung < 50
+WDP.BR,Warehouses de Pauw Comm VA,EU,Real Estate,2026-12-24,21.12,EUR,38.13,450,55.33,59.03,23.1,5.0,gesenkt,3.42,False,Punkte < 70; Schätzungen gesenkt
+WIE.VI,Wienerberger AG,EU,Basic Materials,2026-12-23,14.56,EUR,37.97,451,37.57,70.94,35.54,0.41,gesenkt,16.12,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+BRBY.LSE,Burberry Group PLC,EU,Consumer Cyclical,2026-12-24,984.0,GBX,37.69,452,46.33,27.78,63.26,5.15,gesenkt,84.09,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+RNO.PA,Renault SA,EU,Consumer Cyclical,2026-12-24,29.2,EUR,37.65,453,37.97,71.75,10.94,27.91,gesenkt,-3.44,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+ENT.LSE,Entain PLC,EU,Consumer Cyclical,2026-12-24,487.2,GBX,37.63,454,42.68,56.9,41.61,0.97,gesenkt,16.75,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+HOLM-B.ST,Holmen AB (publ),EU,Basic Materials,2026-12-23,278.4,SEK,37.62,455,50.95,38.89,47.69,3.47,unverändert,14.46,False,Punkte < 70; Bewertung < 50
+MRL.MC,Merlin Properties SOCIMI SA,EU,Real Estate,2026-12-24,11.52,EUR,37.48,456,54.02,48.29,32.97,4.8,unverändert,6.95,False,Punkte < 70; Bewertung < 50
+MBG.XETRA,Mercedes-Benz Group AG,EU,Consumer Cyclical,2026-12-23,39.78,EUR,37.46,457,41.14,86.88,12.56,1.28,gesenkt,3.54,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+R3NK.XETRA,Renk Group AG,EU,Industrials,2026-12-23,38.815,EUR,37.33,458,62.64,21.33,51.99,1.02,gesenkt,31.08,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+FRA.XETRA,Fraport AG,EU,Industrials,2026-12-23,63.9,EUR,37.16,459,50.1,62.96,20.47,6.33,gesenkt,5.19,False,Punkte < 70; Schätzungen gesenkt
+BAKKA.OL,P/f Bakkafrost,EU,Consumer Defensive,2026-12-23,410.6,NOK,36.91,460,37.0,43.95,57.26,2.55,gesenkt,75.45,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+RMS.PA,Hermes International SCA,EU,Consumer Cyclical,2026-12-24,1207.0,EUR,36.82,461,94.4,11.74,21.75,0.64,gesenkt,6.92,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+VNA.XETRA,Vonovia SE,EU,Real Estate,2026-12-23,17.925,EUR,36.71,462,33.13,89.66,16.09,1.68,gesenkt,0.02,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+BALD-B.ST,Fastighets AB Balder (publ),EU,Real Estate,2026-12-23,57.98,SEK,36.62,463,42.58,36.96,36.01,28.01,unverändert,5.86,False,Punkte < 70; Qualität < 50; Bewertung < 50
+BEI.XETRA,Beiersdorf Aktiengesellschaft,EU,Consumer Defensive,2026-12-23,76.26,EUR,36.6,464,70.13,32.57,26.5,3.98,unverändert,4.69,False,Punkte < 70; Bewertung < 50
+ROCK-B.CO,ROCKWOOL International A/S,EU,Industrials,2026-12-23,174.2,DKK,36.54,465,65.29,37.32,25.31,6.48,gesenkt,9.42,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+FTK.XETRA,flatexDEGIRO AG,EU,Financial Services,2026-12-23,25.78,EUR,36.01,466,78.07,3.66,45.6,1.38,gesenkt,14.96,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+WIHL.ST,Wihlborgs Fastigheter AB,EU,Real Estate,2026-12-23,85.1,SEK,35.97,467,50.99,41.11,19.39,27.76,gesenkt,4.97,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+PNN.LSE,Pennon Group Plc,EU,Utilities,2026-12-24,356.0,GBX,35.2,468,23.99,66.67,43.96,1.73,gesenkt,24.5,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+ICG.LSE,Intermediate Capital Group PLC,EU,Financial Services,2026-12-24,1760.0,GBX,35.19,469,39.72,60.5,29.37,4.03,gesenkt,8.32,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+P911.XETRA,Porsche AG,EU,Consumer Cyclical,2026-12-23,47.99,EUR,34.95,470,56.63,42.72,3.61,31.86,gesenkt,-20.76,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+TKA.XETRA,thyssenkrupp AG,EU,Industrials,2026-12-23,10.74,EUR,33.75,471,27.03,65.93,6.63,37.5,gesenkt,-5.39,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+KER.PA,Kering SA,EU,Consumer Cyclical,2026-12-24,151.14,EUR,33.7,472,46.02,28.5,50.58,0.64,gesenkt,43.12,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+DSV.CO,DSV A/S,EU,Industrials,2026-12-23,1430.5,DKK,33.52,473,43.12,27.05,52.17,3.93,gesenkt,27.07,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+EL.PA,EssilorLuxottica S. A.,EU,Healthcare,2026-12-24,158.75,EUR,32.76,474,44.13,51.58,25.53,1.22,gesenkt,6.74,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+VSURE.ST,Verisure Plc,EU,Industrials,2026-12-23,11.815,EUR,32.7,475,39.72,5.72,56.15,26.58,unverändert,19.71,False,Punkte < 70; Qualität < 50; Bewertung < 50
+EDPR.LS,EDP Renovaveis,EU,Utilities,2026-12-24,14.05,EUR,32.53,476,7.69,15.22,56.24,61.79,gestiegen,5.28,False,Punkte < 70; Qualität < 50; Bewertung < 50
+BEZ.LSE,Beazley plc,EU,Financial Services,2026-10-01,1308.5,GBX,32.38,477,56.25,23.76,8.25,37.5,gesenkt,-10.09,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+MNDI.LSE,Mondi PLC,EU,Basic Materials,2026-12-24,728.8,GBX,31.94,478,29.24,37.61,52.15,3.67,gesenkt,100.26,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+STERV.HE,Stora Enso Oyj R,EU,Consumer Cyclical,2026-12-23,8.64,EUR,31.55,479,10.18,52.7,57.75,4.44,gesenkt,42.99,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+ANTO.LSE,Antofagasta PLC,EU,Basic Materials,2026-12-24,2904.0,GBX,31.51,480,56.49,45.3,11.34,2.04,gesenkt,-6.01,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+ALO.PA,Alstom S.A.,EU,Industrials,2026-12-24,9.336,EUR,31.41,481,26.15,57.39,36.78,0.1,gesenkt,16.48,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+UTG.LSE,Unite Group PLC,EU,Real Estate,2026-12-24,485.4,GBX,31.38,482,9.39,60.74,29.57,29.95,unverändert,0.55,False,Punkte < 70; Qualität < 50
+PRX.AS,Prosus N.V.,EU,Consumer Cyclical,2026-12-24,34.63,EUR,30.9,483,43.39,57.11,14.03,0.51,gesenkt,-1.19,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+EXO.AS,Exor N.V.,EU,Financial Services,2026-12-24,75.2,EUR,30.46,484,67.27,6.82,8.0,32.86,gesenkt,-52.57,False,Punkte < 70; Bewertung < 50; Schätzungen gesenkt
+AAK.ST,AAK AB,EU,Consumer Defensive,2026-12-23,190.4,SEK,29.66,485,43.88,47.84,17.19,1.17,gesenkt,5.02,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+SESG.PA,SES S. A.,EU,Communication Services,2026-12-24,4.99,EUR,29.59,486,50.28,53.85,0.82,4.18,gesenkt,,False,Punkte < 70; Schätzungen gesenkt
+GFC.PA,Gecina SA,EU,Real Estate,2026-12-24,66.75,EUR,29.07,487,19.12,69.57,21.19,3.21,unverändert,-2.27,False,Punkte < 70; Qualität < 50
 VOW3.XETRA,Volkswagen AG VZO O.N.,EU,Consumer Cyclical,2026-12-23,69.44,EUR,27.64,488,9.75,93.81,4.14,1.12,gesenkt,-12.6,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-ABVX.PA,Abivax SA,EU,Healthcare,2026-12-23,74.15,EUR,24.1,489,15.91,51.43,25.41,0.61,gesenkt,,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
-DHER.XETRA,Delivery Hero SE,EU,Consumer Cyclical,2026-12-23,39.33,EUR,21.69,490,1.79,3.7,1.43,99.34,gesenkt,,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+ABVX.PA,Abivax SA,EU,Healthcare,2026-12-24,76.4,EUR,24.14,489,15.91,51.43,25.41,0.77,gesenkt,,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+DHER.XETRA,Delivery Hero SE,EU,Consumer Cyclical,2026-12-23,39.33,EUR,21.7,490,1.79,3.7,1.43,99.39,gesenkt,,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
 AG1.XETRA,AUTO1 Group SE,EU,Consumer Cyclical,2026-12-23,15.78,EUR,21.16,491,17.94,12.04,50.79,0.36,gesenkt,44.51,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-CLNX.MC,Cellnex Telecom SA,EU,Real Estate,2026-12-23,26.89,EUR,21.12,492,29.35,24.01,0.2,31.28,gesenkt,,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-PUM.XETRA,PUMA SE,EU,Consumer Cyclical,2026-12-23,18.44,EUR,17.69,493,25.7,11.11,0.41,35.51,gesenkt,,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
-STLAP.PA,Stellantis NV,EU,Consumer Cyclical,2026-12-23,2.934,EUR,16.53,494,2.06,62.96,0.61,0.1,gesenkt,,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
+CLNX.MC,Cellnex Telecom SA,EU,Real Estate,2026-12-24,26.85,EUR,21.12,492,29.35,24.01,0.2,31.28,gesenkt,,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+PUM.XETRA,PUMA SE,EU,Consumer Cyclical,2026-12-23,18.44,EUR,17.75,493,25.7,11.11,0.41,35.82,gesenkt,,False,Punkte < 70; Qualität < 50; Bewertung < 50; Schätzungen gesenkt
+STLAP.PA,Stellantis NV,EU,Consumer Cyclical,2026-12-24,2.9765,EUR,16.54,494,2.06,62.96,0.61,0.15,gesenkt,,False,Punkte < 70; Qualität < 50; Schätzungen gesenkt
 SNDK.US,Sandisk Corp,US,Technology,2026-12-23,87.315,USD,92.67,1,97.35,100.0,93.89,74.95,gestiegen,222.17,True,
 MU.US,Micron Technology Inc,US,Technology,2026-12-23,771.03,USD,84.92,2,97.5,65.81,96.99,74.85,gestiegen,179.2,True,
 WDC.US,Western Digital Corporation,US,Technology,2026-12-23,362.62,USD,82.31,3,93.18,60.35,97.88,74.0,gestiegen,84.82,True,
