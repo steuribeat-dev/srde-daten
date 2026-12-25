@@ -3,58 +3,58 @@ BSLN,,CH,Healthcare,2026-12-23,73.2,CHF,82.55,1,91.46,94.44,50.01,95.0,gestiegen
 NOVN,,CH,Healthcare,2026-12-23,130.76,CHF,76.47,2,81.34,79.4,55.8,91.36,gestiegen,10.23,True,
 ROP,,CH,Healthcare,2026-12-23,410.4,CHF,74.43,3,86.75,71.53,47.73,92.95,unverändert,7.91,True,
 SOON,,CH,Healthcare,2026-12-23,316.4,CHF,73.89,4,74.98,57.41,70.55,97.05,gestiegen,10.65,True,
-LEHN,,CH,Technology,2026-12-23,551.0,CHF,73.75,5,70.1,55.56,75.85,99.32,gestiegen,16.34,False,Liquidität B
+LEHN,,CH,Technology,2026-12-23,551.0,CHF,73.63,5,70.1,55.56,75.38,99.32,gestiegen,16.34,False,Liquidität B
 IFCN,,CH,Technology,2026-12-23,145.0,CHF,72.49,6,86.06,37.57,90.05,73.86,gestiegen,28.15,False,Bewertung < 50
-CLN,,CH,Basic Materials,2026-12-23,10.01,CHF,71.2,7,36.51,95.24,67.56,97.73,unverändert,22.15,False,Qualität < 50
+CLN,,CH,Basic Materials,2026-12-23,10.01,CHF,71.32,7,36.51,95.24,68.04,97.73,unverändert,22.15,False,Qualität < 50
 SUN,,CH,Industrials,2026-12-23,185.8,CHF,71.19,8,80.83,64.33,49.43,92.5,unverändert,9.66,True,
 STMN,,CH,Healthcare,2026-12-23,118.7,CHF,69.66,9,81.55,39.35,68.88,90.68,gestiegen,18.2,False,Bewertung < 50
 CLTN,,CH,Healthcare,2026-12-23,50.2,CHF,68.73,10,59.5,94.44,83.83,31.59,gestiegen,17.83,False,Liquidität B
-SFSN,,CH,Industrials,2026-12-23,149.6,CHF,68.26,11,74.93,50.86,56.81,94.32,gestiegen,6.86,True,
-BOSN,,CH,Industrials,2026-12-23,247.0,CHF,68.24,12,67.27,54.35,58.61,99.09,gestiegen,5.51,True,
-SCMN,,CH,Communication Services,2026-12-23,728.5,CHF,68.18,13,63.59,88.89,32.6,93.64,unverändert,9.64,True,
-TECN,,CH,Healthcare,2026-12-23,268.0,CHF,67.56,14,44.84,55.56,81.06,99.77,gestiegen,19.1,False,Qualität < 50
+BOSN,,CH,Industrials,2026-12-23,247.0,CHF,68.24,11,67.27,54.35,58.61,99.09,gestiegen,5.51,True,
+SCMN,,CH,Communication Services,2026-12-23,728.5,CHF,68.18,12,63.59,88.89,32.6,93.64,unverändert,9.64,True,
+SFSN,,CH,Industrials,2026-12-23,149.6,CHF,68.14,13,74.93,50.86,56.34,94.32,gestiegen,6.86,True,
+TECN,,CH,Healthcare,2026-12-23,268.0,CHF,67.68,14,44.84,55.56,81.53,99.77,gestiegen,19.1,False,Qualität < 50
 OERL,,CH,Industrials,2026-12-23,4.66,CHF,67.38,15,39.94,77.08,64.89,99.55,gestiegen,10.04,False,Qualität < 50
 VZN,,CH,Financial Services,2026-12-23,185.4,CHF,66.81,16,83.79,21.2,73.87,89.55,gestiegen,12.47,False,Bewertung < 50
 DKSH,,CH,Industrials,2026-12-23,80.3,CHF,66.44,17,60.99,62.9,52.75,96.14,unverändert,10.1,True,
 VACN,,CH,Industrials,2026-12-23,472.0,CHF,66.43,18,85.17,13.04,95.76,68.41,gestiegen,74.77,False,Bewertung < 50
 SGSN,,CH,Industrials,2026-12-23,106.95,CHF,66.28,19,76.42,48.1,53.15,90.23,gestiegen,9.16,False,Bewertung < 50
 ZURN,,CH,Financial Services,2026-12-23,694.6,CHF,65.77,20,67.07,62.41,69.26,63.64,gestiegen,14.25,True,
-EMSN,,CH,Basic Materials,2026-12-23,787.0,CHF,65.01,21,91.99,41.27,29.64,98.41,unverändert,5.61,False,Bewertung < 50
-KNIN,,CH,Industrials,2026-12-23,217.5,CHF,63.89,22,64.19,45.8,58.19,93.18,gestiegen,6.58,False,Punkte < 65; Bewertung < 50
+EMSN,,CH,Basic Materials,2026-12-23,787.0,CHF,65.12,21,91.99,41.27,30.11,98.41,unverändert,5.61,False,Bewertung < 50
+UHR,,CH,Consumer Cyclical,2026-12-23,219.6,CHF,64.03,22,55.6,24.6,92.97,89.77,gestiegen,82.1,False,Punkte < 65; Bewertung < 50
 ADEN,,CH,Industrials,2026-12-23,25.92,CHF,63.83,23,40.19,83.12,51.26,90.91,gestiegen,8.81,False,Punkte < 65; Qualität < 50
 LOGN,,CH,Technology,2026-12-23,85.54,CHF,63.71,24,93.43,76.72,18.35,59.55,gesenkt,-0.08,False,Punkte < 65; Schätzungen gesenkt
 BELL,,CH,Consumer Defensive,2026-12-23,262.5,CHF,63.45,25,42.17,86.67,43.61,91.14,gestiegen,1.59,False,Punkte < 65; Qualität < 50
-BARN,,CH,Consumer Defensive,2026-12-23,1339.0,CHF,63.26,26,44.65,66.67,85.9,58.64,gestiegen,35.88,False,Punkte < 65; Qualität < 50
-UHR,,CH,Consumer Cyclical,2026-12-23,219.6,CHF,63.21,27,55.6,24.6,89.7,89.77,gestiegen,81.76,False,Punkte < 65; Bewertung < 50
+KNIN,,CH,Industrials,2026-12-23,217.5,CHF,63.42,26,64.19,45.8,56.32,93.18,gestiegen,6.57,False,Punkte < 65; Bewertung < 50
+BARN,,CH,Consumer Defensive,2026-12-23,1339.0,CHF,63.26,27,44.65,66.67,85.9,58.64,gestiegen,35.88,False,Punkte < 65; Qualität < 50
 LEON,,CH,Financial Services,2026-12-23,16.32,CHF,63.12,28,36.54,100.0,52.8,69.77,gesenkt,126.67,False,Punkte < 65; Qualität < 50; Schätzungen gesenkt; Liquidität B
-YPSN,,CH,Healthcare,2026-12-23,481.8,CHF,62.81,29,80.75,38.66,39.31,95.45,gestiegen,-4.46,False,Punkte < 65; Bewertung < 50
+YPSN,,CH,Healthcare,2026-12-23,481.8,CHF,62.92,29,80.75,38.66,39.77,95.45,gestiegen,-4.46,False,Punkte < 65; Bewertung < 50
 SENS,,CH,Technology,2026-12-23,84.2,CHF,61.7,30,71.53,22.22,64.55,92.73,gestiegen,13.72,False,Punkte < 65; Bewertung < 50
 GIVN,,CH,Basic Materials,2026-12-23,4233.0,CHF,61.69,31,68.12,35.71,54.05,94.09,gestiegen,8.67,False,Punkte < 65; Bewertung < 50
 MOBN,,CH,Real Estate,2026-12-23,338.0,CHF,61.03,32,46.39,93.33,90.56,5.68,gestiegen,34.06,False,Punkte < 65; Qualität < 50
 VETN,,CH,Consumer Cyclical,2026-12-23,19.84,CHF,60.82,33,49.39,88.89,71.68,29.32,unverändert,48.8,False,Punkte < 65; Qualität < 50; Liquidität B
 VONN,,CH,Financial Services,2026-12-23,85.0,CHF,60.29,34,65.83,53.35,31.35,96.82,unverändert,-6.63,False,Punkte < 65
 COTN,,CH,Technology,2026-12-23,271.6,CHF,59.61,35,53.71,20.63,99.52,67.27,gestiegen,93.08,False,Punkte < 65; Bewertung < 50
-UBSG,,CH,Financial Services,2026-12-23,37.8,CHF,59.48,36,62.37,60.33,74.93,34.77,gestiegen,17.08,False,Punkte < 65
-LLBN,,CH,Financial Services,2026-12-23,107.2,CHF,59.47,37,59.22,40.4,68.6,72.27,gestiegen,9.68,False,Punkte < 65; Bewertung < 50
+LLBN,,CH,Financial Services,2026-12-23,107.2,CHF,59.47,36,59.22,40.4,68.6,72.27,gestiegen,9.68,False,Punkte < 65; Bewertung < 50
+UBSG,,CH,Financial Services,2026-12-23,37.8,CHF,59.36,37,62.37,60.33,74.46,34.77,gestiegen,17.08,False,Punkte < 65
 BCVN,,CH,Financial Services,2026-12-23,125.2,CHF,59.14,38,72.53,34.51,38.49,95.68,unverändert,2.83,False,Punkte < 65; Bewertung < 50
-SKAN,,CH,Healthcare,2026-12-23,63.4,CHF,58.82,39,68.08,15.28,61.57,95.91,unverändert,29.63,False,Punkte < 65; Bewertung < 50
+SKAN,,CH,Healthcare,2026-12-23,63.4,CHF,58.94,39,68.08,15.28,62.03,95.91,unverändert,29.63,False,Punkte < 65; Bewertung < 50
 TXGN,,CH,Communication Services,2026-12-23,177.2,CHF,58.73,40,57.8,66.67,50.73,60.23,unverändert,12.36,False,Punkte < 65; Liquidität B
 SCHP,,CH,Industrials,2026-12-23,303.8,CHF,58.49,41,84.61,29.42,55.94,58.86,gestiegen,8.91,False,Punkte < 65; Bewertung < 50
 ALC,,CH,Healthcare,2026-12-23,67.64,CHF,58.05,42,50.34,52.55,71.8,59.32,unverändert,25.46,False,Punkte < 65
 ABBN,,CH,Industrials,2026-12-23,70.1,CHF,58.0,43,86.31,33.26,63.9,39.09,gestiegen,14.32,False,Punkte < 65; Bewertung < 50
-SRAIL,,CH,Industrials,2026-12-23,31.74,CHF,57.99,44,31.61,51.22,63.91,98.64,unverändert,30.68,False,Punkte < 65; Qualität < 50
-SWON,,CH,Technology,2026-12-23,8.625,CHF,57.81,45,50.61,86.77,58.62,31.36,unverändert,18.71,False,Punkte < 65
-SDZ,,CH,Healthcare,2026-12-23,84.66,CHF,57.77,46,44.22,50.46,50.46,96.36,unverändert,11.12,False,Punkte < 65; Qualität < 50
-LONN,,CH,Healthcare,2026-12-23,715.0,CHF,57.75,47,44.07,27.08,77.39,92.05,gestiegen,22.6,False,Punkte < 65; Qualität < 50; Bewertung < 50
-EMMN,,CH,Consumer Defensive,2026-12-23,1014.0,CHF,57.57,48,68.81,33.33,38.19,95.23,unverändert,9.07,False,Punkte < 65; Bewertung < 50
-GALD,,CH,Healthcare,2026-12-23,184.65,CHF,57.2,49,63.11,11.34,90.63,63.86,gestiegen,75.56,False,Punkte < 65; Bewertung < 50
+SWON,,CH,Technology,2026-12-23,8.625,CHF,57.81,44,50.61,86.77,58.62,31.36,unverändert,18.71,False,Punkte < 65
+SDZ,,CH,Healthcare,2026-12-23,84.66,CHF,57.77,45,44.22,50.46,50.46,96.36,unverändert,11.12,False,Punkte < 65; Qualität < 50
+EMMN,,CH,Consumer Defensive,2026-12-23,1014.0,CHF,57.57,46,68.81,33.33,38.19,95.23,unverändert,9.07,False,Punkte < 65; Bewertung < 50
+LONN,,CH,Healthcare,2026-12-23,715.0,CHF,57.39,47,44.07,27.08,75.97,92.05,gestiegen,22.09,False,Punkte < 65; Qualität < 50; Bewertung < 50
+GALD,,CH,Healthcare,2026-12-23,184.65,CHF,57.08,48,63.11,11.34,90.16,63.86,gestiegen,75.56,False,Punkte < 65; Bewertung < 50
+SRAIL,,CH,Industrials,2026-12-23,31.74,CHF,56.94,49,31.61,51.22,59.71,98.64,unverändert,30.68,False,Punkte < 65; Qualität < 50
 TEMN,,CH,Technology,2026-12-23,72.1,CHF,56.76,50,81.13,49.21,53.92,33.18,unverändert,10.16,False,Punkte < 65; Bewertung < 50
-MEDX,,CH,Industrials,2026-12-23,10.38,CHF,56.63,51,42.66,60.63,91.07,29.55,gestiegen,45.21,False,Punkte < 65; Qualität < 50; Liquidität B
+MEDX,,CH,Industrials,2026-12-23,10.38,CHF,56.75,51,42.66,60.63,91.54,29.55,gestiegen,45.21,False,Punkte < 65; Qualität < 50; Liquidität B
 SIKA,,CH,Basic Materials,2026-12-23,194.8,CHF,56.54,52,57.97,43.65,40.95,90.0,fehlt,9.91,False,Punkte < 65; Bewertung < 50
 BEKN,,CH,Financial Services,2026-12-23,441.0,CHF,56.48,53,62.05,23.1,50.0,97.95,fehlt,,False,Punkte < 65; Bewertung < 50
 DOKA,,CH,Industrials,2026-12-23,70.1,CHF,56.46,54,79.53,60.85,19.9,62.05,gesenkt,7.15,False,Punkte < 65; Schätzungen gesenkt
 BCGE,,CH,Financial Services,2026-12-23,34.9,CHF,56.05,55,44.67,46.01,46.05,98.18,unverändert,6.67,False,Punkte < 65; Qualität < 50; Bewertung < 50; Liquidität B
-ACLN,,CH,Industrials,2026-12-23,71.35,CHF,55.8,56,90.62,41.52,44.4,35.68,unverändert,11.49,False,Punkte < 65; Bewertung < 50
+ACLN,,CH,Industrials,2026-12-23,71.35,CHF,55.92,56,90.62,41.52,44.86,35.68,unverändert,11.49,False,Punkte < 65; Bewertung < 50
 AUTN,,CH,Consumer Cyclical,2026-12-23,117.8,CHF,55.65,57,56.05,75.4,78.66,1.59,gestiegen,16.47,False,Punkte < 65; Liquidität B
 PGHN,,CH,Financial Services,2026-12-23,590.0,CHF,55.63,58,99.7,75.0,27.54,0.45,gesenkt,10.33,False,Punkte < 65; Schätzungen gesenkt
 CFR,,CH,Consumer Cyclical,2026-12-23,167.0,CHF,55.42,59,83.03,30.16,63.14,35.91,gestiegen,12.83,False,Punkte < 65; Bewertung < 50
@@ -62,10 +62,10 @@ BUCN,,CH,Industrials,2026-12-23,340.0,CHF,55.08,60,64.19,75.5,44.52,29.09,gesenk
 ALSN,,CH,Technology,2026-12-23,197.2,CHF,54.93,61,54.65,96.3,33.86,30.0,unverändert,5.87,False,Punkte < 65
 BEAN,,CH,Industrials,2026-12-23,819.5,CHF,54.83,62,88.56,9.7,77.35,32.5,gestiegen,20.03,False,Punkte < 65; Bewertung < 50
 INRN,,CH,Industrials,2026-12-23,1682.0,CHF,54.77,63,80.85,38.69,62.82,25.68,unverändert,18.31,False,Punkte < 65; Bewertung < 50
-NESN,,CH,Consumer Defensive,2026-12-23,86.81,CHF,54.54,64,70.14,53.33,29.19,64.32,unverändert,6.04,False,Punkte < 65
+NESN,,CH,Consumer Defensive,2026-12-23,86.81,CHF,54.66,64,70.14,53.33,29.66,64.32,unverändert,6.04,False,Punkte < 65
 HUBN,,CH,Technology,2026-12-23,175.6,CHF,54.05,65,68.12,47.62,56.48,37.95,gesenkt,43.66,False,Punkte < 65; Bewertung < 50; Schätzungen gesenkt
 VAHN,,CH,Financial Services,2026-12-23,744.0,CHF,53.84,66,45.68,80.53,50.0,37.5,fehlt,,False,Punkte < 65; Qualität < 50; Liquidität B
-SIGN,,CH,Consumer Cyclical,2026-12-23,16.03,CHF,53.77,67,52.61,28.57,45.4,97.5,gestiegen,-2.41,False,Punkte < 65; Bewertung < 50
+SIGN,,CH,Consumer Cyclical,2026-12-23,16.03,CHF,53.66,67,52.61,28.57,44.93,97.5,gestiegen,-2.41,False,Punkte < 65; Bewertung < 50
 SQN,,CH,Financial Services,2026-12-23,33.3,CHF,53.37,68,88.51,48.55,57.61,1.36,unverändert,16.07,False,Punkte < 65; Bewertung < 50
 SREN,,CH,Financial Services,2026-12-23,151.6,CHF,53.36,69,64.22,48.1,14.99,91.59,gesenkt,-9.51,False,Punkte < 65; Bewertung < 50; Schätzungen gesenkt
 SLHN,,CH,Financial Services,2026-12-23,992.4,CHF,52.69,70,65.3,43.12,39.08,62.73,unverändert,7.77,False,Punkte < 65; Bewertung < 50
@@ -76,18 +76,18 @@ ZUGN,,CH,Real Estate,2026-12-23,2230.0,CHF,51.97,74,46.91,40.0,64.33,59.09,unver
 BCHN,,CH,Industrials,2026-12-23,534.0,CHF,51.9,75,88.02,63.11,12.7,32.73,gesenkt,-2.05,False,Punkte < 65; Schätzungen gesenkt
 KARN,,CH,Industrials,2026-12-23,224.0,CHF,51.78,76,70.89,61.53,58.34,2.73,gesenkt,37.94,False,Punkte < 65; Schätzungen gesenkt
 SPSN,,CH,Real Estate,2026-12-23,133.8,CHF,51.73,77,56.55,40.0,48.52,63.18,unverändert,9.93,False,Punkte < 65; Bewertung < 50
-ZEHN,,CH,Industrials,2026-12-23,67.4,CHF,51.56,78,74.34,58.69,53.97,5.45,unverändert,19.69,False,Punkte < 65; Liquidität B
+ZEHN,,CH,Industrials,2026-12-23,67.4,CHF,51.67,78,74.34,58.69,54.43,5.45,unverändert,19.69,False,Punkte < 65; Liquidität B
 BANB,,CH,Healthcare,2026-12-23,64.65,CHF,51.5,79,44.73,54.4,42.29,69.55,gesenkt,19.94,False,Punkte < 65; Qualität < 50; Schätzungen gesenkt
 GRKP,,CH,Financial Services,2026-12-23,2220.0,CHF,51.39,80,72.63,15.04,48.29,68.86,gestiegen,2.05,False,Punkte < 65; Bewertung < 50; Liquidität B
 VATN,,CH,Financial Services,2026-12-23,144.8,CHF,51.36,81,56.97,68.39,40.68,35.0,unverändert,11.77,False,Punkte < 65
 HOLN,,CH,Basic Materials,2026-12-23,73.14,CHF,51.22,82,42.88,75.4,52.39,32.05,unverändert,12.59,False,Punkte < 65; Qualität < 50
 BAER,,CH,Financial Services,2026-12-23,63.28,CHF,50.77,83,72.6,73.46,14.13,35.45,gesenkt,-0.67,False,Punkte < 65; Schätzungen gesenkt
-MOZN,,CH,Consumer Cyclical,2026-12-23,12.44,CHF,50.32,84,44.45,80.95,60.61,7.95,unverändert,27.91,False,Punkte < 65; Qualität < 50
+MOZN,,CH,Consumer Cyclical,2026-12-23,12.44,CHF,50.43,84,44.45,80.95,61.07,7.95,unverändert,27.91,False,Punkte < 65; Qualität < 50
 GALE,,CH,Healthcare,2026-12-23,86.6,CHF,49.76,85,42.78,79.17,44.37,30.23,unverändert,10.57,False,Punkte < 65; Qualität < 50
-SFZN,,CH,Healthcare,2026-12-23,71.4,CHF,49.32,86,60.84,73.15,47.32,4.77,unverändert,14.37,False,Punkte < 65
+SFZN,,CH,Healthcare,2026-12-23,71.4,CHF,49.44,86,60.84,73.15,47.78,4.77,unverändert,14.37,False,Punkte < 65
 AMRZ,,CH,Basic Materials,2026-12-23,39.48,CHF,49.27,87,58.49,73.02,31.87,27.5,gesenkt,14.0,False,Punkte < 65; Schätzungen gesenkt
-LUKN,,CH,Financial Services,2026-12-23,124.8,CHF,48.69,88,38.86,23.46,47.37,96.59,gestiegen,3.36,False,Punkte < 65; Qualität < 50; Bewertung < 50
-VPBN,,CH,Financial Services,2026-12-23,95.9,CHF,48.57,89,15.18,83.06,20.66,90.45,unverändert,-1.21,False,Punkte < 65; Qualität < 50; Liquidität B
+VPBN,,CH,Financial Services,2026-12-23,95.9,CHF,48.69,88,15.18,83.06,21.13,90.45,unverändert,-1.21,False,Punkte < 65; Qualität < 50; Liquidität B
+LUKN,,CH,Financial Services,2026-12-23,124.8,CHF,48.69,89,38.86,23.46,47.37,96.59,gestiegen,3.36,False,Punkte < 65; Qualität < 50; Bewertung < 50
 HBAN,,CH,Financial Services,2026-12-23,233.6,CHF,48.28,90,41.26,57.34,36.46,62.27,gesenkt,11.5,False,Punkte < 65; Qualität < 50; Schätzungen gesenkt
 DESN,,CH,Basic Materials,2026-12-23,300.5,CHF,47.59,91,77.07,28.57,46.56,28.41,gesenkt,23.46,False,Punkte < 65; Bewertung < 50; Schätzungen gesenkt; Liquidität B
 SGKN,,CH,Financial Services,2026-12-23,686.0,CHF,47.44,92,33.91,39.49,36.12,91.82,unverändert,1.34,False,Punkte < 65; Qualität < 50; Bewertung < 50
@@ -97,7 +97,7 @@ BRKN,,CH,Industrials,2026-12-23,143.6,CHF,45.83,95,77.68,61.14,24.07,6.14,gesenk
 PSPN,,CH,Real Estate,2026-12-23,147.4,CHF,45.28,96,55.15,53.33,32.35,36.59,unverändert,-1.18,False,Punkte < 65
 GF,,CH,Industrials,2026-12-23,60.0,CHF,44.97,97,31.4,37.97,53.52,63.41,unverändert,21.07,False,Punkte < 65; Qualität < 50; Bewertung < 50
 LAND,,CH,Industrials,2026-12-23,59.5,CHF,44.8,98,56.25,53.81,8.43,61.82,gesenkt,-13.99,False,Punkte < 65; Schätzungen gesenkt
-EFGN,,CH,Financial Services,2026-12-23,15.78,CHF,44.39,99,28.99,83.88,56.36,3.18,unverändert,22.4,False,Punkte < 65; Qualität < 50
+EFGN,,CH,Financial Services,2026-12-23,15.78,CHF,44.63,99,28.99,83.88,57.3,3.18,unverändert,22.4,False,Punkte < 65; Qualität < 50
 GEBN,,CH,Industrials,2026-12-23,581.8,CHF,44.18,100,85.32,12.61,36.27,31.82,unverändert,7.18,False,Punkte < 65; Bewertung < 50
 LISP,,CH,Consumer Defensive,2026-12-23,8360.0,CHF,43.84,101,79.18,60.0,18.88,1.82,gesenkt,4.2,False,Punkte < 65; Schätzungen gesenkt
 AERO,,CH,Industrials,2026-12-23,23.1,CHF,43.76,102,61.22,48.44,51.31,2.27,gesenkt,34.36,False,Punkte < 65; Bewertung < 50; Schätzungen gesenkt
