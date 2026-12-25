@@ -1,25 +1,25 @@
 {
-  "lauf_utc": "2026-12-24T23:19:09",
+  "lauf_utc": "2026-12-25T02:42:07",
   "version": "1.0",
   "datum_je_markt": {
     "CH": "2026-12-23",
     "EU": "2026-12-24",
-    "US": "2026-12-23"
+    "US": "2026-12-24"
   },
   "titel_je_markt": {
-    "US": 502,
+    "US": 503,
     "EU": 494,
     "CH": 110
   },
   "fundamental_ok_je_markt": {
     "CH": 10,
     "EU": 33,
-    "US": 34
+    "US": 37
   },
   "massstab_rendite_12_1": {
     "CH": 14.45,
     "EU": 9.25,
-    "US": 9.39
+    "US": 9.83
   },
   "gewichte": {
     "qualitaet": 0.3,
