@@ -57,11 +57,13 @@ def schreiben(pos):
             w.writerow(p)
 
 KZ_EU = os.path.join(BASIS, "data", "kennzahlen_europa.csv")
+KZ_US = os.path.join(BASIS, "data", "kennzahlen_usa.csv")
 
 def atr(titel):
     """ATR14 in Handelswährung: Schweizer Titel aus kennzahlen.csv (atr_chf),
-    europäische Titel (Format KÜRZEL.BÖRSE, z. B. SIE.XETRA) aus kennzahlen_europa.csv (atr)."""
-    for datei, spalte in ((KZ, "atr_chf"), (KZ_EU, "atr")):
+    europäische Titel (Format KÜRZEL.BÖRSE, z. B. SIE.XETRA) aus kennzahlen_europa.csv (atr),
+    US-Titel (Format KÜRZEL.US, z. B. AIZ.US) aus kennzahlen_usa.csv (atr)."""
+    for datei, spalte in ((KZ, "atr_chf"), (KZ_EU, "atr"), (KZ_US, "atr")):
         if not os.path.exists(datei):
             continue
         with open(datei, newline="", encoding="utf-8") as fh:
@@ -96,8 +98,8 @@ def main():
             sys.exit("Für einen Kauf Anzahl und Kurs angeben")
         a, bekannt = atr(titel)
         if not bekannt:
-            sys.exit(f"{titel} ist weder in kennzahlen.csv noch in kennzahlen_europa.csv – Kürzel prüfen "
-                         f"(Schweiz z. B. NOVN, Europa z. B. SIE.XETRA). Nichts geändert.")
+            sys.exit(f"{titel} ist weder in kennzahlen.csv noch in kennzahlen_europa.csv oder kennzahlen_usa.csv – Kürzel prüfen "
+                         f"(Schweiz z. B. NOVN, Europa z. B. SIE.XETRA, USA z. B. AIZ.US). Nichts geändert.")
         if alt:  # Nachkauf: Durchschnittskurs
             n_alt, k_alt = int(alt["stueck"] or 0), float(alt["kaufkurs"] or 0)
             n = n_alt + stueck
