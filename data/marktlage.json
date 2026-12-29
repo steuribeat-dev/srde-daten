@@ -1,5 +1,5 @@
 {
-  "lauf_utc": "2026-12-29T04:21:22",
+  "lauf_utc": "2026-12-29T11:23:31",
   "regeln": {
     "korrektur": "Index unter 50-Tage-Schnitt oder Rendite 10 Tage < -3 %",
     "titelspezifisch": "relative Stärke 10 Tage < -3 Prozentpunkte",
@@ -18,12 +18,12 @@
     },
     "EU": {
       "index": "SXXP.INDX",
-      "datum": "2026-12-28",
-      "schluss": 661.52,
-      "ma50": 647.17,
-      "abstand_ma50_pct": 2.22,
-      "rendite_5t_pct": 2.76,
-      "rendite_10t_pct": 2.77,
+      "datum": "2026-12-29",
+      "schluss": 661.55,
+      "ma50": 647.61,
+      "abstand_ma50_pct": 2.15,
+      "rendite_5t_pct": 2.23,
+      "rendite_10t_pct": 3.02,
       "korrektur": false
     },
     "US": {
