@@ -1,5 +1,5 @@
 {
-  "lauf_utc": "2026-12-31T00:08:55",
+  "lauf_utc": "2026-12-31T02:52:17",
   "regeln": {
     "korrektur": "Index unter 50-Tage-Schnitt oder Rendite 10 Tage < -3 %",
     "titelspezifisch": "relative Stärke 10 Tage < -3 Prozentpunkte",
@@ -161,13 +161,13 @@
     {
       "titel": "AIZ.US",
       "markt": "US",
-      "datum": "2026-12-29",
-      "rendite_10t_pct": 1.78,
-      "rendite_20t_pct": -5.25,
-      "index_10t_pct": 5.85,
-      "rel_10t_pct": -4.07,
-      "rel_20t_pct": -5.91,
-      "einstufung": "titelspezifisch",
+      "datum": "2026-12-30",
+      "rendite_10t_pct": 3.45,
+      "rendite_20t_pct": -3.98,
+      "index_10t_pct": 6.35,
+      "rel_10t_pct": -2.91,
+      "rel_20t_pct": -2.99,
+      "einstufung": "marktbedingt",
       "markt_korrektur": true
     }
   ]
