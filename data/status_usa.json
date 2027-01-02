@@ -1,5 +1,5 @@
 {
-  "lauf_utc": "2027-01-01T02:55:24",
+  "lauf_utc": "2027-01-02T02:50:08",
   "handelstag": "2026-12-31",
   "universum": "GSPC.INDX (index)",
   "titel_total": 503,
@@ -11,7 +11,7 @@
     "MRNA.US"
   ],
   "waehrungen": {
-    "USD": 0.87445
+    "USD": 0.8749
   },
   "fehler": [],
   "fundamentaldaten": true
