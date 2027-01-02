@@ -1,5 +1,5 @@
 {
-  "lauf_utc": "2026-12-31T23:55:19",
+  "lauf_utc": "2027-01-02T00:13:59",
   "handelstag": "2026-12-31",
   "universum": "SXXP.INDX ohne IL, MI, SW (index)",
   "titel_total": 494,
@@ -230,13 +230,13 @@
     "ATS.VI"
   ],
   "waehrungen": {
-    "DKK": 0.12327,
-    "EUR": 0.9214,
-    "GBX": 0.011075999999999999,
-    "NOK": 0.087,
-    "PLN": 0.2078619748354,
+    "DKK": 0.12337,
+    "EUR": 0.9221,
+    "GBX": 0.011089,
+    "NOK": 0.0871,
+    "PLN": 0.20789654552937,
     "SEK": 0.082,
-    "USD": 0.8744
+    "USD": 0.8749
   },
   "hinweise": [],
   "fehler": [],
