@@ -1,5 +1,5 @@
 {
-  "lauf_utc": "2027-01-02T00:14:23",
+  "lauf_utc": "2027-01-02T02:50:32",
   "version": "1.0",
   "datum_je_markt": {
     "CH": "2026-12-30",
@@ -14,7 +14,7 @@
   "fundamental_ok_je_markt": {
     "CH": 10,
     "EU": 35,
-    "US": 35
+    "US": 34
   },
   "massstab_rendite_12_1": {
     "CH": 14.98,
